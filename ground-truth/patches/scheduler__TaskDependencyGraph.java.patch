@@ -1,0 +1,33 @@
+--- benchmark/com/desaysv/bugbenchmark/scheduler/TaskDependencyGraph.java
++++ control/com/desaysv/bugbenchmark/scheduler/TaskDependencyGraph.java
+@@ -23,11 +23,15 @@
+         }
+         List<String> order = new ArrayList<>();
+         Set<String> visited = new HashSet<>();
+-        dfs(rootId, visited, order);
++        Set<String> activeStack = new HashSet<>();
++        dfs(rootId, visited, activeStack, order);
+         return order;
+     }
+ 
+-    private void dfs(String id, Set<String> visited, List<String> order) {
++    private void dfs(String id, Set<String> visited, Set<String> activeStack, List<String> order) {
++        if (activeStack.contains(id)) {
++            throw new IllegalStateException("Cyclic task dependency detected at: " + id);
++        }
+         if (visited.contains(id)) {
+             return;
+         }
+@@ -35,9 +39,11 @@
+         if (node == null) {
+             throw new IllegalArgumentException("Missing dependency node: " + id);
+         }
++        activeStack.add(id);
+         for (String dep : node.getDependencies()) {
+-            dfs(dep, visited, order);
++            dfs(dep, visited, activeStack, order);
+         }
++        activeStack.remove(id);
+         visited.add(id);
+         order.add(id);
+     }

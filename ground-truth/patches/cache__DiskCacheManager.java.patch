@@ -1,0 +1,18 @@
+--- benchmark/com/desaysv/bugbenchmark/cache/DiskCacheManager.java
++++ control/com/desaysv/bugbenchmark/cache/DiskCacheManager.java
+@@ -27,6 +27,7 @@
+         if (!rootDir.exists()) {
+             rootDir.mkdirs();
+         }
++        closed = false;
+     }
+ 
+     public synchronized void close() {
+@@ -57,6 +58,7 @@
+         try (FileOutputStream fos = new FileOutputStream(target)) {
+             fos.write(newValue.getBytes(StandardCharsets.UTF_8));
+         }
++        memoryIndex.remove(key);
+     }
+ 
+     public synchronized String get(String key) throws IOException {

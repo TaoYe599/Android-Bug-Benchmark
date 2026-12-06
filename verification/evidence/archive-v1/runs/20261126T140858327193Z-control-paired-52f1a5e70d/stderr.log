@@ -1,0 +1,15 @@
+注: E:\Projects\Android Bug Benchmark\app\src\test\java\com\desaysv\bugbenchmark\ContractVerificationUnitTest.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/D:/Environment/Gradle/gradle-9.9.1/GradleRepository/caches/modules-2/files-2.1/com.google.protobuf/protobuf-java/3.25.5/5ae5c9ec39930ae9b5a61b32b93288818ec05ec1/protobuf-java-3.25.5.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
+AndroidTestRunner failed on 68a077ab
+java.lang.RuntimeException: Failed to install APK E:\Projects\Android Bug Benchmark\app\build\outputs\apk\control\debug\app-control-debug.apk: Performing Streamed Install
+ adb.exe: failed to install E:\Projects\Android Bug Benchmark\app\build\outputs\apk\control\debug\app-control-debug.apk: Failure [INSTALL_FAILED_UPDATE_INCOMPATIBLE: Existing package com.desaysv.bugbenchmark signatures do not match newer version; ignoring!]
+
+
+	at com.android.tools.androidtest.testengine.adb.AdbApkInstaller.installApk(AdbApkInstaller.kt:162)
+	at com.android.tools.androidtest.testengine.adb.AndroidTestRunner.run(AndroidTestRunner.kt:74)
+	at com.android.tools.androidtest.testengine.descriptor.AndroidDeviceDescriptor$startRunner$4.run(AndroidDeviceDescriptor.kt:351)
+	at java.base/java.lang.Thread.run(Thread.java:1527)

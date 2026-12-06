@@ -1,0 +1,14 @@
+{
+  "api": "34",
+  "available": true,
+  "captured_utc": "2026-11-25T15:38:54.381517+00:00",
+  "errors": [],
+  "fingerprint": "DesaySV/g9sh_chery/generic_arm64:14/UP1A.231005.007/G9PH_CHERY_E0V_INT_CS_SOP1_03_460_261123_T:userdebug/dev-keys",
+  "properties": {
+    "device": "generic_arm64",
+    "fingerprint": "DesaySV/g9sh_chery/generic_arm64:14/UP1A.231005.007/G9PH_CHERY_E0V_INT_CS_SOP1_03_460_261123_T:userdebug/dev-keys",
+    "model": "desaysv iCockpit system",
+    "sdk": "34"
+  },
+  "serial": "68a077ab"
+}

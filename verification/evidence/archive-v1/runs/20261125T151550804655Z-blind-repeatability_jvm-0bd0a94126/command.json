@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBlindDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind12_acquireBothReleasesFirstLockOnFailure",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "RED",
+  "run_id": "20261125T151550804655Z-blind-repeatability_jvm-0bd0a94126",
+  "started_utc": "2026-11-25T15:15:42.293076+00:00"
+}

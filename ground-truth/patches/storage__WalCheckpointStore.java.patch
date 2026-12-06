@@ -1,0 +1,71 @@
+--- benchmark/com/desaysv/bugbenchmark/storage/WalCheckpointStore.java
++++ control/com/desaysv/bugbenchmark/storage/WalCheckpointStore.java
+@@ -5,7 +5,7 @@
+ import android.database.sqlite.SQLiteDatabase;
+ 
+ /**
+- * Versioned note store supporting optimistic compare-and-update checkpoints in SQLite.
++ * Versioned note store supporting atomic optimistic compare-and-update checkpoints in SQLite.
+  */
+ public class WalCheckpointStore {
+     public static final String TABLE_VERSIONED = "versioned_notes";
+@@ -28,7 +28,7 @@
+                 + "version INTEGER NOT NULL)");
+     }
+ 
+-    public void initRecord(String key, String body) {
++    public synchronized void initRecord(String key, String body) {
+         if (key == null || key.trim().isEmpty() || body == null) {
+             throw new IllegalArgumentException("key must not be blank and body must not be null");
+         }
+@@ -40,7 +40,7 @@
+         db.insertWithOnConflict(TABLE_VERSIONED, null, cv, SQLiteDatabase.CONFLICT_REPLACE);
+     }
+ 
+-    public boolean compareAndUpdate(String key, int expectedVersion, String newBody) {
++    public synchronized boolean compareAndUpdate(String key, int expectedVersion, String newBody) {
+         if (key == null || key.trim().isEmpty() || newBody == null) {
+             throw new IllegalArgumentException("key must not be blank and newBody must not be null");
+         }
+@@ -48,25 +48,25 @@
+             throw new IllegalArgumentException("expectedVersion must be positive");
+         }
+         String cleanKey = key.trim();
+-        int currentVersion = getVersion(cleanKey);
+-        if (currentVersion != expectedVersion) {
+-            return false;
++        SQLiteDatabase db = dbHelper.getWritableDatabase();
++        db.beginTransaction();
++        try {
++            ContentValues cv = new ContentValues();
++            cv.put("body", newBody);
++            cv.put("version", expectedVersion + 1);
++            int updated = db.update(
++                    TABLE_VERSIONED,
++                    cv,
++                    "note_key = ? AND version = ?",
++                    new String[]{cleanKey, String.valueOf(expectedVersion)});
++            db.setTransactionSuccessful();
++            return updated == 1;
++        } finally {
++            db.endTransaction();
+         }
+-        Thread.yield();
+-        try {
+-            Thread.sleep(5L);
+-        } catch (InterruptedException ignored) {
+-            Thread.currentThread().interrupt();
+-        }
+-        SQLiteDatabase db = dbHelper.getWritableDatabase();
+-        ContentValues cv = new ContentValues();
+-        cv.put("body", newBody);
+-        cv.put("version", expectedVersion + 1);
+-        int updated = db.update(TABLE_VERSIONED, cv, "note_key = ?", new String[]{cleanKey});
+-        return updated == 1;
+     }
+ 
+-    public int getVersion(String key) {
++    public synchronized int getVersion(String key) {
+         if (key == null || key.trim().isEmpty()) {
+             throw new IllegalArgumentException("key must not be blank");
+         }

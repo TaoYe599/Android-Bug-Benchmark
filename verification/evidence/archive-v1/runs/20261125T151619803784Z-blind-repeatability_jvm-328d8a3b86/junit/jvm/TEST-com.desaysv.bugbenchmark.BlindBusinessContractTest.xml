@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.desaysv.bugbenchmark.BlindBusinessContractTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-25T15:16:18.135Z" hostname="HZHT10520C" time="0.03">
+  <properties/>
+  <testcase name="blind12_acquireBothReleasesFirstLockOnFailure" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.027"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,11 @@
+--- benchmark/com/desaysv/bugbenchmark/schedule/AgendaRepository.java
++++ control/com/desaysv/bugbenchmark/schedule/AgendaRepository.java
+@@ -21,7 +21,7 @@
+         if (events.size() <= maxItems) {
+             return 0;
+         }
+-        int removeCount = Math.min(events.size(), events.size() - maxItems + 1);
++        int removeCount = events.size() - maxItems;
+         events.subList(0, removeCount).clear();
+         return removeCount;
+     }

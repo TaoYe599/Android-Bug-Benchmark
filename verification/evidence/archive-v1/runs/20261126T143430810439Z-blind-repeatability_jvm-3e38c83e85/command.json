@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBlindDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind14_failedWorkClaimStillReachesTerminalState",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "RED",
+  "run_id": "20261126T143430810439Z-blind-repeatability_jvm-3e38c83e85",
+  "started_utc": "2026-11-26T14:34:25.586787+00:00"
+}

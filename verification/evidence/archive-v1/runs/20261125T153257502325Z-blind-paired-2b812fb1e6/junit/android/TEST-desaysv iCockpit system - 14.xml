@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="39" failures="4" errors="0" skipped="0" time="0.000" timestamp="2026-11-25T15:32:51" hostname="localhost">
+  <testsuite name="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" tests="22" failures="0" errors="0" skipped="0" time="4.907" timestamp="2026-11-25T15:32:51" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="verify055_mediaDetailActivityGuardsPendingFilterAfterDestroy" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.768" />
+    <testcase name="verify051_mediaDetailActivityPreservesSelectedTrackOnRecreate" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.872" />
+    <testcase name="verify060_contentProviderItemIdUriQuerySucceeds" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.027" />
+    <testcase name="verify074_thumbnailPipelineDoesNotReturnRecycledBitmap" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.008" />
+    <testcase name="verify062_transactionManagerCommitsNoteBatch" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.022" />
+    <testcase name="verify075_packetMarshallerRoundTripsPayload" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.005" />
+    <testcase name="verify037_mainThreadInspectorDoesNotStallUiThread" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.012" />
+    <testcase name="verify058_sessionBinderServiceUnparcelsPacketFromCleanClassLoaderBundle" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.006" />
+    <testcase name="verify056_transferPacketParcelableRoundTripPreservesFields" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.007" />
+    <testcase name="verify070_exportBroadcastReceiverUnsubscribesCleanly" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.005" />
+    <testcase name="verify057_navigationRouterDefaultLaunchIntentWithNullData" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.007" />
+    <testcase name="verify064_transactionManagerAtomicRenameRollsBackOnFailure" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.024" />
+    <testcase name="verify063_noteLedgerDaoUpsertDoesNotDuplicateRows" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.026" />
+    <testcase name="verify018_configCodecJsonNullUsesFallback" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.006" />
+    <testcase name="verify069_noteLedgerDaoClosesSqliteCursors" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.191" />
+    <testcase name="verify054_mediaDetailActivityDoesNotDuplicateObserversAcrossResumeCycles" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="1.162" />
+    <testcase name="verify059_permissionGateCorrectlyDeniesUnheldPermission" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.009" />
+    <testcase name="verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.866" />
+    <testcase name="verify053_syncForegroundServiceHandlesNullRestartIntent" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.007" />
+    <testcase name="verify076_sharedSegmentChannelClosesNativeSharedMemoryFds" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.011" />
+    <testcase name="verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.011" />
+    <testcase name="verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.855" />
+  </testsuite>
+  <testsuite name="com.desaysv.bugbenchmark.ExampleInstrumentedTest" tests="1" failures="0" errors="0" skipped="0" time="0.006" timestamp="2026-11-25T15:32:51" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="useAppContext" classname="com.desaysv.bugbenchmark.ExampleInstrumentedTest" time="0.006" />
+  </testsuite>
+  <testsuite name="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" tests="8" failures="0" errors="0" skipped="0" time="1.682" timestamp="2026-11-25T15:32:51" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="neg35_thumbnailPipelineAndSharedSegmentRejectInvalidArgs" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.008" />
+    <testcase name="neg32_sessionBinderServiceRejectsNullBundle" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.005" />
+    <testcase name="neg29_mainActivityLaunchesCleanly" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.808" />
+    <testcase name="neg34_syncServiceHandlesValidExplicitIntent" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.011" />
+    <testcase name="neg30_navigationRouterValidUriReturnsLastSegment" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.007" />
+    <testcase name="neg31_permissionGateRejectsBlankPermission" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.005" />
+    <testcase name="neg36_exportReceiverIgnoresUnrelatedBroadcastAndDaoHandlesNormalNote" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.830" />
+    <testcase name="neg33_contentProviderRejectsUnknownUri" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.008" />
+  </testsuite>
+  <testsuite name="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" tests="8" failures="4" errors="0" skipped="0" time="3.695" timestamp="2026-11-25T15:32:51" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="normal17_navigationEnvelopeRoundTripsSupportedVersion" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="0.008" />
+    <testcase name="blind17_navigationEnvelopeRejectsUnsupportedVersion" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="0.014">
+      <failure>java.lang.AssertionError: expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown
+	at org.junit.Assert.assertThrows(Assert.java:1028)
+	at org.junit.Assert.assertThrows(Assert.java:981)
+	at com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.blind17_navigationEnvelopeRejectsUnsupportedVersion(BlindAndroidContractTest.java:83)
+</failure>
+    </testcase>
+    <testcase name="blind18_externalNavigationRetainsClearTopFlag" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="0.021">
+      <failure>java.lang.AssertionError: expected:&lt;335544320&gt; but was:&lt;268435456&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.blind18_externalNavigationRetainsClearTopFlag(BlindAndroidContractTest.java:108)
+</failure>
+    </testcase>
+    <testcase name="blind16_newSearchIntentReplacesPreviousQuery" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="0.887">
+      <failure>org.junit.ComparisonFailure: expected:&lt;[]new query&gt; but was:&lt;[old query
+]new query&gt;
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.lambda$blind16_newSearchIntentReplacesPreviousQuery$0(BlindAndroidContractTest.java:61)
+	at com.desaysv.bugbenchmark.platform.BlindAndroidContractTest$$ExternalSyntheticLambda4.perform(D8$$SyntheticClass:0)
+	at androidx.test.core.app.ActivityScenario.lambda$onActivity$2$androidx-test-core-app-ActivityScenario(ActivityScenario.java:789)
+	at androidx.test.core.app.ActivityScenario$$ExternalSyntheticLambda2.run(Unknown Source:4)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2420)
+	at android.os.Handler.handleCallback(Handler.java:958)
+	at android.os.Handler.dispatchMessage(Handler.java:99)
+	at android.os.Looper.loopOnce(Looper.java:205)
+	at android.os.Looper.loop(Looper.java:294)
+	at android.app.ActivityThread.main(ActivityThread.java:8301)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:986)
+</failure>
+    </testcase>
+    <testcase name="blind15_searchActivityRestoresSelectionRange" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="1.006">
+      <failure>java.lang.AssertionError: expected:&lt;2&gt; but was:&lt;10&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at org.junit.Assert.assertEquals(Assert.java:633)
+	at com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.lambda$blind15_searchActivityRestoresSelectionRange$1(BlindAndroidContractTest.java:34)
+	at com.desaysv.bugbenchmark.platform.BlindAndroidContractTest$$ExternalSyntheticLambda6.perform(D8$$SyntheticClass:0)
+	at androidx.test.core.app.ActivityScenario.lambda$onActivity$2$androidx-test-core-app-ActivityScenario(ActivityScenario.java:789)
+	at androidx.test.core.app.ActivityScenario$$ExternalSyntheticLambda2.run(Unknown Source:4)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2420)
+	at android.os.Handler.handleCallback(Handler.java:958)
+	at android.os.Handler.dispatchMessage(Handler.java:99)
+	at android.os.Looper.loopOnce(Looper.java:205)
+	at android.os.Looper.loop(Looper.java:294)
+	at android.app.ActivityThread.main(ActivityThread.java:8301)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:986)
+</failure>
+    </testcase>
+    <testcase name="normal18_internalNavigationRetainsClearTopFlag" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="0.013" />
+    <testcase name="normal15_searchActivityRestoresEndSelection" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="0.935" />
+    <testcase name="normal16_firstSearchIntentSetsQuery" classname="com.desaysv.bugbenchmark.platform.BlindAndroidContractTest" time="0.811" />
+  </testsuite>
+</testsuites>

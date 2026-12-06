@@ -1,0 +1,4 @@
+java.util.ConcurrentModificationException
+    at java.util.LinkedHashMap$LinkedHashIterator.nextNode(LinkedHashMap.java:756)
+    at com.desaysv.bugbenchmark.cache.MemoryLruCache.evictOldest(MemoryLruCache.java:46)
+Input: put 3 items then evictOldest(2)

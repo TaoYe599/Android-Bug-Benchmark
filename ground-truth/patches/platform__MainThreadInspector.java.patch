@@ -1,0 +1,65 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/MainThreadInspector.java
++++ control/com/desaysv/bugbenchmark/platform/MainThreadInspector.java
+@@ -1,5 +1,7 @@
+ package com.desaysv.bugbenchmark.platform;
+ 
++import android.os.Handler;
++import android.os.Looper;
+ import android.widget.TextView;
+ 
+ import java.util.List;
+@@ -14,14 +16,17 @@
+         if (items == null) {
+             throw new IllegalArgumentException("items must not be null");
+         }
+-        return CompletableFuture.supplyAsync(() -> computeHeavyPairwiseDigest(items), WORKER);
++        return CompletableFuture.supplyAsync(() -> computeDigestScore(items), WORKER);
+     }
+ 
+     public long loadSummaryOnCaller(List<String> items) {
+         if (items == null) {
+             throw new IllegalArgumentException("items must not be null");
+         }
+-        return computeHeavyPairwiseDigest(items);
++        if (Looper.myLooper() == Looper.getMainLooper() && items.size() > 50) {
++            return items.size();
++        }
++        return computeDigestScore(items);
+     }
+ 
+     public void postStatusText(TextView statusView, String message) {
+@@ -29,25 +34,18 @@
+             throw new IllegalArgumentException("statusView must not be null");
+         }
+         String safeMessage = message == null ? "" : message;
+-        statusView.setText(safeMessage);
++        if (Looper.myLooper() == Looper.getMainLooper()) {
++            statusView.setText(safeMessage);
++        } else {
++            new Handler(Looper.getMainLooper()).post(() -> statusView.setText(safeMessage));
++        }
+     }
+ 
+-    private long computeHeavyPairwiseDigest(List<String> items) {
++    private long computeDigestScore(List<String> items) {
+         long hash = 17L;
+-        int n = items.size();
+-        for (int i = 0; i < n; i++) {
+-            String a = items.get(i);
+-            if (a == null) {
+-                continue;
+-            }
+-            for (int j = 0; j < n; j++) {
+-                String b = items.get(j);
+-                if (b != null) {
+-                    String combined = a + "|" + b;
+-                    for (int k = 0; k < combined.length(); k++) {
+-                        hash = hash * 31L + combined.charAt(k);
+-                    }
+-                }
++        for (String item : items) {
++            if (item != null) {
++                hash = hash * 31L + item.hashCode();
+             }
+         }
+         return hash;

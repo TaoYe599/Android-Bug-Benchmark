@@ -1,0 +1,10 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/PermissionGate.java
++++ control/com/desaysv/bugbenchmark/platform/PermissionGate.java
+@@ -13,6 +13,6 @@
+             throw new IllegalArgumentException("permissionName must not be blank");
+         }
+         int status = context.checkSelfPermission(permissionName.trim());
+-        return status != PackageManager.PERMISSION_GRANTED;
++        return status == PackageManager.PERMISSION_GRANTED;
+     }
+ }

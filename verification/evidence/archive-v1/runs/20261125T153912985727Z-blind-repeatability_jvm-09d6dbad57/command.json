@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBlindDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind13_barrierRecoversAfterTimeout",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "RED",
+  "run_id": "20261125T153912985727Z-blind-repeatability_jvm-09d6dbad57",
+  "started_utc": "2026-11-25T15:39:05.204897+00:00"
+}

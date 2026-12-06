@@ -1,0 +1,43 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testDiagnosticDebugUnitTest",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify036_batchExecutorDrainWithBudgetStopsAtDeadline",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify045_syncJournalOppositeTransfersNoDeadlock",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify046_priorityWorkQueueConcurrentThreadSafety",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify048_batchExecutorLateListenerStillReceivesResult",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify067_syncJournalCompactPreservesConcurrentAppends",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify068_artworkCacheRespectsMaxEntriesBound",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify078_deltaMergerRollbackOnBatchFailureAtomic",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify079_rateLimiterRejectedOversizedBurstPreservesTokens",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "RED",
+  "run_id": "20261125T214935166655Z-diagnostic-perturbation_jvm-c1fb4d577f",
+  "started_utc": "2026-11-25T21:49:24.112720+00:00"
+}

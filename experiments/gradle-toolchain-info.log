@@ -1,0 +1,20 @@
+Initialized native services in: D:\Environment\Gradle\gradle-9.9.1\GradleRepository\native
+Initialized jansi services in: D:\Environment\Gradle\gradle-9.9.1\GradleRepository\native
+Removing 0 daemon stop events from registry
+Starting a Gradle Daemon (subsequent builds will be faster)
+Starting process 'command 'C:\Program Files\Java\jdk-17\bin\java.exe''. Working directory: D:\Environment\Gradle\gradle-9.9.1\GradleRepository\.tmp\tmp-jvm8514143337069894701probe Command: C:\Program Files\Java\jdk-17\bin\java.exe -Xmx32m -Xms32m -cp . JavaProbe
+Successfully started process 'command 'C:\Program Files\Java\jdk-17\bin\java.exe''
+Received JVM installation metadata from 'C:\Program Files\Java\jdk-17': {JAVA_HOME=C:\Program Files\Java\jdk-17, JAVA_VERSION=17.0.12, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=17.0.12+8-LTS-286, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=17.0.12+8-LTS-286, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Received JVM installation metadata from 'D:\Environment\Java\jdk-27': {JAVA_HOME=D:\Environment\Java\jdk-27, JAVA_VERSION=27.0.1.0.3, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=27.0.1.0.3+1-2, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=27.0.1.0.3+1-2, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Cannot find a Java installation on your machine (Windows 11 10.0 amd64) matching: {languageVersion=25, vendor=any vendor, implementation=vendor-specific, nativeImageCapable=false}. Toolchain auto-provisioning is not enabled.
+
+* Try:
+> Learn more about toolchain auto-detection and auto-provisioning at https://docs.gradle.org/9.6.0/userguide/toolchains.html#sec:auto_detection.
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.

@@ -1,0 +1,45 @@
+{
+  "apk_sha256": "b1281663aa610dcebf3a6c61619e0627c7f7cb0baf9a21e1111454e5f76bd902",
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBenchmarkDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify045_syncJournalOppositeTransfersNoDeadlock",
+    "--continue",
+    "--console=plain"
+  ],
+  "complete": true,
+  "config": {
+    "device_serial": "68a077ab",
+    "extra_args": [
+      "--tests",
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify045_syncJournalOppositeTransfersNoDeadlock",
+      "--continue"
+    ],
+    "flavor": "benchmark",
+    "kind": "repeatability_jvm",
+    "rerun": true,
+    "tasks": [
+      ":app:testBenchmarkDebugUnitTest"
+    ]
+  },
+  "config_sha256": "fbb6339c6f3733d74fd5660a091aec0bd267112a868bc2011fbc0fc99761379a",
+  "device_serial": "68a077ab",
+  "exit_codes": [
+    0
+  ],
+  "expected_outcome": "RED",
+  "finished_utc": "2026-11-25T14:42:55.021819+00:00",
+  "flavor": "benchmark",
+  "kind": "repeatability_jvm",
+  "path": "runs/20261125T144254998538Z-benchmark-repeatability_jvm-86290233f1",
+  "run_id": "20261125T144254998538Z-benchmark-repeatability_jvm-86290233f1",
+  "run_index": null,
+  "started_utc": "2026-11-25T14:42:47.282621+00:00",
+  "trial_index": 14,
+  "xml_parse_errors": [],
+  "xml_paths": [
+    "junit/jvm/TEST-com.desaysv.bugbenchmark.ContractVerificationUnitTest.xml"
+  ]
+}

@@ -1,0 +1,26 @@
+--- benchmark/com/desaysv/bugbenchmark/scheduler/PriorityWorkQueue.java
++++ control/com/desaysv/bugbenchmark/scheduler/PriorityWorkQueue.java
+@@ -5,19 +5,19 @@
+ public class PriorityWorkQueue {
+     private final PriorityQueue<Integer> queue = new PriorityQueue<>();
+ 
+-    public void offer(int priority) {
++    public synchronized void offer(int priority) {
+         queue.offer(priority);
+     }
+ 
+-    public Integer poll() {
++    public synchronized Integer poll() {
+         return queue.poll();
+     }
+ 
+-    public Integer peek() {
++    public synchronized Integer peek() {
+         return queue.peek();
+     }
+ 
+-    public int size() {
++    public synchronized int size() {
+         return queue.size();
+     }
+ }

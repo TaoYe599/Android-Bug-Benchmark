@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application
+        android:name="com.desaysv.bugbenchmark.diag.DiagnosticApplication"
+        tools:replace="android:name">
+        <receiver
+            android:name="com.desaysv.bugbenchmark.diag.DiagnosticSessionReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.desaysv.bugbenchmark.diag.END_SESSION" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

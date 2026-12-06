@@ -1,0 +1,45 @@
+{
+  "apk_sha256": "3ff9d1e069a4ce7820061d629175ee70f879f3481ead7eb90d2d699214dbb736",
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBlindDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind21_closedUploadsReleaseAllBytes",
+    "--continue",
+    "--console=plain"
+  ],
+  "complete": true,
+  "config": {
+    "device_serial": "68a077ab",
+    "extra_args": [
+      "--tests",
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind21_closedUploadsReleaseAllBytes",
+      "--continue"
+    ],
+    "flavor": "blind",
+    "kind": "repeatability_jvm",
+    "rerun": true,
+    "tasks": [
+      ":app:testBlindDebugUnitTest"
+    ]
+  },
+  "config_sha256": "b52ed4438ff742a061ad4a7fe1c80bc6e199aafd09b07ff15e8afd246bae7123",
+  "device_serial": "68a077ab",
+  "exit_codes": [
+    1
+  ],
+  "expected_outcome": "RED",
+  "finished_utc": "2026-11-26T13:35:29.095386+00:00",
+  "flavor": "blind",
+  "kind": "repeatability_jvm",
+  "path": "runs/20261126T133529082625Z-blind-repeatability_jvm-58fdcc5768",
+  "run_id": "20261126T133529082625Z-blind-repeatability_jvm-58fdcc5768",
+  "run_index": null,
+  "started_utc": "2026-11-26T13:35:23.506870+00:00",
+  "trial_index": 3,
+  "xml_parse_errors": [],
+  "xml_paths": [
+    "junit/jvm/TEST-com.desaysv.bugbenchmark.BlindBusinessContractTest.xml"
+  ]
+}

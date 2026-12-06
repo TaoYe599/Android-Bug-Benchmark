@@ -1,0 +1,974 @@
+{
+  "generated_utc": "2026-11-25T07:46:22.653388+00:00",
+  "flavor": "control",
+  "run_index": 3,
+  "apk_sha256": "8237a25d478d17255d0cf8f95a111054e66b7cfabe7e839530ba230b62994b10",
+  "jvm_negative_controls": {
+    "total": 28,
+    "passed_count": 28,
+    "failed_count": 0,
+    "passed": [
+      "neg01_mediaTrackRejectsBlankId",
+      "neg02_mediaTrackRejectsNegativeDuration",
+      "neg03_playlistRejectsOutOfBoundsSelect",
+      "neg04_playlistRejectsNullTrack",
+      "neg05_playbackQueueRejectsStartWhenEmpty",
+      "neg06_playbackQueueRejectsEnqueueAfterRelease",
+      "neg07_audioMetadataParserRejectsNegativeMaxLen",
+      "neg08_audioMetadataParserRejectsInvalidSeconds",
+      "neg09_equalizerRejectsNegativeBandCount",
+      "neg10_subtitleTokenizerRejectsZeroWidth",
+      "neg11_artworkCacheRejectsZeroCapacity",
+      "neg12_venueInfoRejectsBlankBuilding",
+      "neg13_recurrenceRejectsNonPositiveYear",
+      "neg14_timeZoneWindowRejectsOutOfRangeOffset",
+      "neg15_contactInfoRejectsMalformedEmail",
+      "neg16_configCodecRejectsLineWithoutEquals",
+      "neg17_profileValidatorRejectsDiscountOver100",
+      "neg18_memoryLruCacheRejectsNegativeEvictCount",
+      "neg19_diskCacheRejectsPathTraversalKey",
+      "neg20_rateLimiterRejectsZeroPermits",
+      "neg21_taskDependencyGraphRejectsUnknownRoot",
+      "neg22_normalMediaAndScheduleContracts",
+      "neg23_normalPrefsAndCacheContracts",
+      "neg24_normalSyncAndSchedulerContracts",
+      "neg25_normalWorkflowTimeoutReturnsFalseCleanly",
+      "neg26_normalAgendaAndPriorityQueue",
+      "neg27_normalExportArchiveAndFrameBufferRejectsInvalidArgs",
+      "neg28_normalBatchExecutorAndSyncJournal"
+    ],
+    "failed": [],
+    "cases": {
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg03_playlistRejectsOutOfBoundsSelect": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg03_playlistRejectsOutOfBoundsSelect",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg10_subtitleTokenizerRejectsZeroWidth": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg10_subtitleTokenizerRejectsZeroWidth",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg17_profileValidatorRejectsDiscountOver100": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg17_profileValidatorRejectsDiscountOver100",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg12_venueInfoRejectsBlankBuilding": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg12_venueInfoRejectsBlankBuilding",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg16_configCodecRejectsLineWithoutEquals": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg16_configCodecRejectsLineWithoutEquals",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg20_rateLimiterRejectsZeroPermits": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg20_rateLimiterRejectsZeroPermits",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg27_normalExportArchiveAndFrameBufferRejectsInvalidArgs": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg27_normalExportArchiveAndFrameBufferRejectsInvalidArgs",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg15_contactInfoRejectsMalformedEmail": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg15_contactInfoRejectsMalformedEmail",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg24_normalSyncAndSchedulerContracts": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg24_normalSyncAndSchedulerContracts",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg21_taskDependencyGraphRejectsUnknownRoot": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg21_taskDependencyGraphRejectsUnknownRoot",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg22_normalMediaAndScheduleContracts": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg22_normalMediaAndScheduleContracts",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg05_playbackQueueRejectsStartWhenEmpty": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg05_playbackQueueRejectsStartWhenEmpty",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg13_recurrenceRejectsNonPositiveYear": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg13_recurrenceRejectsNonPositiveYear",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg18_memoryLruCacheRejectsNegativeEvictCount": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg18_memoryLruCacheRejectsNegativeEvictCount",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg23_normalPrefsAndCacheContracts": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg23_normalPrefsAndCacheContracts",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg11_artworkCacheRejectsZeroCapacity": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg11_artworkCacheRejectsZeroCapacity",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg09_equalizerRejectsNegativeBandCount": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg09_equalizerRejectsNegativeBandCount",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg01_mediaTrackRejectsBlankId": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg01_mediaTrackRejectsBlankId",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg08_audioMetadataParserRejectsInvalidSeconds": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg08_audioMetadataParserRejectsInvalidSeconds",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg06_playbackQueueRejectsEnqueueAfterRelease": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg06_playbackQueueRejectsEnqueueAfterRelease",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg02_mediaTrackRejectsNegativeDuration": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg02_mediaTrackRejectsNegativeDuration",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg04_playlistRejectsNullTrack": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg04_playlistRejectsNullTrack",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg07_audioMetadataParserRejectsNegativeMaxLen": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg07_audioMetadataParserRejectsNegativeMaxLen",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg25_normalWorkflowTimeoutReturnsFalseCleanly": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg25_normalWorkflowTimeoutReturnsFalseCleanly",
+        "status": "PASSED",
+        "time_sec": 0.022,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg28_normalBatchExecutorAndSyncJournal": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg28_normalBatchExecutorAndSyncJournal",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg26_normalAgendaAndPriorityQueue": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg26_normalAgendaAndPriorityQueue",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg19_diskCacheRejectsPathTraversalKey": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg19_diskCacheRejectsPathTraversalKey",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlUnitTest#neg14_timeZoneWindowRejectsOutOfRangeOffset": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlUnitTest",
+        "name": "neg14_timeZoneWindowRejectsOutOfRangeOffset",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      }
+    }
+  },
+  "jvm_contract_tests": {
+    "total": 58,
+    "passed_count": 58,
+    "failed_count": 0,
+    "passed": [
+      "verify001_mediaTrackOptionalAlbumNull",
+      "verify002_playlistActiveDurationBeforeSelect",
+      "verify003_userProfilePreferBackupWhenBackupNull",
+      "verify004_playbackQueuePeekAfterRelease",
+      "verify005_reminderCoordinatorOptionalRoomCodeNull",
+      "verify006_syncRecordMergeNullableJavaMapValue",
+      "verify007_snapshotBufferReadHeaderBeforePayloadLoad",
+      "verify008_workflowCoordinatorResetClearsFailureReason",
+      "verify009_playlistSliceUpToSize",
+      "verify010_audioMetadataPrefixShorterThanMaxLen",
+      "verify011_equalizerMedianEmptyBands",
+      "verify012_memoryLruCacheEvictOldestSafeIteration",
+      "verify013_agendaRepositoryTrimToExactCapacity",
+      "verify014_deltaMergerPreservesRemainingTail",
+      "verify015_subtitleTokenizerSplitPreservesFinalCharacter",
+      "verify016_configCodecEmptyValueAfterEquals",
+      "verify017_subtitleTokenizerUtf16SurrogateSafeTruncate",
+      "verify019_configCodecCsvRoundTripWithCommasAndQuotes",
+      "verify020_localeFormatterTurkishLocaleSafe",
+      "verify021_audioMetadataParserSupportsThreeSegmentDuration",
+      "verify022_playlistTotalDurationNoInt32Overflow",
+      "verify023_equalizerAverageGainZeroBands",
+      "verify024_recurrenceCenturyNonLeapYear",
+      "verify025_timeZoneWindowUtcOffsetDirection",
+      "verify026_profileValidatorExactCurrencyRounding",
+      "verify027_rateLimiterBackoffNoNegativeShiftOverflow",
+      "verify028_preferenceStoreNumericStringAndLongCoercion",
+      "verify029_mediaTrackHashCodeConsistentWithEquals",
+      "verify030_calendarEventCompareToNoIntOverflow",
+      "verify031_syncRecordCopyWithTagsDefensiveCopy",
+      "verify032_userProfileEqualsSymmetryWithAdminSubclass",
+      "verify033_taskDependencyGraphDetectsCycleWithoutStackOverflow",
+      "verify034_subtitleTokenizerCompactBlankRunsTerminates",
+      "verify035_recurrenceFindNextBusinessDayWeekendTerminates",
+      "verify036_batchExecutorDrainWithBudgetStopsAtDeadline",
+      "verify038_playbackQueueRestartAfterPauseStop",
+      "verify039_checkpointEngineCommitIdempotent",
+      "verify040_diskCacheManagerReopenAfterClose",
+      "verify041_workflowCoordinatorReentrantDispatchPreservesNextStep",
+      "verify042_preferenceStoreRestoreSnapshotClearsAddedKeys",
+      "verify043_playlistRemoveLastSelectedTrackUpdatesCursor",
+      "verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate",
+      "verify045_syncJournalOppositeTransfersNoDeadlock",
+      "verify046_priorityWorkQueueConcurrentThreadSafety",
+      "verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency",
+      "verify048_batchExecutorLateListenerStillReceivesResult",
+      "verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation",
+      "verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait",
+      "verify065_diskCacheUpdateInvalidatesMemoryCache",
+      "verify066_exportArchiveWriterFlushesManifestFile",
+      "verify067_syncJournalCompactPreservesConcurrentAppends",
+      "verify068_artworkCacheRespectsMaxEntriesBound",
+      "verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads",
+      "verify073_frameBufferCodecDirectByteBufferRoundTrip",
+      "verify077_conflictResolverPicksNewerTimestamp",
+      "verify078_deltaMergerRollbackOnBatchFailureAtomic",
+      "verify079_rateLimiterRejectedOversizedBurstPreservesTokens",
+      "verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid"
+    ],
+    "failed": [],
+    "cases": {
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify030_calendarEventCompareToNoIntOverflow": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify030_calendarEventCompareToNoIntOverflow",
+        "status": "PASSED",
+        "time_sec": 0.005,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify066_exportArchiveWriterFlushesManifestFile": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify066_exportArchiveWriterFlushesManifestFile",
+        "status": "PASSED",
+        "time_sec": 0.004,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify025_timeZoneWindowUtcOffsetDirection": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify025_timeZoneWindowUtcOffsetDirection",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify067_syncJournalCompactPreservesConcurrentAppends": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify067_syncJournalCompactPreservesConcurrentAppends",
+        "status": "PASSED",
+        "time_sec": 0.004,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify039_checkpointEngineCommitIdempotent": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify039_checkpointEngineCommitIdempotent",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify046_priorityWorkQueueConcurrentThreadSafety": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify046_priorityWorkQueueConcurrentThreadSafety",
+        "status": "PASSED",
+        "time_sec": 0.007,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify077_conflictResolverPicksNewerTimestamp": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify077_conflictResolverPicksNewerTimestamp",
+        "status": "PASSED",
+        "time_sec": 0.008,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify031_syncRecordCopyWithTagsDefensiveCopy": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify031_syncRecordCopyWithTagsDefensiveCopy",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify035_recurrenceFindNextBusinessDayWeekendTerminates": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify035_recurrenceFindNextBusinessDayWeekendTerminates",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify015_subtitleTokenizerSplitPreservesFinalCharacter": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify015_subtitleTokenizerSplitPreservesFinalCharacter",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify021_audioMetadataParserSupportsThreeSegmentDuration": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify021_audioMetadataParserSupportsThreeSegmentDuration",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify034_subtitleTokenizerCompactBlankRunsTerminates": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify034_subtitleTokenizerCompactBlankRunsTerminates",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify001_mediaTrackOptionalAlbumNull": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify001_mediaTrackOptionalAlbumNull",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify006_syncRecordMergeNullableJavaMapValue": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify006_syncRecordMergeNullableJavaMapValue",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify012_memoryLruCacheEvictOldestSafeIteration": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify012_memoryLruCacheEvictOldestSafeIteration",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify014_deltaMergerPreservesRemainingTail": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify014_deltaMergerPreservesRemainingTail",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify078_deltaMergerRollbackOnBatchFailureAtomic": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify078_deltaMergerRollbackOnBatchFailureAtomic",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify016_configCodecEmptyValueAfterEquals": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify016_configCodecEmptyValueAfterEquals",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify022_playlistTotalDurationNoInt32Overflow": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify022_playlistTotalDurationNoInt32Overflow",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify002_playlistActiveDurationBeforeSelect": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify002_playlistActiveDurationBeforeSelect",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify005_reminderCoordinatorOptionalRoomCodeNull": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify005_reminderCoordinatorOptionalRoomCodeNull",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify023_equalizerAverageGainZeroBands": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify023_equalizerAverageGainZeroBands",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency",
+        "status": "PASSED",
+        "time_sec": 0.014,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify045_syncJournalOppositeTransfersNoDeadlock": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify045_syncJournalOppositeTransfersNoDeadlock",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify017_subtitleTokenizerUtf16SurrogateSafeTruncate": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify017_subtitleTokenizerUtf16SurrogateSafeTruncate",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify004_playbackQueuePeekAfterRelease": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify004_playbackQueuePeekAfterRelease",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify043_playlistRemoveLastSelectedTrackUpdatesCursor": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify043_playlistRemoveLastSelectedTrackUpdatesCursor",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify027_rateLimiterBackoffNoNegativeShiftOverflow": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify027_rateLimiterBackoffNoNegativeShiftOverflow",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation",
+        "status": "PASSED",
+        "time_sec": 0.028,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify003_userProfilePreferBackupWhenBackupNull": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify003_userProfilePreferBackupWhenBackupNull",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify011_equalizerMedianEmptyBands": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify011_equalizerMedianEmptyBands",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify038_playbackQueueRestartAfterPauseStop": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify038_playbackQueueRestartAfterPauseStop",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads",
+        "status": "PASSED",
+        "time_sec": 0.111,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify068_artworkCacheRespectsMaxEntriesBound": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify068_artworkCacheRespectsMaxEntriesBound",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify036_batchExecutorDrainWithBudgetStopsAtDeadline": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify036_batchExecutorDrainWithBudgetStopsAtDeadline",
+        "status": "PASSED",
+        "time_sec": 0.042,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate",
+        "status": "PASSED",
+        "time_sec": 0.005,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify041_workflowCoordinatorReentrantDispatchPreservesNextStep": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify041_workflowCoordinatorReentrantDispatchPreservesNextStep",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify048_batchExecutorLateListenerStillReceivesResult": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify048_batchExecutorLateListenerStillReceivesResult",
+        "status": "PASSED",
+        "time_sec": 0.063,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify073_frameBufferCodecDirectByteBufferRoundTrip": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify073_frameBufferCodecDirectByteBufferRoundTrip",
+        "status": "PASSED",
+        "time_sec": 0.003,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify010_audioMetadataPrefixShorterThanMaxLen": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify010_audioMetadataPrefixShorterThanMaxLen",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify028_preferenceStoreNumericStringAndLongCoercion": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify028_preferenceStoreNumericStringAndLongCoercion",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify024_recurrenceCenturyNonLeapYear": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify024_recurrenceCenturyNonLeapYear",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify019_configCodecCsvRoundTripWithCommasAndQuotes": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify019_configCodecCsvRoundTripWithCommasAndQuotes",
+        "status": "PASSED",
+        "time_sec": 0.002,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify029_mediaTrackHashCodeConsistentWithEquals": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify029_mediaTrackHashCodeConsistentWithEquals",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify008_workflowCoordinatorResetClearsFailureReason": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify008_workflowCoordinatorResetClearsFailureReason",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify065_diskCacheUpdateInvalidatesMemoryCache": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify065_diskCacheUpdateInvalidatesMemoryCache",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify020_localeFormatterTurkishLocaleSafe": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify020_localeFormatterTurkishLocaleSafe",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify007_snapshotBufferReadHeaderBeforePayloadLoad": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify007_snapshotBufferReadHeaderBeforePayloadLoad",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify033_taskDependencyGraphDetectsCycleWithoutStackOverflow": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify033_taskDependencyGraphDetectsCycleWithoutStackOverflow",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify042_preferenceStoreRestoreSnapshotClearsAddedKeys": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify042_preferenceStoreRestoreSnapshotClearsAddedKeys",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify009_playlistSliceUpToSize": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify009_playlistSliceUpToSize",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify079_rateLimiterRejectedOversizedBurstPreservesTokens": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify079_rateLimiterRejectedOversizedBurstPreservesTokens",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify013_agendaRepositoryTrimToExactCapacity": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify013_agendaRepositoryTrimToExactCapacity",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify040_diskCacheManagerReopenAfterClose": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify040_diskCacheManagerReopenAfterClose",
+        "status": "PASSED",
+        "time_sec": 0.003,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify032_userProfileEqualsSymmetryWithAdminSubclass": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify032_userProfileEqualsSymmetryWithAdminSubclass",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.ContractVerificationUnitTest#verify026_profileValidatorExactCurrencyRounding": {
+        "classname": "com.desaysv.bugbenchmark.ContractVerificationUnitTest",
+        "name": "verify026_profileValidatorExactCurrencyRounding",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      }
+    }
+  },
+  "android_negative_controls": {
+    "total": 8,
+    "passed_count": 8,
+    "failed_count": 0,
+    "passed": [
+      "neg29_mainActivityLaunchesCleanly",
+      "neg30_navigationRouterValidUriReturnsLastSegment",
+      "neg31_permissionGateRejectsBlankPermission",
+      "neg32_sessionBinderServiceRejectsNullBundle",
+      "neg33_contentProviderRejectsUnknownUri",
+      "neg34_syncServiceHandlesValidExplicitIntent",
+      "neg35_thumbnailPipelineAndSharedSegmentRejectInvalidArgs",
+      "neg36_exportReceiverIgnoresUnrelatedBroadcastAndDaoHandlesNormalNote"
+    ],
+    "failed": [],
+    "cases": {
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg35_thumbnailPipelineAndSharedSegmentRejectInvalidArgs": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg35_thumbnailPipelineAndSharedSegmentRejectInvalidArgs",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg32_sessionBinderServiceRejectsNullBundle": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg32_sessionBinderServiceRejectsNullBundle",
+        "status": "PASSED",
+        "time_sec": 0.005,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg29_mainActivityLaunchesCleanly": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg29_mainActivityLaunchesCleanly",
+        "status": "PASSED",
+        "time_sec": 0.804,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg34_syncServiceHandlesValidExplicitIntent": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg34_syncServiceHandlesValidExplicitIntent",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg30_navigationRouterValidUriReturnsLastSegment": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg30_navigationRouterValidUriReturnsLastSegment",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg31_permissionGateRejectsBlankPermission": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg31_permissionGateRejectsBlankPermission",
+        "status": "PASSED",
+        "time_sec": 0.005,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg36_exportReceiverIgnoresUnrelatedBroadcastAndDaoHandlesNormalNote": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg36_exportReceiverIgnoresUnrelatedBroadcastAndDaoHandlesNormalNote",
+        "status": "PASSED",
+        "time_sec": 0.818,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest#neg33_contentProviderRejectsUnknownUri": {
+        "classname": "com.desaysv.bugbenchmark.NegativeControlInstrumentedTest",
+        "name": "neg33_contentProviderRejectsUnknownUri",
+        "status": "PASSED",
+        "time_sec": 0.004,
+        "detail_excerpt": ""
+      }
+    }
+  },
+  "android_contract_tests": {
+    "total": 22,
+    "passed_count": 22,
+    "failed_count": 0,
+    "passed": [
+      "verify018_configCodecJsonNullUsesFallback",
+      "verify037_mainThreadInspectorDoesNotStallUiThread",
+      "verify051_mediaDetailActivityPreservesSelectedTrackOnRecreate",
+      "verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy",
+      "verify053_syncForegroundServiceHandlesNullRestartIntent",
+      "verify054_mediaDetailActivityDoesNotDuplicateObserversAcrossResumeCycles",
+      "verify055_mediaDetailActivityGuardsPendingFilterAfterDestroy",
+      "verify056_transferPacketParcelableRoundTripPreservesFields",
+      "verify057_navigationRouterDefaultLaunchIntentWithNullData",
+      "verify058_sessionBinderServiceUnparcelsPacketFromCleanClassLoaderBundle",
+      "verify059_permissionGateCorrectlyDeniesUnheldPermission",
+      "verify060_contentProviderItemIdUriQuerySucceeds",
+      "verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread",
+      "verify062_transactionManagerCommitsNoteBatch",
+      "verify063_noteLedgerDaoUpsertDoesNotDuplicateRows",
+      "verify064_transactionManagerAtomicRenameRollsBackOnFailure",
+      "verify069_noteLedgerDaoClosesSqliteCursors",
+      "verify070_exportBroadcastReceiverUnsubscribesCleanly",
+      "verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak",
+      "verify074_thumbnailPipelineDoesNotReturnRecycledBitmap",
+      "verify075_packetMarshallerRoundTripsPayload",
+      "verify076_sharedSegmentChannelClosesNativeSharedMemoryFds"
+    ],
+    "failed": [],
+    "cases": {
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify055_mediaDetailActivityGuardsPendingFilterAfterDestroy": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify055_mediaDetailActivityGuardsPendingFilterAfterDestroy",
+        "status": "PASSED",
+        "time_sec": 0.794,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify051_mediaDetailActivityPreservesSelectedTrackOnRecreate": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify051_mediaDetailActivityPreservesSelectedTrackOnRecreate",
+        "status": "PASSED",
+        "time_sec": 0.848,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify060_contentProviderItemIdUriQuerySucceeds": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify060_contentProviderItemIdUriQuerySucceeds",
+        "status": "PASSED",
+        "time_sec": 0.031,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify074_thumbnailPipelineDoesNotReturnRecycledBitmap": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify074_thumbnailPipelineDoesNotReturnRecycledBitmap",
+        "status": "PASSED",
+        "time_sec": 0.009,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify062_transactionManagerCommitsNoteBatch": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify062_transactionManagerCommitsNoteBatch",
+        "status": "PASSED",
+        "time_sec": 0.022,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify075_packetMarshallerRoundTripsPayload": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify075_packetMarshallerRoundTripsPayload",
+        "status": "PASSED",
+        "time_sec": 0.007,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify037_mainThreadInspectorDoesNotStallUiThread": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify037_mainThreadInspectorDoesNotStallUiThread",
+        "status": "PASSED",
+        "time_sec": 0.01,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify058_sessionBinderServiceUnparcelsPacketFromCleanClassLoaderBundle": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify058_sessionBinderServiceUnparcelsPacketFromCleanClassLoaderBundle",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify056_transferPacketParcelableRoundTripPreservesFields": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify056_transferPacketParcelableRoundTripPreservesFields",
+        "status": "PASSED",
+        "time_sec": 0.007,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify070_exportBroadcastReceiverUnsubscribesCleanly": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify070_exportBroadcastReceiverUnsubscribesCleanly",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify057_navigationRouterDefaultLaunchIntentWithNullData": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify057_navigationRouterDefaultLaunchIntentWithNullData",
+        "status": "PASSED",
+        "time_sec": 0.006,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify064_transactionManagerAtomicRenameRollsBackOnFailure": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify064_transactionManagerAtomicRenameRollsBackOnFailure",
+        "status": "PASSED",
+        "time_sec": 0.02,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify063_noteLedgerDaoUpsertDoesNotDuplicateRows": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify063_noteLedgerDaoUpsertDoesNotDuplicateRows",
+        "status": "PASSED",
+        "time_sec": 0.021,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify018_configCodecJsonNullUsesFallback": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify018_configCodecJsonNullUsesFallback",
+        "status": "PASSED",
+        "time_sec": 0.008,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify069_noteLedgerDaoClosesSqliteCursors": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify069_noteLedgerDaoClosesSqliteCursors",
+        "status": "PASSED",
+        "time_sec": 0.202,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify054_mediaDetailActivityDoesNotDuplicateObserversAcrossResumeCycles": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify054_mediaDetailActivityDoesNotDuplicateObserversAcrossResumeCycles",
+        "status": "PASSED",
+        "time_sec": 1.075,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify059_permissionGateCorrectlyDeniesUnheldPermission": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify059_permissionGateCorrectlyDeniesUnheldPermission",
+        "status": "PASSED",
+        "time_sec": 0.008,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy",
+        "status": "PASSED",
+        "time_sec": 0.83,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify053_syncForegroundServiceHandlesNullRestartIntent": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify053_syncForegroundServiceHandlesNullRestartIntent",
+        "status": "PASSED",
+        "time_sec": 0.007,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify076_sharedSegmentChannelClosesNativeSharedMemoryFds": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify076_sharedSegmentChannelClosesNativeSharedMemoryFds",
+        "status": "PASSED",
+        "time_sec": 0.011,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak",
+        "status": "PASSED",
+        "time_sec": 0.012,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread": {
+        "classname": "com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest",
+        "name": "verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread",
+        "status": "PASSED",
+        "time_sec": 0.822,
+        "detail_excerpt": ""
+      }
+    }
+  }
+}

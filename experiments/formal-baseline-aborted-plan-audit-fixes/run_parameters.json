@@ -1,0 +1,9 @@
+{
+  "mode": "formal",
+  "serial": "68a077ab",
+  "target_variant": "benchmarkDebug",
+  "seed_group": "seed-group-01",
+  "run_order_rule": "sequential-frozen-seed",
+  "required_valid_runs": 10,
+  "budget_seconds": 28800
+}

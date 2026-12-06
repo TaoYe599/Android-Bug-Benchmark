@@ -1,0 +1,47 @@
+--- benchmark/com/desaysv/bugbenchmark/scheduler/BatchExecutor.java
++++ control/com/desaysv/bugbenchmark/scheduler/BatchExecutor.java
+@@ -33,8 +33,15 @@
+             if (listener == null) {
+                 throw new IllegalArgumentException("listener must not be null");
+             }
++            boolean alreadyFinished;
++            String value;
+             synchronized (lock) {
+                 this.listener = listener;
++                alreadyFinished = finished;
++                value = result;
++            }
++            if (alreadyFinished) {
++                listener.accept(value);
+             }
+         }
+     }
+@@ -51,9 +58,12 @@
+             throw new IllegalArgumentException("maxMillis must be non-negative");
+         }
+         long start = System.currentTimeMillis();
+-        long elapsed = System.currentTimeMillis() - start;
+         int executed = 0;
+-        while (!queue.isEmpty() && elapsed <= maxMillis) {
++        while (!queue.isEmpty()) {
++            long elapsed = System.currentTimeMillis() - start;
++            if (elapsed >= maxMillis) {
++                break;
++            }
+             Runnable job = queue.poll();
+             if (job == null) {
+                 break;
+@@ -87,7 +97,11 @@
+             throw new IllegalArgumentException("task must not be null");
+         }
+         ExecutorService exec = Executors.newSingleThreadExecutor();
+-        Future<String> future = exec.submit(task);
+-        return future.get();
++        try {
++            Future<String> future = exec.submit(task);
++            return future.get();
++        } finally {
++            exec.shutdown();
++        }
+     }
+ }

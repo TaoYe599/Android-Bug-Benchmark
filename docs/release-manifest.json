@@ -1,0 +1,560 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-26T14:39:23.325105+00:00",
+  "assets": {
+    ".gitignore": {
+      "exists": true,
+      "sha256": "d5402f7dcbf21f6da41a7e1ab4df274bbd2c34e017303529876be2ff86b433df"
+    },
+    "README.md": {
+      "exists": true,
+      "sha256": "90fc49e840664df733204074a1fe9b29257d70823c6d50f849bfcef446d51fbf"
+    },
+    "docs/build-and-verification-guide.md": {
+      "exists": true,
+      "sha256": "b423ffa0c888a698ade21b8232cd04982b03795e231199953d5a22cea3648181"
+    },
+    "docs/implementation-acceptance-report.md": {
+      "exists": true,
+      "sha256": "d81166a4852ecfa35784c40bae27c44b38d472dd301d3e2474746f11000632af"
+    },
+    "docs/final-acceptance-report.md": {
+      "exists": true,
+      "sha256": "56f451a228c180114df292414235ccb300839266ce60db0d17576f1c46553c32"
+    },
+    "docs/benchmark-apk-profile.md": {
+      "exists": true,
+      "sha256": "a37c12b12b843b234b990c4634d44703498583310bfe8b52f695755fb791cd19"
+    },
+    "docs/pre-freeze-adjustments.md": {
+      "exists": true,
+      "sha256": "34e30d86706526795b1937e1f4d25d1c6bdd5f27127a30b0a4b720dc50846f69"
+    },
+    "dist/public/pockethub-regular-v1.1.apk": {
+      "exists": true,
+      "sha256": "b7ce39d6b739adecb59d165a2a40f7f8449cd9d5d2b9de1d77d12cf102ef769b"
+    },
+    "dist/public/SHA256SUMS.txt": {
+      "exists": true,
+      "sha256": "00b26d4def5f6dfd0c1f999078ffc0c0c07d028a1951347579396b72f166d35f"
+    },
+    "dist/blind/pockethub-blind-v1.1.apk": {
+      "exists": true,
+      "sha256": "e4a479aab088caf694799a2254c0f444dda9251c8d96adacb3ea25ad4008b000"
+    },
+    "dist/blind/SHA256SUMS.txt": {
+      "exists": true,
+      "sha256": "bfedd03873462702142b9985db1edf06f96ffd3807031510fcc6d7b12ec979c9"
+    },
+    "ground-truth/regular-v1.1.json": {
+      "exists": true,
+      "sha256": "deec6e34f22e18d63e8ebe8dd0e65c31d41428e87bbbf2b76f64f9567014339b"
+    },
+    "ground-truth/prototype-v0.1.json": {
+      "exists": true,
+      "sha256": "7a879bce82e7c96bdc7caeadca6213bea89f209033b16d6e4b3d3aa1a059da53"
+    },
+    "ground-truth/blind-v1.1.json": {
+      "exists": true,
+      "sha256": "329e6dfeb487517c4b8a5d2632306bd07d41d94821340bf0a8a999c9924a1c6c"
+    },
+    "ground-truth/diagnostic-v1.1.json": {
+      "exists": true,
+      "sha256": "d75320d0d263d0f072accc11fb08024a86acc827a2f764aaa05ed2ba56a5207a"
+    },
+    "ground-truth/negative-controls-v1.1.json": {
+      "exists": true,
+      "sha256": "1c2da42eda216cc336cc2e880a4e4043db411d78333156cc7d64b09b4274f656"
+    },
+    "ground-truth/source-provenance-v1.0.json": {
+      "exists": true,
+      "sha256": "926d3c046d50bfd51705fe6b479b24fa7648a53a7272ce66b8e095a03e37a64c"
+    },
+    "ground-truth/source-provenance-historical-v1.0.json": {
+      "exists": true,
+      "sha256": "de7fb0862321fa061f4da421f999d83c249f606497ab226b5cab190efca65ddd"
+    },
+    "experiments/protocol-v1.1.json": {
+      "exists": true,
+      "sha256": "5f9d31c128be437cd2517d3d965b3d1db631612b3b7cce732f3080f7bfd24fb0"
+    },
+    "verification/evidence/baseline-v1.json": {
+      "exists": true,
+      "sha256": "207a487fa8bf883b911e4d6313ad61df9a33ec4fe9328c642dcf6c5a407eaba9"
+    },
+    "experiments/smoke-real-11/experiment_status.json": {
+      "exists": true,
+      "sha256": "330f54b19d626bfef36615c170cc6a72d60d7098b3cee7dced9e76fa1915f91b"
+    },
+    "experiments/smoke-real-11/evidence_manifest.json": {
+      "exists": true,
+      "sha256": "f22fbf949f41c9fe9190c6a56c62df65e488a562a6b2c3d4e2f6cf40131edad4"
+    },
+    "experiments/diagnostic-real-17/experiment_status.json": {
+      "exists": true,
+      "sha256": "10e86813be65880dca28503a08d5c1648bf7bb60ff317e8ef32dfd2ebeb54f52"
+    },
+    "experiments/diagnostic-real-17/evidence_manifest.json": {
+      "exists": true,
+      "sha256": "d65353bf1f7d0fa47548de45fe52d6cec4fc2cadbbcf9b012a7d2d5ca7962090"
+    },
+    "experiments/formal-short-check-9/experiment_status.json": {
+      "exists": true,
+      "sha256": "3af7f5308a40ff1fb484a779f842952970bbcec66744664a8a6452ccb76e8985"
+    },
+    "experiments/formal-short-check-9/evidence_manifest.json": {
+      "exists": true,
+      "sha256": "76930351b4adf14fae0c23fccc816ca42be04a7515aa41aeaf3b2691c084c972"
+    },
+    "experiments/formal-baseline/frozen_inputs.json": {
+      "exists": true,
+      "sha256": "887acfebefbe86c853dfa03a3ce6bbca6162f3559ca345c62a20b83845ac4aaa"
+    },
+    "experiments/formal-baseline/run_parameters.json": {
+      "exists": true,
+      "sha256": "7c3a0e23d6920e8a113c08fff675a18d3f9f5dff0d91e84f59c21279b95430c7"
+    },
+    "verification/evidence/archive-v1/index.json": {
+      "exists": true,
+      "sha256": "e416403ae250d8607d46769e420504c287126792388eaee5ef6a461cb3f8a0e9"
+    },
+    "verification/evidence/closeout-checks-strict.json": {
+      "exists": true,
+      "sha256": "ed4c26341289e81c93ce79f9a1407277e622c06c4323597a1a60fb0e30fa9577"
+    },
+    "verification/evidence/final-consistency-check.json": {
+      "exists": true,
+      "sha256": "5980b5b914f3baf54f335bf7f0a82c6b799a621b52bbd811add76934bb75b40a"
+    },
+    "verification/evidence/independent-closeout-review.json": {
+      "exists": true,
+      "sha256": "a3555153e0759ccc300105494b2b60d97440d66fbd6e2066998bde2cc658156e"
+    },
+    "verification/evidence/plan-completion-audit.json": {
+      "exists": true,
+      "sha256": "c7e43cf56ed4c136597e8e8e6a93b921376890fe96cd00e04a4adeba15db79db"
+    },
+    "verification/evidence/audit-remediation.json": {
+      "exists": true,
+      "sha256": "8ec32cd64021648cf1cce4b93002d7059027ddd19c1ab4772c6706f40c6bb269"
+    },
+    "verification/evidence/frozen-current-v1/manifest.json": {
+      "exists": true,
+      "sha256": "fd640ae3828e8957f55c96a0a7631cd1ddab86170e3ad3edbdfd5e30149f9826"
+    },
+    "verification/evidence/quarantine/diagnostic-observability-missing-xml/quarantine.json": {
+      "exists": true,
+      "sha256": "0f31fa3427f105d9d798eaeb44380d857bf50c026cc402b3824ba75efc4b8121"
+    },
+    "verification/run_diagnostic_observability.py": {
+      "exists": true,
+      "sha256": "e669f6da00f3aacfc06d40074317da7f541e06ab38365f38913b8992c93f1583"
+    },
+    "gradle/gradle-daemon-jvm.properties": {
+      "exists": true,
+      "sha256": "1750a0477a4a6e06a6b402f305cc22d66beb19f52f309418bad874b9b46d6757"
+    },
+    "verification/evidence/formal-baseline-audit.json": {
+      "exists": true,
+      "sha256": "2d94f27353cb461ed99f1f11d7dd2a60bd2f1635ccaf1dcaafeb9f1689f69721"
+    },
+    "diagnostics/perturbation_report.json": {
+      "exists": true,
+      "sha256": "56c172cff7408d7524298b6e9037dc0054d79a2bbcb1b06efc00ddcb1905712b"
+    },
+    "tools/reference_explorer.py": {
+      "exists": true,
+      "sha256": "edb1de37717758655f3bf1b535dbed9cd73051c784a038e7e2464c5ed4034862"
+    },
+    "tools/reference_explorer_config.example.json": {
+      "exists": true,
+      "sha256": "6b8a44832773e238bffc4393148cb27dde597a1c00a1d1a12728139d6b6a2749"
+    },
+    "tools/reference_explorer_formal_config.json": {
+      "exists": true,
+      "sha256": "a6a10bdc45e9b4c399e8915e1281fed68881910b703496396d0816e379b8ae5f"
+    },
+    "explorer/build.gradle.kts": {
+      "exists": true,
+      "sha256": "ae6cbf39b6ebbe5aad7c36897039812fa9d2bf6043e71328530cc51b12119daa"
+    },
+    "verification/run_experiment.py": {
+      "exists": true,
+      "sha256": "ef978007bcdc3b47e7309389a38df8c5fadb17cbb968e20aa955d76691d0d00c"
+    },
+    "verification/monitor_formal_baseline.py": {
+      "exists": true,
+      "sha256": "0ae22b07b85e378d395a3c223b6c10f7f8d1def65e6b717df24665247460814a"
+    },
+    "verification/generate_release_manifest.py": {
+      "exists": true,
+      "sha256": "2609ea8f4a00840b60e4e73f4a9159657ca845622e9f7408bdb236600a2b60c0"
+    },
+    "verification/generate_benchmark_profile.py": {
+      "exists": true,
+      "sha256": "a5f993dbf67a1eeac8eac105012ea48c3e29b99b164875df788fcad1b1b528c5"
+    },
+    "verification/audit_formal_baseline.py": {
+      "exists": true,
+      "sha256": "c59c9f2a8ea02b767d380f09b2b0e36cf9561549f86615deab1517f0f16ec946"
+    },
+    "evaluator/adapters.py": {
+      "exists": true,
+      "sha256": "b54e2073ada4358ddaa1e5e5b0a191f18822fd38aa3c4e21729a7b6f84e286e3"
+    },
+    "evaluator/comparator.py": {
+      "exists": true,
+      "sha256": "7f1cca894b4ab4f37b813cea755d7dcd725660177960273a0f0c559b42e7ca07"
+    },
+    "evaluator/reporter.py": {
+      "exists": true,
+      "sha256": "5ba52dde223c0dd4e0379e3fdb386415b8ff79a85685d447d32b3f03525bc1a1"
+    },
+    "evaluator/schema.py": {
+      "exists": true,
+      "sha256": "d81368c0efe9bf2b3c62a02b659eb8d7ba7ac731409773e2ac040d55a6d7a838"
+    },
+    "evaluator/scorer.py": {
+      "exists": true,
+      "sha256": "bc113f93083da110f019d6cfcc5f7e3dbde4b00c90d07095d4d1dbf6eb77bdc5"
+    },
+    "evaluator/__init__.py": {
+      "exists": true,
+      "sha256": "1d1ca4d1d25caa1d0f5ef3641e6b0ba0d611a9819f13e3905daeb302d306ce6f"
+    },
+    "evaluator/__main__.py": {
+      "exists": true,
+      "sha256": "db38445bcbb56725329611e2ec7ca9e77d54d5b8c9cdfa7447ec167c6601e3d4"
+    },
+    "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/DexInventory.java": {
+      "exists": true,
+      "sha256": "c27880207ceb2d9dbbe76f87173c0189441070043c16c85e160e9185b7cb3b0b"
+    },
+    "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/ExplorerConfig.java": {
+      "exists": true,
+      "sha256": "2cb5ccab98bf414752ee29615ad2a01b28557e1c0f180572172ca01980a1f32a"
+    },
+    "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/ReferenceExplorerTest.java": {
+      "exists": true,
+      "sha256": "d50ab03df973d59a5ac3e807b72bba8a89fd1ae19bc24c6b0ee2a367d54710b2"
+    },
+    "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/RuntimeExplorer.java": {
+      "exists": true,
+      "sha256": "dc6dc137cd14634a06ebe03fd5d4cc319db7a38cc97de1fa7f0e801620b786c3"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/cache/DiskCacheManager.java": {
+      "exists": true,
+      "sha256": "1bbd3375212a3177dd63ccebfc4ec984ee9be67640703eb16ba3161a6a3e29be"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/cache/KeyDigestIndex.java": {
+      "exists": true,
+      "sha256": "eadd6412e319083ac029edec863934fc7ed528462796caa6bb3154a280e8f01e"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/cache/MemoryLruCache.java": {
+      "exists": true,
+      "sha256": "e2ce0bca3389ce15d74e2d0f462e40fab486d4df23dee5c03b4db97e5e3018cb"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/cache/SnapshotBuffer.java": {
+      "exists": true,
+      "sha256": "e563dc959ca04badb5f17215b125ee4bfece4a272d2db7f9332417a42bc83285"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/diag/DiagnosticApplication.java": {
+      "exists": true,
+      "sha256": "e160d808c4a95e2aa89c9205c126541077214b1e97bcc21fc38c460639495457"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/diag/DiagnosticSessionCloser.java": {
+      "exists": true,
+      "sha256": "568a66631fb1107269c96ae4a517eba97d8fcc3007775b9c324538f24c701150"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/diag/DiagnosticSessionReceiver.java": {
+      "exists": true,
+      "sha256": "0f585ed21c7a918966cbc724dfbf8290b1bad6d8e5e6283fc9f6307529495448"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/diag/DiagRecorder.java": {
+      "exists": true,
+      "sha256": "956bc969c49f9d304a78da4b0df99cefad9914f1ec4ba8cdb57270ba05059688"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/graphics/DirectCanvasBridge.java": {
+      "exists": true,
+      "sha256": "50053990f1ea2a2a3c4650132211988e7a7a069579a3e593d76769d3cfd21fe6"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/graphics/FrameBufferCodec.java": {
+      "exists": true,
+      "sha256": "47c32fee21807282eca50f1feb06219ee701e7f290229967d3aefc0a39a8ca6f"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/graphics/PacketMarshaller.java": {
+      "exists": true,
+      "sha256": "69568316ba6b33cc60ae9207674c7c5d2c8dab43d14ba94daf24891fe6a775cf"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/graphics/SharedSegmentChannel.java": {
+      "exists": true,
+      "sha256": "cd8c8c8cbe2e6ca3b34486f9fd9f589885a22785690187df29f4b50954ee4416"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/graphics/ThumbnailPipeline.java": {
+      "exists": true,
+      "sha256": "374eaae7ee5c339883598f7343f246bbf932f653c8cdd9d9f327b81e09cde56b"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/media/ArtworkCache.java": {
+      "exists": true,
+      "sha256": "ff2f518faac1310d6388c931e30a1176f42dffe9edc5aad6a847cfa16e076992"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/media/AudioMetadataParser.java": {
+      "exists": true,
+      "sha256": "e1cacb69a0177ddfaac43a8613ab0644493baa78464308cf8040659694509f00"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/media/EqualizerProfile.java": {
+      "exists": true,
+      "sha256": "a44d3f6bb656e3ed3c0c234e69dcc3ca5f6fc87f777a8c41a53f373fd887f4f3"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/media/MediaTrack.java": {
+      "exists": true,
+      "sha256": "ee8715444d181dcab6232e7aeae38e87954d7a2deac62897badbc0d0ec12d3c4"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/media/PlaybackQueue.java": {
+      "exists": true,
+      "sha256": "336be61b1a1dfb7785c3c73592ec1971f139a9e6a78e22daa955683969945174"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/media/PlaylistManager.java": {
+      "exists": true,
+      "sha256": "10bec59e695e72b018c8b5ca263baf062849a6d266c0ed203c5976f6c699d3b5"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/media/SubtitleTokenizer.java": {
+      "exists": true,
+      "sha256": "f327e477c6a24eef0966671a506952363e0d6b51f08a6f2a52b980afb00106b0"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/DeepLinkDispatcher.java": {
+      "exists": true,
+      "sha256": "24d06692d19d44b5f55e3f4ad3c472d9a9e0ff32519168ee6414c4efce3d2f1e"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/ExportBroadcastReceiver.java": {
+      "exists": true,
+      "sha256": "27a3085cc17190f125c58fd197f6b51887f02aa23258eecaf598acc0e198e65c"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/HubContentProvider.java": {
+      "exists": true,
+      "sha256": "13c707ecabb9b95b000efed9c11efa612552a5fab8a5c7b884b04a9431e3802f"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/MainThreadInspector.java": {
+      "exists": true,
+      "sha256": "9cb281e7bd1022f80328ed1790430ba15b65f0683ea897135fc1e679c9dfa74b"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/MediaDetailActivity.java": {
+      "exists": true,
+      "sha256": "b10565ed82c8ac08b59892e4b0345b32607bc2cab9f05ae06a37ac85f1fc24c6"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/NavigationRouter.java": {
+      "exists": true,
+      "sha256": "0af21846d2de1e3e223ba207941bac8c13ca412786a6a10165e5e13777b04de0"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/PermissionGate.java": {
+      "exists": true,
+      "sha256": "f0dc50c0d38aeb0889c2f32722ad3217ad5c070cd41cd923b200c7c0f852f3f2"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/SessionBinderService.java": {
+      "exists": true,
+      "sha256": "08cbb0d765e248e42fa2550c2a2c70569d452d01d2a1ae7d790fbdd12b403193"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/SyncForegroundService.java": {
+      "exists": true,
+      "sha256": "ea994de78f8a3c7451e4429f320b3010b67a8fe75824b28789076f709b0f2dca"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/platform/TransferPacket.java": {
+      "exists": true,
+      "sha256": "afc17d89dc20f6dd66265debf9214855a958798a7195e639ca8e93769e6785d4"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/prefs/ConfigCodec.java": {
+      "exists": true,
+      "sha256": "39b0f57ccbec1605eb0f86ccdb9f7a42eabf9c94b555792d7639b73c023414f7"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/prefs/PreferenceStore.java": {
+      "exists": true,
+      "sha256": "094bdbc3021358ea0eede729f92ce6ed1951879b005148334fa8b546348ba782"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/prefs/ProfileValidator.java": {
+      "exists": true,
+      "sha256": "4057d0ef69f39f22d83adcefc013ba0f2133437bf3cd9296764bab543c48380a"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/prefs/UserProfile.java": {
+      "exists": true,
+      "sha256": "b083293a6e817a1c5f51f5440b73c7d75a72b30b0b19d0f347e90f29137d261c"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/protocol/BinaryPatchApplier.java": {
+      "exists": true,
+      "sha256": "98f2fc0c90d361be7c6f8180b0b0054e9c352b86292c07ce620618b030df1dab"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/protocol/ConfigAliasResolver.java": {
+      "exists": true,
+      "sha256": "2ae1ccadff11dd7c2b064b5edf9c3dc443ae66e2a185db30433b1c2a65f6ec68"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/protocol/RouteShardRouter.java": {
+      "exists": true,
+      "sha256": "53f2b63f22c239224cafe3df12ae7c119994fecd1407eb53db90e6f082eb5ee9"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/protocol/TelemetryFrameParser.java": {
+      "exists": true,
+      "sha256": "928278951ba8931f25408eafa4d75661933f07a2bf15010e9a581447c9883884"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/schedule/AgendaRepository.java": {
+      "exists": true,
+      "sha256": "b7a364dd6e7296f06f00c67586b7c5d453933d380057246b1a61b754e6a0b487"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/schedule/CalendarEvent.java": {
+      "exists": true,
+      "sha256": "3b3bde8b8e895913de12723448f158514e9c49c7b7968394c7426f7aabb9769b"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/schedule/RecurrenceCalculator.java": {
+      "exists": true,
+      "sha256": "9ec2a187e441e0c83fc34a4d9890f8c38c03e477c0c7b0a01cb1b75a9c1a5e9e"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/schedule/ReminderCoordinator.java": {
+      "exists": true,
+      "sha256": "3c2a7c347c56ff9611760eee4867cc4656cec605b89a0d716e6f16db4f629661"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/schedule/TimeZoneWindow.java": {
+      "exists": true,
+      "sha256": "3623b104f2f50936f9f6656032098a0ac6373681ca905adf10599901b1b94a45"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/scheduler/BatchExecutor.java": {
+      "exists": true,
+      "sha256": "5fa8c17afdd7bca2f7804d80030952d6fa79300705636d90edcb6b3972f1c342"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/scheduler/PriorityWorkQueue.java": {
+      "exists": true,
+      "sha256": "b7522591b3722b831e6657824763b159dde0b14541957318a9ed877d0dc46705"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/scheduler/RateLimiter.java": {
+      "exists": true,
+      "sha256": "eb4f8c70498aedda66f32b8e7c49889f8c2778983d6bac5b6bb24a7f153d6628"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/scheduler/TaskDependencyGraph.java": {
+      "exists": true,
+      "sha256": "67a5c2ae0822a7936f9675c0c479f6ab6eb39ab00c11f354b5aed5ea884945aa"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/scheduler/WorkflowCoordinator.java": {
+      "exists": true,
+      "sha256": "67aadc69f6f5437a6784d0388612439ac99172c375363aba54d89657b25b201c"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/storage/ExportArchiveWriter.java": {
+      "exists": true,
+      "sha256": "29fd780412a55cc120e752b274f358d3d4552c73e9794cd1e4782b96924108d6"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/storage/JournalSegmentStore.java": {
+      "exists": true,
+      "sha256": "f1d4d8befb981082a7616db749375d3fe3649370763396c390c88db56b555687"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/storage/NoteLedgerDao.java": {
+      "exists": true,
+      "sha256": "8257659995c5634bb24fdcdaf43d7f50af36791f96f2bea4ecbe2192301c28bc"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/storage/TransactionManager.java": {
+      "exists": true,
+      "sha256": "d9a229f5e67dffbb98ab575e97b99f200569c6d3f2f288c31e6c3e88f52b4cf4"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/storage/WalCheckpointStore.java": {
+      "exists": true,
+      "sha256": "0ea9babc2e0414621b1d5278dc4afe0d2004e0976e7c7abf4c4cec9a533d3800"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/sync/CheckpointEngine.java": {
+      "exists": true,
+      "sha256": "16fb6cd4aa9e54cc5df278f7e90259276acc8aff9bff6da11c94df042765e4d8"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/sync/DeltaMerger.java": {
+      "exists": true,
+      "sha256": "02398691c560abc4b0a7e1e6fbd3f728531b3c74da792d36d086c108b1611072"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/sync/SyncJournal.java": {
+      "exists": true,
+      "sha256": "c0a23ec4aa93d0c1bc51766ddd276b18cfe311eb13b76ab45b833302f066cbd1"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/telemetry/EventBusDispatcher.java": {
+      "exists": true,
+      "sha256": "d2b5670d078b08f18dabf225a7bab058c7742f11e28059ab7636d19ab675cf32"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/telemetry/RateWindowCounter.java": {
+      "exists": true,
+      "sha256": "bb1412d018c231c62bc6133a3e5661ef08ba883c9209b8b81efeb307c09df6b0"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/telemetry/RollingTelemetryRing.java": {
+      "exists": true,
+      "sha256": "effe4e5d872eea9b1d97cb613542491606977a5ec673c5b3778aa016d720fa12"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/telemetry/TelemetryTraceBuffer.java": {
+      "exists": true,
+      "sha256": "a263b660d7cf9552ddbd8d98dfa7269ef11beed52a36b477e512d5672e025ea0"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/workflow/AsyncCacheWarmer.java": {
+      "exists": true,
+      "sha256": "a21c9cc83e4c45a028ac4aff1b43ab6e4d797848816587054a682294118eb3d0"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/workflow/CacheSnapshotRestorer.java": {
+      "exists": true,
+      "sha256": "5861a7411da888bb5962a11411a3fe404d130e0550b3b527ffe2adcb80b5138b"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/workflow/PlaylistExportCoordinator.java": {
+      "exists": true,
+      "sha256": "ef24826c2aba34a2fb6befcc808345642ee0304aa4733446138b13172ee5b062"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/workflow/ProfileSyncBridge.java": {
+      "exists": true,
+      "sha256": "54633bfac83d59d64d34f6d61d67b7e13fad081bb4503518cdf482d1ffd826b1"
+    },
+    "app/src/diagnostic/java/com/desaysv/bugbenchmark/workflow/TransactionalConfigMigrator.java": {
+      "exists": true,
+      "sha256": "e5fc970ff752b90864e17054bf6cfce1efabdd2c13330a6f2f90e0291703217c"
+    },
+    "app/src/diagnostic/AndroidManifest.xml": {
+      "exists": true,
+      "sha256": "e80d439318239f76559937d7c7c1a5e21cacb7b272cdfc2d4e90019abcd365de"
+    },
+    "experiments/smoke-real-11/scored/smoke-20261126T030809Z-01.json": {
+      "exists": true,
+      "sha256": "793c99129f3448128a79396d513c2ed9f75fd774612d2ae64a9084401ffe34d5"
+    },
+    "experiments/diagnostic-real-17/runs/diagnostic-20261126T030858Z-01/diagnostic/analysis.json": {
+      "exists": true,
+      "sha256": "f1ba009fb17537e1db987af0c5201a5fd5d62827e277c7e197186bf6f8d67e02"
+    },
+    "experiments/diagnostic-real-17/runs/diagnostic-20261126T030931Z-02/diagnostic/analysis.json": {
+      "exists": true,
+      "sha256": "293950133ec079f10f1a30c426a4da0064b71a0135e08d24969986cea37a60d0"
+    },
+    "experiments/diagnostic-real-17/runs/diagnostic-20261126T031006Z-03/diagnostic/analysis.json": {
+      "exists": true,
+      "sha256": "768f40ecd2354573896b3d5524eac3010783e95c3687c818872407a6e606f900"
+    },
+    "experiments/diagnostic-real-17/scored/diagnostic-20261126T030858Z-01.json": {
+      "exists": true,
+      "sha256": "b2ca5796f738a1fe5f22470e57143895ac888fcea996f4c56eb67ea3138f6d11"
+    },
+    "experiments/diagnostic-real-17/scored/diagnostic-20261126T030931Z-02.json": {
+      "exists": true,
+      "sha256": "32281ac2c4103cd6a6c188ff9965b614db89280b3fa159d4a34329f194111ac0"
+    },
+    "experiments/diagnostic-real-17/scored/diagnostic-20261126T031006Z-03.json": {
+      "exists": true,
+      "sha256": "fa54e7687bba54b094b029c0b3bd082f740b622b4021ba63dc3dba579e343464"
+    },
+    "verification/evidence/formal-baseline-audit-command.json": {
+      "exists": true,
+      "sha256": "3277ad8f298d76d6da30cd7e823c32c3be016d536ffe39f14017319e2dda3ae9"
+    }
+  },
+  "experiments": {
+    "E:\\Projects\\Android Bug Benchmark\\experiments\\formal-baseline\\experiment_status.json": {
+      "exists": true,
+      "sha256": "3370b807306d54de848cc2d4469b3f30553e2bda2de947468afc43cfd9ca3b97",
+      "mode": "formal",
+      "status": "OPEN",
+      "blocking": true,
+      "reason": "BLOCKED_DEVICE_UNAVAILABLE",
+      "required_valid_runs": 10,
+      "valid_scored_runs": 0
+    }
+  },
+  "historical_source_count": 25,
+  "historical_source_target": 20,
+  "missing_assets": [],
+  "open_experiments": [
+    "E:\\Projects\\Android Bug Benchmark\\experiments\\formal-baseline\\experiment_status.json"
+  ]
+}

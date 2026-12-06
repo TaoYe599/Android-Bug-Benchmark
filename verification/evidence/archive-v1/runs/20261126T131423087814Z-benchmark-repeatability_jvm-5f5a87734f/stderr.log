@@ -1,0 +1,13 @@
+
+19 tests completed, 17 failed
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testBenchmarkDebugUnitTest'.
+> There were failing tests. See the report at: file:///E:/Projects/Android%20Bug%20Benchmark/app/build/reports/tests/testBenchmarkDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 4s

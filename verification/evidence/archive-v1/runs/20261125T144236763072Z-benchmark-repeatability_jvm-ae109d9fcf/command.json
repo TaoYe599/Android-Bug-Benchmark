@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBenchmarkDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify045_syncJournalOppositeTransfersNoDeadlock",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "RED",
+  "run_id": "20261125T144236763072Z-benchmark-repeatability_jvm-ae109d9fcf",
+  "started_utc": "2026-11-25T14:42:29.073724+00:00"
+}

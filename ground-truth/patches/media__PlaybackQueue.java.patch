@@ -1,0 +1,19 @@
+--- benchmark/com/desaysv/bugbenchmark/media/PlaybackQueue.java
++++ control/com/desaysv/bugbenchmark/media/PlaybackQueue.java
+@@ -55,6 +55,7 @@
+         if (state == State.RELEASED) {
+             return;
+         }
++        paused = false;
+         state = State.STOPPED;
+     }
+ 
+@@ -65,7 +66,7 @@
+     }
+ 
+     public String peekUpcomingTitle() {
+-        if (queue.isEmpty()) {
++        if (state == State.RELEASED || queue == null || queue.isEmpty()) {
+             return "";
+         }
+         MediaTrack head = queue.peekFirst();

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBlindDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind21_closedUploadsReleaseAllBytes",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "RED",
+  "run_id": "20261126T133523226819Z-blind-repeatability_jvm-8d55cfb6b6",
+  "started_utc": "2026-11-26T13:35:18.198004+00:00"
+}

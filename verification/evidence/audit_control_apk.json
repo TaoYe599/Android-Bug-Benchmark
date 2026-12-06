@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "apk_path": "app\\build\\outputs\\apk\\control\\debug\\app-control-debug.apk",
+  "apk_sha256": "8237a25d478d17255d0cf8f95a111054e66b7cfabe7e839530ba230b62994b10",
+  "apk_size_bytes": 13537241,
+  "manifest_present": true,
+  "dex_files": [
+    "classes.dex",
+    "classes10.dex",
+    "classes11.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex",
+    "classes7.dex",
+    "classes8.dex",
+    "classes9.dex"
+  ],
+  "native_libs": [],
+  "leak_count": 0,
+  "leaks": [],
+  "missing_expected_business_classes": [],
+  "allow_diagnostic": false
+}

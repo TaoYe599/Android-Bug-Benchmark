@@ -1,0 +1,12 @@
+--- benchmark/com/desaysv/bugbenchmark/telemetry/TelemetryTraceBuffer.java
++++ control/com/desaysv/bugbenchmark/telemetry/TelemetryTraceBuffer.java
+@@ -37,7 +37,8 @@
+         String cleanId = spanId.trim();
+         if (!payloadIndex.containsKey(cleanId)) {
+             while (orderedIds.size() >= maxSpans) {
+-                orderedIds.removeFirst();
++                String evicted = orderedIds.removeFirst();
++                payloadIndex.remove(evicted);
+             }
+             orderedIds.addLast(cleanId);
+         }

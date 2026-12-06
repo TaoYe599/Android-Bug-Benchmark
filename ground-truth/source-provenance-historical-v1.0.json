@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "benchmark_version": "regular-v1.0",
+  "research_date": "2026-11-25",
+  "input_file": "ground-truth/regular-v1.0.json",
+  "scope": {
+    "origin": "real_historical_abstract",
+    "entries_reviewed": 49,
+    "new_entries": 22,
+    "prior_historical_issue_or_fix_entries": 3,
+    "combined_historical_issue_or_fix_entries": 25,
+    "required_minimum": 20,
+    "read_only_research": true,
+    "excluded_source_types": [
+      "official API documentation",
+      "source-code contracts without a historical defect record",
+      "CWE classifications",
+      "textbook patterns",
+      "mutation operators",
+      "descriptive source_ref labels"
+    ]
+  },
+  "counting_policy": "Only concrete official issue records, repository fixing commits/PRs, or specific research-dataset records count. confidence=high means the cited record explicitly establishes the same trigger and failure/correction mechanism; confidence=medium means the core mechanism matches but the upstream implementation or one secondary symptom differs, as stated in match_notes. This is mechanism-level provenance, not a claim that ABB copied upstream code.",
+  "summary": {
+    "new_verified_entries": 22,
+    "combined_verified_historical_entries": 25,
+    "minimum_met": true,
+    "surplus_over_minimum": 5,
+    "remaining_real_candidates_without_qualifying_historical_source": 24,
+    "main_limitations": [
+      "Several entries are mechanism-level abstractions from a different Java/Android subsystem rather than the same original application.",
+      "Some cited GitHub issues remain open; they still provide concrete historical defect reports, but no merged upstream fix is claimed.",
+      "ABB-REG-075's cited AOSP fix directly covers the missing Parcel.recycle lifecycle defect; it does not separately establish ABB's missing setDataPosition(0) symptom.",
+      "No official API documentation, CWE entry, textbook pattern, mutation operator, or descriptive label was counted."
+    ]
+  },
+  "candidates": [
+    {
+      "defect_id": "ABB-REG-009",
+      "source_kind": "issue",
+      "locator": "Apache Commons CLI CLI-193; HelpFormatter.findWrapPos",
+      "url": "https://issues.apache.org/jira/browse/CLI-193",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "CLI-193 明确记录循环使用 pos <= text.length() 并把 text.length() 传给 charAt，触发 StringIndexOutOfBoundsException；修复将独占上界改为 <。ABB 的 i <= toIndex 在 toIndex==size 时访问越界也是同一独占上界被误作包含端机制。"
+    },
+    {
+      "defect_id": "ABB-REG-011",
+      "source_kind": "issue",
+      "locator": "Siddhi Execution Math issue #53; PercentileFunctionExtension.getPercentileValue",
+      "url": "https://github.com/siddhi-io/siddhi-execution-math/issues/53",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "issue 给出滑动窗口事件全部过期后 valueList 为空，PercentileFunctionExtension 访问 ArrayList.get(-1)，栈显示 Index -1 out of bounds for length 0。与 ABB 对空 band list 计算 median 时访问 mid-1 触发的 IndexOutOfBoundsException 完全同构。"
+    },
+    {
+      "defect_id": "ABB-REG-012",
+      "source_kind": "issue",
+      "locator": "jsoup issue #759 / Defects4J Jsoup-57; Attributes.removeIgnoreCase",
+      "url": "https://github.com/jhy/jsoup/issues/759",
+      "license": "MIT",
+      "confidence": "high",
+      "match_notes": "issue 明确记录 removeIgnoreCase 在 LinkedHashMap 的 foreach/keySet 迭代中直接移除属性，导致 ConcurrentModificationException；修复改用 Iterator.remove。ABB 在 keySet 迭代中直接删除最旧缓存项并抛 CME，触发和修复机制一致。"
+    },
+    {
+      "defect_id": "ABB-REG-014",
+      "source_kind": "issue",
+      "locator": "Apache Pig PIG-4166; POCollectedGroup with POMergeJoin",
+      "url": "https://issues.apache.org/jira/browse/PIG-4166",
+      "license": "Apache-2.0",
+      "confidence": "medium",
+      "match_notes": "PIG-4166 记录 merge join 的最终两组键无法进入输出：read-ahead 已到 EOF，但 buffered tail 未 flush。修复在 processInput 后补上末尾输出。与 ABB 两路归并遗漏较长列表剩余 tail 的可观察机制一致；上游使用流式 read-ahead/EOF 状态而非 ABB 的双指针循环。"
+    },
+    {
+      "defect_id": "ABB-REG-016",
+      "source_kind": "issue",
+      "locator": "Apache Commons Lang LANG-5; StringUtils.split empty-token handling",
+      "url": "https://issues.apache.org/jira/browse/LANG-5",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "LANG-5 明确记录 StringUtils.split 丢弃空 token，使 CSV/键值字段位置丢失；修复保留空字段。ABB 的无 limit split 丢弃 'theme=' 的尾部空值，随后 parts[1] 越界，同一空 token 被吞机制。"
+    },
+    {
+      "defect_id": "ABB-REG-017",
+      "source_kind": "issue",
+      "locator": "jsoup issue #214; StringUtil.normaliseWhitespace",
+      "url": "https://github.com/jhy/jsoup/issues/214",
+      "license": "MIT",
+      "confidence": "high",
+      "match_notes": "issue 明确记录逐 char 递增遍历 UTF-16 时破坏占两个 code unit 的 high-surrogate 补充字符，并给出按 Character.charCount 步进的修复。ABB 在代理对中间截断产生 lone high surrogate，同属未按 code point/surrogate pair 处理 UTF-16。"
+    },
+    {
+      "defect_id": "ABB-REG-020",
+      "source_kind": "issue",
+      "locator": "Apache Commons Codec CODEC-65; Caverphone, Metaphone, SoundexUtils locale handling",
+      "url": "https://issues.apache.org/jira/browse/CODEC-65",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "CODEC-65 明确说明语言 codec 依赖平台默认 locale，非英语 locale 下默认 toLowerCase 不符合预期；修复为大小写转换指定 Locale.ENGLISH。ABB 在 tr-TR 下把 ASCII I 变为 dotless ı，是同一 locale-dependent case conversion 缺陷。"
+    },
+    {
+      "defect_id": "ABB-REG-022",
+      "source_kind": "issue",
+      "locator": "Apache Commons Math MATH-1068; KendallsCorrelation numPairs accumulation",
+      "url": "https://issues.apache.org/jira/browse/MATH-1068",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "MATH-1068 记录 n*(n-1)/2 及后续乘法超过 int 范围后变成负数并使结果为 NaN；修复先把 n 转为 long 再计算 numPairs。ABB 用 int 累加总时长，超过 Integer.MAX_VALUE 后变负；两者都是固定宽度整数累加/乘法溢出，修复均改用 64 位。"
+    },
+    {
+      "defect_id": "ABB-REG-027",
+      "source_kind": "commit",
+      "locator": "kubernetes-client/java PR #4957; commit 2cf82ff4200f8b7732bd6ce38e86331b521cd5f0; ItemExponentialFailureRateLimiter",
+      "url": "https://github.com/kubernetes-client/java/commit/2cf82ff4200f8b7732bd6ce38e86331b521cd5f0",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "PR 明确记录 backoff 使用 1 << exp，exp=31 时 1<<31 溢出为 Integer.MIN_VALUE，Duration.multipliedBy 返回负延迟；修复为 1L << exp，并新增 highFailureCountStaysPositive 回归测试。与 ABB attempt=31 产生负 backoff 的表达式、边界和后果一致。"
+    },
+    {
+      "defect_id": "ABB-REG-030",
+      "source_kind": "issue",
+      "locator": "Apache RocketMQ issue #10674; PopRequest.COMPARATOR and PopCheckPoint.compareTo",
+      "url": "https://github.com/apache/rocketmq/issues/10674",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "issue 逐项记录三个比较器用 (int)(longDelta) 比较 64 位 timestamp/offset，差值超过 Integer.MAX_VALUE 后窄化溢出并返回错误顺序。ABB 对 distant startEpochMs 做相同 long 差值后 cast int，导致早事件反而大于晚事件，机制完全一致。"
+    },
+    {
+      "defect_id": "ABB-REG-033",
+      "source_kind": "commit",
+      "locator": "Apache Maven PR #11106 / MNG-11009; commit 4b7a1df19118b878853dd110ebce0bcd95434c9f; DefaultModelBuilder",
+      "url": "https://github.com/apache/maven/commit/4b7a1df19118b878853dd110ebce0bcd95434c9f",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "修复为 parent POM 解析增加 visited-parent 集合：A->B->A 循环原先无限递归并抛 StackOverflowError，修复后检测环并抛 ModelBuildingException。ABB 的任务依赖环缺少 visited/in-progress 检测而无限递归，修复同样用环检测替代栈溢出。"
+    },
+    {
+      "defect_id": "ABB-REG-043",
+      "source_kind": "issue",
+      "locator": "AndroidX Media3 issue #2805; DefaultDashChunkSource.updateManifest",
+      "url": "https://github.com/androidx/media/issues/2805",
+      "license": "Apache-2.0",
+      "confidence": "medium",
+      "match_notes": "issue 的生产崩溃栈显示动态 DASH manifest 更新后 ArrayList 大小为 1，却用 current index 1 调用 get，抛 IndexOutOfBoundsException。ABB 删除最后选中曲目后仍使用旧 currentIndex 访问缩小后的列表；核心均为集合缩小后未钳制/重算当前索引，媒体层实现不同。"
+    },
+    {
+      "defect_id": "ABB-REG-044",
+      "source_kind": "commit",
+      "locator": "Apache Pulsar PR #27624; commit 1483e7cfa80c98ef23785bed790636e0d61cb98a; NamespacesPolicyUpdate",
+      "url": "https://github.com/apache/pulsar/commit/1483e7cfa80c98ef23785bed790636e0d61cb98a",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "修复说明指出旧实现读取并修改 Policies 快照，CAS 重试仍写回旧快照，从而静默丢失并发 TTL/publish-rate 更新；修复在每次 updatePolicies 回调的当前快照上应用赋值。ABB 的 get 后 put 丢增量是同一非原子 read-modify-write/lost-update 机制。"
+    },
+    {
+      "defect_id": "ABB-REG-045",
+      "source_kind": "commit",
+      "locator": "Apache Kafka KAFKA-19629 / PR #23184; commit 1808171138efd028e93b310614da2987d8816b1e",
+      "url": "https://github.com/apache/kafka/commit/1808171138efd028e93b310614da2987d8816b1e",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "修复统一 store lock -> position lock 顺序：查询原先在 position 锁内调用会取 store 锁的 handleBasicQueries，与写路径顺序相反并死锁；补丁改为先 store 后 position，新增并发 put/query 不死锁测试。ABB 双向 transfer 的 A->B 与 B->A 反向取锁同属 lock-order inversion。"
+    },
+    {
+      "defect_id": "ABB-REG-049",
+      "source_kind": "issue",
+      "locator": "Caffeine issue #1690; LoadingCache refresh/read race",
+      "url": "https://github.com/ben-manes/caffeine/issues/1690",
+      "license": "Apache-2.0",
+      "confidence": "medium",
+      "match_notes": "issue 的并发 CyclicBarrier 测试记录同一 key 在 refresh 与并发 get 交错时被加载两次或触发额外 load，违反 only load once 预期。ABB 无同步 check-then-act 让多个线程同时通过 missing 检查并执行 loader；核心均为并发缺少单飞/原子加载协调。"
+    },
+    {
+      "defect_id": "ABB-REG-050",
+      "source_kind": "issue",
+      "locator": "Eclipse Kapua issue #4459; MqttFacade.sendInternal/waitResponse",
+      "url": "https://github.com/eclipse-kapua/kapua/issues/4459",
+      "license": "EPL-2.0",
+      "confidence": "high",
+      "match_notes": "issue 明确记录响应在 publish 与 wait 之间到达时 notifyAll 已发生且无人等待；waitResponse 不先检查响应列表，最终等满 30 秒超时。ABB markReady 后无条件 wait 错过先前通知并等满 timeout，时序、丢失信号和错误返回完全一致。"
+    },
+    {
+      "defect_id": "ABB-REG-065",
+      "source_kind": "issue",
+      "locator": "Caffeine issue #251; LoadingCache.invalidateAll during in-progress load",
+      "url": "https://github.com/ben-manes/caffeine/issues/251",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "issue 记录 expireAfterAccess/Write 场景下 invalidateAll 未清除正在加载的旧值，随后读取仍返回旧 load 的 stale value；修复目标是在失效后重新加载新值。ABB updateAndInvalidate 写盘却不移除 memoryIndex，随后 get 返回旧内存值，同属失效未阻断旧值继续可见。"
+    },
+    {
+      "defect_id": "ABB-REG-068",
+      "source_kind": "issue",
+      "locator": "Guava issue #8859; LocalCache.Segment.compute exception path",
+      "url": "https://github.com/google/guava/issues/8859",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "issue 给出可复现记录：compute 回调抛异常时条目被移出 write/access queue 却未恢复，maximumSize(1) 的缓存留下两个 live entries，且过期旧值可被再次返回。ABB 忽略 maxEntries 导致缓存超过容量；上游是异常路径破坏 eviction metadata，而非完全无容量逻辑，但容量失效机制一致。"
+    },
+    {
+      "defect_id": "ABB-REG-071",
+      "source_kind": "issue",
+      "locator": "Spring AI issue #5931; CassandraVectorStore.close executor lifecycle",
+      "url": "https://github.com/spring-projects/spring-ai/issues/5931",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "issue 明确记录 CassandraVectorStore 构造固定线程池但 close() 只关闭 CqlSession、不关闭 ExecutorService；重复 build/close 会累积线程池。ABB 每次 runIsolatedJob 新建单线程池且从不 shutdown，同属未关闭 ExecutorService 造成非守护线程累积。"
+    },
+    {
+      "defect_id": "ABB-REG-074",
+      "source_kind": "issue",
+      "locator": "Glide issue #2012; LruBitmapPool.put / LazyBitmapDrawableResource.recycle",
+      "url": "https://github.com/bumptech/glide/issues/2012",
+      "license": "BSD-2-Clause",
+      "confidence": "high",
+      "match_notes": "issue 的 Activity onDestroy 崩溃栈显示已经 recycle 的 Bitmap 被再次放入 LruBitmapPool，抛 IllegalStateException: Cannot pool recycled bitmap。ABB 返回已 recycle 的 Bitmap，后续读取原生像素同样触发 recycled native handle 的 IllegalStateException。"
+    },
+    {
+      "defect_id": "ABB-REG-075",
+      "source_kind": "commit",
+      "locator": "AOSP BaseBundle.java commit 1b74a666d3b4c6a5bf063671eb5dac62a74a9c21; recycle underlying lazy Parcel",
+      "url": "https://github.com/aosp-mirror/platform_frameworks_base/commit/1b74a666d3b4c6a5bf063671eb5dac62a74a9c21",
+      "license": "Apache-2.0",
+      "confidence": "medium",
+      "match_notes": "AOSP 修复为 Bundle 的 lazy mParcelledData 保留 weak reference并在不再持有时 recycle，避免原生 Parcel 资源泄漏。ABB roundTripPayload 获得 Parcel 后不 recycle，造成同一 native Parcel 未归还池的泄漏机制；该提交不单独证明 ABB 的 setDataPosition(0) 遗漏。"
+    },
+    {
+      "defect_id": "ABB-REG-076",
+      "source_kind": "commit",
+      "locator": "AOSP Bug 249848655; commit a254049856f00083ea42c8007916f118d05ce1d4; NotificationRankingUpdate",
+      "url": "https://github.com/aosp-mirror/platform_frameworks_base/commit/a254049856f00083ea42c8007916f118d05ce1d4",
+      "license": "Apache-2.0",
+      "confidence": "high",
+      "match_notes": "提交在 mRankingMapFd.unmap(buffer) 后补充 mRankingMapFd.close()，修复从 SharedMemory 读取 ranking map 后 ashmem FD 泄漏，并更新 isFdNotNullAndClosed 测试。ABB writeAndReadSegment 同样忘记 close SharedMemory，导致 /proc/self/fd 持续增长。"
+    }
+  ],
+  "remaining_unmatched_defect_ids": [
+    "ABB-REG-001",
+    "ABB-REG-005",
+    "ABB-REG-006",
+    "ABB-REG-018",
+    "ABB-REG-024",
+    "ABB-REG-025",
+    "ABB-REG-026",
+    "ABB-REG-028",
+    "ABB-REG-037",
+    "ABB-REG-041",
+    "ABB-REG-051",
+    "ABB-REG-052",
+    "ABB-REG-053",
+    "ABB-REG-054",
+    "ABB-REG-056",
+    "ABB-REG-057",
+    "ABB-REG-058",
+    "ABB-REG-059",
+    "ABB-REG-060",
+    "ABB-REG-061",
+    "ABB-REG-062",
+    "ABB-REG-069",
+    "ABB-REG-070",
+    "ABB-REG-073"
+  ]
+}

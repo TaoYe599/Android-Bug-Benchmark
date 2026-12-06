@@ -1,0 +1,5 @@
+{
+  "flavor": "diagnostic",
+  "kind": "perturbation_jvm",
+  "trial": 8
+}

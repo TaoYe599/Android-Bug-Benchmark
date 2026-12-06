@@ -1,0 +1,39 @@
+--- benchmark/com/desaysv/bugbenchmark/protocol/ConfigAliasResolver.java
++++ control/com/desaysv/bugbenchmark/protocol/ConfigAliasResolver.java
+@@ -1,10 +1,12 @@
+ package com.desaysv.bugbenchmark.protocol;
+ 
+ import java.util.HashMap;
++import java.util.HashSet;
+ import java.util.Map;
++import java.util.Set;
+ 
+ /**
+- * Symbolic configuration alias resolver with direct self-loop guard.
++ * Symbolic configuration alias resolver with full cycle detection.
+  */
+ public class ConfigAliasResolver {
+     private final Map<String, String> aliases = new HashMap<>();
+@@ -23,7 +25,13 @@
+         if (alias == null || alias.trim().isEmpty()) {
+             throw new IllegalArgumentException("alias must not be blank");
+         }
+-        String key = alias.trim();
++        return resolveWithVisited(alias.trim(), new HashSet<>());
++    }
++
++    private String resolveWithVisited(String key, Set<String> visited) {
++        if (!visited.add(key)) {
++            throw new IllegalStateException("Cyclic alias detected: " + key);
++        }
+         String next = aliases.get(key);
+         if (next == null) {
+             return key;
+@@ -31,6 +39,6 @@
+         if (next.equals(key)) {
+             throw new IllegalStateException("Self-referential alias detected: " + key);
+         }
+-        return resolveAlias(next);
++        return resolveWithVisited(next, visited);
+     }
+ }

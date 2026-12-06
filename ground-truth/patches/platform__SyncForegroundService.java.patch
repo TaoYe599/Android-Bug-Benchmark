@@ -1,0 +1,15 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/SyncForegroundService.java
++++ control/com/desaysv/bugbenchmark/platform/SyncForegroundService.java
+@@ -11,8 +11,10 @@
+ 
+     @Override
+     public int onStartCommand(Intent intent, int flags, int startId) {
+-        String action = intent.getAction();
+-        lastHandledAction = action == null ? "RESTART_RECOVERY" : action;
++        String action = (intent == null || intent.getAction() == null)
++                ? "RESTART_RECOVERY"
++                : intent.getAction();
++        lastHandledAction = action;
+         return START_STICKY;
+     }
+ 

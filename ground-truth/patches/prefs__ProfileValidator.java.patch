@@ -1,0 +1,22 @@
+--- benchmark/com/desaysv/bugbenchmark/prefs/ProfileValidator.java
++++ control/com/desaysv/bugbenchmark/prefs/ProfileValidator.java
+@@ -1,4 +1,7 @@
+ package com.desaysv.bugbenchmark.prefs;
++
++import java.math.BigDecimal;
++import java.math.RoundingMode;
+ 
+ public class ProfileValidator {
+ 
+@@ -9,6 +12,10 @@
+         if (discountPercent < 0 || discountPercent > 100) {
+             throw new IllegalArgumentException("discountPercent must be in [0, 100]");
+         }
+-        return (int) (priceCents * (discountPercent / 100.0));
++        BigDecimal price = BigDecimal.valueOf(priceCents);
++        BigDecimal rate = BigDecimal.valueOf(discountPercent);
++        BigDecimal discount = price.multiply(rate)
++                .divide(BigDecimal.valueOf(100), 0, RoundingMode.HALF_UP);
++        return discount.intValueExact();
+     }
+ }

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:connectedDiagnosticDebugAndroidTest",
+    "-Pandroid.testInstrumentationRunnerArguments.class=com.desaysv.bugbenchmark.DiagnosticObservabilityTest",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "GREEN",
+  "run_id": "20261126T010750185752Z-diagnostic-observability_android-62a8cf9672",
+  "started_utc": "2026-11-26T01:07:29.043367+00:00"
+}

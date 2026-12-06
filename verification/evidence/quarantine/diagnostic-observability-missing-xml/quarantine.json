@@ -1,0 +1,7 @@
+{
+  "run_id": "20261126T010750185752Z-diagnostic-observability_android-62a8cf9672",
+  "reason": "Tooling used the wrong Android Test XML output directory; no raw XML was archived.",
+  "status": "QUARANTINED",
+  "not_used_for_truth": true,
+  "preserved": true
+}

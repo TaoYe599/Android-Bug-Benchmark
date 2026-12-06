@@ -1,0 +1,69 @@
+{
+  "commands": [
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "uninstall",
+        "com.desaysv.bugbenchmark"
+      ],
+      "started_at_utc": "2026-11-25T18:21:04.325577+00:00",
+      "ended_at_utc": "2026-11-25T18:21:04.703020+00:00",
+      "elapsed_seconds": 0.377443,
+      "exit_code": 0,
+      "stdout": "Success\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "install",
+        "-r",
+        "E:\\Projects\\Android Bug Benchmark\\dist\\public\\pockethub-regular-v1.0.apk"
+      ],
+      "started_at_utc": "2026-11-25T18:21:04.703037+00:00",
+      "ended_at_utc": "2026-11-25T18:21:05.372707+00:00",
+      "elapsed_seconds": 0.66967,
+      "exit_code": 0,
+      "stdout": "Performing Streamed Install\nSuccess\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "pm",
+        "clear",
+        "com.desaysv.bugbenchmark"
+      ],
+      "started_at_utc": "2026-11-25T18:21:05.372729+00:00",
+      "ended_at_utc": "2026-11-25T18:21:05.561322+00:00",
+      "elapsed_seconds": 0.188593,
+      "exit_code": 0,
+      "stdout": "Success\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "am",
+        "force-stop",
+        "com.desaysv.bugbenchmark"
+      ],
+      "started_at_utc": "2026-11-25T18:21:05.561344+00:00",
+      "ended_at_utc": "2026-11-25T18:21:05.740699+00:00",
+      "elapsed_seconds": 0.179355,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

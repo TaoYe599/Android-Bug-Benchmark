@@ -1,0 +1,10 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/SessionBinderService.java
++++ control/com/desaysv/bugbenchmark/platform/SessionBinderService.java
+@@ -27,6 +27,7 @@
+         if (incoming == null) {
+             throw new IllegalArgumentException("incoming bundle must not be null");
+         }
++        incoming.setClassLoader(TransferPacket.class.getClassLoader());
+         TransferPacket packet = incoming.getParcelable(KEY_PACKET);
+         if (packet == null) {
+             return "EMPTY";

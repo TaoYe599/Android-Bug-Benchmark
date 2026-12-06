@@ -1,0 +1,10 @@
+--- benchmark/com/desaysv/bugbenchmark/prefs/LocaleFormatter.kt
++++ control/com/desaysv/bugbenchmark/prefs/LocaleFormatter.kt
+@@ -5,6 +5,6 @@
+ class LocaleFormatter {
+     fun normalizeTag(raw: String): String {
+         require(raw.isNotBlank()) { "raw tag must not be blank" }
+-        return raw.trim().lowercase(Locale.getDefault()).replace(' ', '_')
++        return raw.trim().lowercase(Locale.ROOT).replace(' ', '_')
+     }
+ }

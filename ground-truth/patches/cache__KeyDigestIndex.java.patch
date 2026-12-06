@@ -1,0 +1,14 @@
+--- benchmark/com/desaysv/bugbenchmark/cache/KeyDigestIndex.java
++++ control/com/desaysv/bugbenchmark/cache/KeyDigestIndex.java
+@@ -9,10 +9,7 @@
+         if (key == null || key.trim().isEmpty()) {
+             throw new IllegalArgumentException("key must not be blank");
+         }
+-        int current = accessCounts.getOrDefault(key, 0);
+-        int next = current + 1;
+-        accessCounts.put(key, next);
+-        return next;
++        return accessCounts.merge(key, 1, Integer::sum);
+     }
+ 
+     public int getAccessCount(String key) {

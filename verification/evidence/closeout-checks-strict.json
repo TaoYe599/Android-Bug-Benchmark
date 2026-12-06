@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-26T14:39:05.826017+00:00",
+  "strict_manifests": true,
+  "passed": true,
+  "checks": [
+    {
+      "name": "evaluator_tests",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "evaluator/tests",
+        "-v"
+      ],
+      "started_at_utc": "2026-11-26T14:37:26.430388+00:00",
+      "ended_at_utc": "2026-11-26T14:37:56.612259+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_duplicate_defect_id_rejected (test_evaluator.TestManifestValidation.test_duplicate_defect_id_rejected) ... ok\ntest_existing_regular_and_prototype_pass_strict_after_migration (test_evaluator.TestManifestValidation.test_existing_regular_and_prototype_pass_strict_after_migration) ... ok\ntest_l4_defect_requires_10_attempts (test_evaluator.TestManifestValidation.test_l4_defect_requires_10_attempts) ... ok\ntest_missing_contract_and_evidence_rejected (test_evaluator.TestManifestValidation.test_missing_contract_and_evidence_rejected) ... ok\ntest_same_affected_and_fixed_hash_rejected (test_evaluator.TestManifestValidation.test_same_affected_and_fixed_hash_rejected) ... ok\ntest_strict_archive_accepts_empty_log_with_matching_hash (test_evaluator.TestManifestValidation.test_strict_archive_accepts_empty_log_with_matching_hash) ... ok\ntest_strict_historical_source_requires_structured_locator (test_evaluator.TestManifestValidation.test_strict_historical_source_requires_structured_locator) ... ok\ntest_strict_negative_control_coverage_rejects_deletion_and_rebinding (test_evaluator.TestManifestValidation.test_strict_negative_control_coverage_rejects_deletion_and_rebinding) ... ok\ntest_strict_rejects_nonexistent_and_escaping_paths (test_evaluator.TestManifestValidation.test_strict_rejects_nonexistent_and_escaping_paths) ... ok\ntest_strict_rejects_nonexistent_test_method_and_duplicate_control (test_evaluator.TestManifestValidation.test_strict_rejects_nonexistent_test_method_and_duplicate_control) ... ok\ntest_strict_rejects_wrong_evidence_hash_and_missing_archive (test_evaluator.TestManifestValidation.test_strict_rejects_wrong_evidence_hash_and_missing_archive) ... ok\ntest_strict_requires_negative_control_verification_ref (test_evaluator.TestManifestValidation.test_strict_requires_negative_control_verification_ref) ... ok\ntest_valid_manifest_passes (test_evaluator.TestManifestValidation.test_valid_manifest_passes) ... ok\ntest_comparator_rejects_protocol_device_and_seed_mismatches (test_evaluator.TestScoringAndRegressionRules.test_comparator_rejects_protocol_device_and_seed_mismatches) ... ok\ntest_compare_rejects_mismatched_protocol_and_detects_improvement (test_evaluator.TestScoringAndRegressionRules.test_compare_rejects_mismatched_protocol_and_detects_improvement) ... ok\ntest_dedup_same_defect_and_separate_same_exception_different_defects (test_evaluator.TestScoringAndRegressionRules.test_dedup_same_defect_and_separate_same_exception_different_defects) ... ok\ntest_detection_without_probe_on_unsupported_defect_is_not_a_trigger_conflict (test_evaluator.TestScoringAndRegressionRules.test_detection_without_probe_on_unsupported_defect_is_not_a_trigger_conflict) ... ok\ntest_diagnostic_io_error_never_produces_complete_funnel (test_evaluator.TestScoringAndRegressionRules.test_diagnostic_io_error_never_produces_complete_funnel) ... ok\ntest_diagnostic_session_pair_allows_complete_funnel (test_evaluator.TestScoringAndRegressionRules.test_diagnostic_session_pair_allows_complete_funnel) ... ok\ntest_diagnostic_unobservable_defects_are_unknown (test_evaluator.TestScoringAndRegressionRules.test_diagnostic_unobservable_defects_are_unknown) ... ok\ntest_early_stop_vs_env_failure_classification (test_evaluator.TestScoringAndRegressionRules.test_early_stop_vs_env_failure_classification) ... ok\ntest_explicit_min_runs_cannot_lower_formal_requirement (test_evaluator.TestScoringAndRegressionRules.test_explicit_min_runs_cannot_lower_formal_requirement) ... ok\ntest_formal_scorer_rejects_unconsumed_budget (test_evaluator.TestScoringAndRegressionRules.test_formal_scorer_rejects_unconsumed_budget) ... ok\ntest_legacy_adapter_retains_defaults_for_old_samples (test_evaluator.TestScoringAndRegressionRules.test_legacy_adapter_retains_defaults_for_old_samples) ... ok\ntest_missing_evidence_and_version_mismatch_rejected (test_evaluator.TestScoringAndRegressionRules.test_missing_evidence_and_version_mismatch_rejected) ... ok\ntest_mode_minimum_runs_are_not_default_three (test_evaluator.TestScoringAndRegressionRules.test_mode_minimum_runs_are_not_default_three) ... ok\ntest_new_defect_does_not_change_n_or_d_and_unresolved_preserved (test_evaluator.TestScoringAndRegressionRules.test_new_defect_does_not_change_n_or_d_and_unresolved_preserved) ... ok\ntest_oracle_tier_breakdown_and_sanitization (test_evaluator.TestScoringAndRegressionRules.test_oracle_tier_breakdown_and_sanitization) ... ok\ntest_repository_protocol_keeps_budgets_and_lists_frozen_denominator (test_evaluator.TestScoringAndRegressionRules.test_repository_protocol_keeps_budgets_and_lists_frozen_denominator) ... ok\ntest_sanitized_report_contains_no_private_leakage (test_evaluator.TestScoringAndRegressionRules.test_sanitized_report_contains_no_private_leakage) ... ok\ntest_scorer_rejects_protocol_device_and_seed_mismatches (test_evaluator.TestScoringAndRegressionRules.test_scorer_rejects_protocol_device_and_seed_mismatches) ... ok\ntest_skip_evidence_flag_cannot_bypass_strict_finding_evidence (test_evaluator.TestScoringAndRegressionRules.test_skip_evidence_flag_cannot_bypass_strict_finding_evidence) ... ok\ntest_skip_evidence_flag_cannot_bypass_truth_archive (test_evaluator.TestScoringAndRegressionRules.test_skip_evidence_flag_cannot_bypass_truth_archive) ... ok\ntest_strict_adapter_accepts_diagnostic_session_events (test_evaluator.TestScoringAndRegressionRules.test_strict_adapter_accepts_diagnostic_session_events) ... ok\ntest_strict_adapter_rejects_empty_self_reported_evidence (test_evaluator.TestScoringAndRegressionRules.test_strict_adapter_rejects_empty_self_reported_evidence) ... ok\ntest_strict_adapter_rejects_missing_sut_fields (test_evaluator.TestScoringAndRegressionRules.test_strict_adapter_rejects_missing_sut_fields) ... ok\ntest_strict_adapter_rejects_zero_byte_evidence (test_evaluator.TestScoringAndRegressionRules.test_strict_adapter_rejects_zero_byte_evidence) ... ok\ntest_strict_external_negative_controls_are_validated (test_evaluator.TestScoringAndRegressionRules.test_strict_external_negative_controls_are_validated) ... ok\ntest_strict_modes_require_experiment_manifest (test_evaluator.TestScoringAndRegressionRules.test_strict_modes_require_experiment_manifest) ... ok\ntest_structural_exception_match_rejects_arbitrary_signature_suffix (test_evaluator.TestScoringAndRegressionRules.test_structural_exception_match_rejects_arbitrary_signature_suffix) ... ok\ntest_structural_exception_match_uses_class_method_and_exception (test_evaluator.TestScoringAndRegressionRules.test_structural_exception_match_uses_class_method_and_exception) ... ok\ntest_sut_cannot_shrink_frozen_denominator (test_evaluator.TestScoringAndRegressionRules.test_sut_cannot_shrink_frozen_denominator) ... ok\ntest_target_process_crash_is_invalid_without_claiming_target_defect (test_evaluator.TestScoringAndRegressionRules.test_target_process_crash_is_invalid_without_claiming_target_defect) ... ok\ntest_tool_failure_is_distinct_from_target_defect_early_stop (test_evaluator.TestScoringAndRegressionRules.test_tool_failure_is_distinct_from_target_defect_early_stop) ... ok\ntest_triggered_not_reported_not_counted_and_normal_rejection_is_fp (test_evaluator.TestScoringAndRegressionRules.test_triggered_not_reported_not_counted_and_normal_rejection_is_fp) ... ok\ntest_zero_reports_no_divide_by_zero (test_evaluator.TestScoringAndRegressionRules.test_zero_reports_no_divide_by_zero) ... ok\n\n----------------------------------------------------------------------\nRan 46 tests in 29.577s\n\nOK\n"
+    },
+    {
+      "name": "verification_tests",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "verification/tests",
+        "-v"
+      ],
+      "started_at_utc": "2026-11-26T14:37:56.612279+00:00",
+      "ended_at_utc": "2026-11-26T14:38:01.674821+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"out\": \"C:\\\\Users\\\\uid06068\\\\AppData\\\\Local\\\\Temp\\\\tmpuwu24o2_\\\\checks.json\",\n  \"passed\": false,\n  \"failed\": [\n    \"verification_tests\"\n  ]\n}\n",
+      "stderr": "test_evidence_manifest_detects_tampering_and_escape (test_audit_formal_baseline.FormalBaselineAuditTests.test_evidence_manifest_detects_tampering_and_escape) ... ok\ntest_report_audit_recomputes_metrics_and_rejects_leakage (test_audit_formal_baseline.FormalBaselineAuditTests.test_report_audit_recomputes_metrics_and_rejects_leakage) ... ok\ntest_round_audit_rejects_budget_protocol_and_source_failures (test_audit_formal_baseline.FormalBaselineAuditTests.test_round_audit_rejects_budget_protocol_and_source_failures) ... ok\ntest_running_or_missing_baseline_is_open_not_pass (test_audit_formal_baseline.FormalBaselineAuditTests.test_running_or_missing_baseline_is_open_not_pass) ... ok\ntest_valid_formal_round_passes_independent_audit (test_audit_formal_baseline.FormalBaselineAuditTests.test_valid_formal_round_passes_independent_audit) ... ok\ntest_blind_report_uses_blind_suites_and_truth_control_refs (test_blind_summary.BlindSummaryTests.test_blind_report_uses_blind_suites_and_truth_control_refs) ... ok\ntest_failed_or_skipped_test_is_not_pass (test_diagnostic_observability_archive.DiagnosticObservabilityArchiveTests.test_failed_or_skipped_test_is_not_pass) ... ok\ntest_summary_uses_archived_raw_xml (test_diagnostic_observability_archive.DiagnosticObservabilityArchiveTests.test_summary_uses_archived_raw_xml) ... ok\ntest_complete_archive_generates_verified_and_hashes_every_evidence_file (test_evidence_pipeline.EvidencePipelineTests.test_complete_archive_generates_verified_and_hashes_every_evidence_file) ... ok\ntest_historical_issue_locator_is_preserved (test_evidence_pipeline.EvidencePipelineTests.test_historical_issue_locator_is_preserved) ... ok\ntest_l4_requires_ten_attempts (test_evidence_pipeline.EvidencePipelineTests.test_l4_requires_ten_attempts) ... ok\ntest_legacy_json_is_registered_without_claiming_raw_xml (test_evidence_pipeline.EvidencePipelineTests.test_legacy_json_is_registered_without_claiming_raw_xml) ... ok\ntest_missing_xml_is_not_verified (test_evidence_pipeline.EvidencePipelineTests.test_missing_xml_is_not_verified) ... ok\ntest_no_raw_archive_preserves_existing_frozen_manifests (test_evidence_pipeline.EvidencePipelineTests.test_no_raw_archive_preserves_existing_frozen_manifests) ... ok\ntest_official_contract_is_not_counted_as_historical_defect (test_evidence_pipeline.EvidencePipelineTests.test_official_contract_is_not_counted_as_historical_defect) ... ok\ntest_reuse_requires_matching_hash_and_config (test_evidence_pipeline.EvidencePipelineTests.test_reuse_requires_matching_hash_and_config) ... ok\ntest_successes_below_three_is_quarantined (test_evidence_pipeline.EvidencePipelineTests.test_successes_below_three_is_quarantined) ... ok\ntest_wrong_failure_cause_is_quarantined (test_evidence_pipeline.EvidencePipelineTests.test_wrong_failure_cause_is_quarantined) ... ok\ntest_wrong_hash_is_not_verified (test_evidence_pipeline.EvidencePipelineTests.test_wrong_hash_is_not_verified) ... ok\ntest_wrong_test_key_is_open (test_evidence_pipeline.EvidencePipelineTests.test_wrong_test_key_is_open) ... ok\ntest_hashes_assets_and_reports_open_experiments (test_generate_release_manifest.ReleaseManifestTests.test_hashes_assets_and_reports_open_experiments) ... ok\ntest_missing_asset_is_recorded (test_generate_release_manifest.ReleaseManifestTests.test_missing_asset_is_recorded) ... ok\ntest_failed_check_returns_nonzero_and_writes_report (test_run_closeout_checks.CloseoutChecksTests.test_failed_check_returns_nonzero_and_writes_report) ... ok\ntest_device_mismatch_is_reported (test_run_experiment.ExperimentRunnerTests.test_device_mismatch_is_reported) ... ok\ntest_device_unavailable_and_initial_state_checks (test_run_experiment.ExperimentRunnerTests.test_device_unavailable_and_initial_state_checks) ... ok\ntest_evidence_seal_covers_raw_files_and_status (test_run_experiment.ExperimentRunnerTests.test_evidence_seal_covers_raw_files_and_status) ... ok\ntest_initial_state_hash_is_deterministic (test_run_experiment.ExperimentRunnerTests.test_initial_state_hash_is_deterministic) ... ok\ntest_manifest_contains_frozen_protocol_fields (test_run_experiment.ExperimentRunnerTests.test_manifest_contains_frozen_protocol_fields) ... ok\ntest_manifest_uses_only_verified_truth_ids (test_run_experiment.ExperimentRunnerTests.test_manifest_uses_only_verified_truth_ids) ... ok\ntest_monitor_never_reports_running_without_live_runner (test_run_experiment.ExperimentRunnerTests.test_monitor_never_reports_running_without_live_runner) ... ok\ntest_nonempty_output_requires_explicit_resume (test_run_experiment.ExperimentRunnerTests.test_nonempty_output_requires_explicit_resume) ... ok\ntest_report_command_uses_scored_directory (test_run_experiment.ExperimentRunnerTests.test_report_command_uses_scored_directory) ... ok\ntest_required_runs_and_budget_come_from_protocol (test_run_experiment.ExperimentRunnerTests.test_required_runs_and_budget_come_from_protocol) ... ok\ntest_resume_rejects_changed_frozen_inputs (test_run_experiment.ExperimentRunnerTests.test_resume_rejects_changed_frozen_inputs) ... ok\ntest_score_command_uses_experiment_manifest (test_run_experiment.ExperimentRunnerTests.test_score_command_uses_experiment_manifest) ... ok\ntest_scoring_report_adds_protocol_fields_without_mutating_raw (test_run_experiment.ExperimentRunnerTests.test_scoring_report_adds_protocol_fields_without_mutating_raw) ... ok\ntest_uninstall_is_idempotent_when_package_is_absent (test_run_experiment.ExperimentRunnerTests.test_uninstall_is_idempotent_when_package_is_absent) ... ok\ntest_valid_scored_run_requires_cleanup_and_mode_evidence (test_run_experiment.ExperimentRunnerTests.test_valid_scored_run_requires_cleanup_and_mode_evidence) ... ok\n\n----------------------------------------------------------------------\nRan 38 tests in 3.737s\n\nOK\n"
+    },
+    {
+      "name": "diagnostics_tests",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "diagnostics/tests",
+        "-v"
+      ],
+      "started_at_utc": "2026-11-26T14:38:01.674837+00:00",
+      "ended_at_utc": "2026-11-26T14:38:02.243672+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_complete_normal_and_detected_funnel (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_complete_normal_and_detected_funnel) ... ok\ntest_corrupt_json_is_incomplete_and_unknown (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_corrupt_json_is_incomplete_and_unknown) ... ok\ntest_detected_without_trigger_needs_review (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_detected_without_trigger_needs_review) ... ok\ntest_missing_end_is_incomplete_not_zero (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_missing_end_is_incomplete_not_zero) ... ok\ntest_missing_log_is_incomplete (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_missing_log_is_incomplete) ... ok\ntest_sequence_and_run_conflicts_fail_closed (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_sequence_and_run_conflicts_fail_closed) ... ok\ntest_truncated_final_record_is_incomplete (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_truncated_final_record_is_incomplete) ... ok\ntest_unknown_and_io_error_are_partial_unknown (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_unknown_and_io_error_are_partial_unknown) ... ok\ntest_unsupported_defects_are_unknown_not_zero (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_unsupported_defects_are_unknown_not_zero) ... ok\ntest_unsupported_detection_does_not_require_missing_probe (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_unsupported_detection_does_not_require_missing_probe) ... ok\ntest_zero_denominator_uses_evaluator_na_semantics (test_analyze_diagnostics.AnalyzeDiagnosticsTest.test_zero_denominator_uses_evaluator_na_semantics) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.014s\n\nOK\n"
+    },
+    {
+      "name": "reference_explorer_tests",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools/tests",
+        "-v"
+      ],
+      "started_at_utc": "2026-11-26T14:38:02.243688+00:00",
+      "ended_at_utc": "2026-11-26T14:38:03.612220+00:00",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_android_has_no_answer_library_or_unseeded_random (test_reference_explorer.AndroidStaticTests.test_android_has_no_answer_library_or_unseeded_random) ... ok\ntest_settings_and_module_wiring (test_reference_explorer.AndroidStaticTests.test_settings_and_module_wiring) ... ok\ntest_static_and_runtime_evidence_stay_distinct (test_reference_explorer.AndroidStaticTests.test_static_and_runtime_evidence_stay_distinct) ... ok\ntest_bad_apk_fails_closed (test_reference_explorer.ApkTests.test_bad_apk_fails_closed) ... ok\ntest_crc_failure_is_rejected (test_reference_explorer.ApkTests.test_crc_failure_is_rejected) ... ok\ntest_declared_size_and_table_bounds_are_checked (test_reference_explorer.ApkTests.test_declared_size_and_table_bounds_are_checked) ... ok\ntest_dex_table_offset_is_checked (test_reference_explorer.ApkTests.test_dex_table_offset_is_checked) ... ok\ntest_duplicate_dex_names_are_rejected (test_reference_explorer.ApkTests.test_duplicate_dex_names_are_rejected) ... D:\\Environment\\Python\\Python314\\Lib\\zipfile\\__init__.py:1755: UserWarning: Duplicate name: 'classes.dex'\n  return self._open_to_write(zinfo, force_zip64=force_zip64)\nok\ntest_repository_apk_dex_tables_are_valid (test_reference_explorer.ApkTests.test_repository_apk_dex_tables_are_valid) ... ok\ntest_truncated_dex_header_is_rejected (test_reference_explorer.ApkTests.test_truncated_dex_header_is_rejected) ... ok\ntest_valid_multidex_hashes (test_reference_explorer.ApkTests.test_valid_multidex_hashes) ... ok\ntest_zip_without_dex_is_rejected (test_reference_explorer.ApkTests.test_zip_without_dex_is_rejected) ... ok\ntest_accepts_only_generic_fields (test_reference_explorer.ConfigTests.test_accepts_only_generic_fields) ... ok\ntest_example_config_is_valid (test_reference_explorer.ConfigTests.test_example_config_is_valid) ... ok\ntest_rejects_answer_fields_recursively (test_reference_explorer.ConfigTests.test_rejects_answer_fields_recursively) ... ok\ntest_rejects_answer_values_and_unknown_fields (test_reference_explorer.ConfigTests.test_rejects_answer_values_and_unknown_fields) ... ok\ntest_rejects_duplicate_keys (test_reference_explorer.ConfigTests.test_rejects_duplicate_keys) ... ok\ntest_rejects_wrong_types_and_limits (test_reference_explorer.ConfigTests.test_rejects_wrong_types_and_limits) ... ok\ntest_bad_apk_fails_before_output_or_build (test_reference_explorer.HostTests.test_bad_apk_fails_before_output_or_build) ... ok\ntest_bad_config_exits_nonzero (test_reference_explorer.HostTests.test_bad_config_exits_nonzero) ... ok\ntest_cli_help_documents_usage_without_readme (test_reference_explorer.HostTests.test_cli_help_documents_usage_without_readme) ... ok\ntest_formal_config_is_valid (test_reference_explorer.HostTests.test_formal_config_is_valid) ... ok\ntest_conversion_is_adapter_readable (test_reference_explorer.ReportTests.test_conversion_is_adapter_readable) ... ok\ntest_empty_auxiliary_log_is_archived_but_not_claimed_as_evidence (test_reference_explorer.ReportTests.test_empty_auxiliary_log_is_archived_but_not_claimed_as_evidence) ... ok\ntest_malformed_runtime_report_fails_closed (test_reference_explorer.ReportTests.test_malformed_runtime_report_fails_closed) ... ok\ntest_missing_runtime_report_fails_closed (test_reference_explorer.ReportTests.test_missing_runtime_report_fails_closed) ... ok\ntest_seed_arguments_are_deterministic (test_reference_explorer.ReportTests.test_seed_arguments_are_deterministic) ... ok\ntest_static_and_success_events_are_not_findings (test_reference_explorer.ReportTests.test_static_and_success_events_are_not_findings) ... ok\n\n----------------------------------------------------------------------\nRan 28 tests in 0.107s\n\nOK\n"
+    },
+    {
+      "name": "regular_truth",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "evaluator",
+        "validate",
+        "--manifest",
+        "ground-truth/regular-v1.1.json",
+        "--strict",
+        "--check-evidence-files"
+      ],
+      "started_at_utc": "2026-11-26T14:38:03.612240+00:00",
+      "ended_at_utc": "2026-11-26T14:38:26.338661+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"valid\": true,\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"summary\": {\n    \"benchmark_version\": \"regular-v1.1\",\n    \"total_defects\": 100,\n    \"verified_defects\": 100,\n    \"category_counts\": {\n      \"android_lifecycle\": 6,\n      \"bounds_collection\": 8,\n      \"business_recovery\": 5,\n      \"component_ipc\": 7,\n      \"concurrency_async\": 10,\n      \"jni_native\": 5,\n      \"null_init\": 9,\n      \"numeric_time\": 7,\n      \"parse_serialization\": 8,\n      \"persistence_consistency\": 8,\n      \"recursion_termination\": 6,\n      \"resource_accumulation\": 6,\n      \"state_sequence\": 9,\n      \"type_contract\": 6\n    },\n    \"trigger_level_counts\": {\n      \"L1\": 20,\n      \"L2\": 22,\n      \"L3\": 30,\n      \"L4\": 15,\n      \"L5\": 13\n    },\n    \"symptom_counts\": {\n      \"crash\": 45,\n      \"non_crash\": 55\n    },\n    \"origin_counts\": {\n      \"engineered\": 75,\n      \"real_historical_abstract\": 25\n    },\n    \"status_counts\": {\n      \"VERIFIED\": 100\n    },\n    \"strict\": true\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "prototype_truth",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "evaluator",
+        "validate",
+        "--manifest",
+        "ground-truth/prototype-v0.1.json",
+        "--strict",
+        "--check-evidence-files"
+      ],
+      "started_at_utc": "2026-11-26T14:38:26.338679+00:00",
+      "ended_at_utc": "2026-11-26T14:38:32.231279+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"valid\": true,\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"summary\": {\n    \"benchmark_version\": \"prototype-v0.1\",\n    \"total_defects\": 12,\n    \"verified_defects\": 12,\n    \"category_counts\": {\n      \"android_lifecycle\": 1,\n      \"bounds_collection\": 1,\n      \"component_ipc\": 1,\n      \"concurrency_async\": 2,\n      \"null_init\": 1,\n      \"numeric_time\": 1,\n      \"parse_serialization\": 1,\n      \"persistence_consistency\": 1,\n      \"recursion_termination\": 1,\n      \"resource_accumulation\": 2\n    },\n    \"trigger_level_counts\": {\n      \"L1\": 3,\n      \"L2\": 3,\n      \"L3\": 2,\n      \"L4\": 2,\n      \"L5\": 2\n    },\n    \"symptom_counts\": {\n      \"crash\": 3,\n      \"non_crash\": 9\n    },\n    \"origin_counts\": {\n      \"engineered\": 6,\n      \"real_historical_abstract\": 6\n    },\n    \"status_counts\": {\n      \"VERIFIED\": 12\n    },\n    \"strict\": true\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "blind_truth",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "evaluator",
+        "validate",
+        "--manifest",
+        "ground-truth/blind-v1.1.json",
+        "--strict",
+        "--check-evidence-files"
+      ],
+      "started_at_utc": "2026-11-26T14:38:32.231296+00:00",
+      "ended_at_utc": "2026-11-26T14:38:38.543622+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"valid\": true,\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"summary\": {\n    \"benchmark_version\": \"blind-v1.1\",\n    \"total_defects\": 25,\n    \"verified_defects\": 25,\n    \"category_counts\": {\n      \"android_lifecycle\": 2,\n      \"business_recovery\": 4,\n      \"component_ipc\": 2,\n      \"concurrency_async\": 3,\n      \"numeric_time\": 2,\n      \"parse_serialization\": 4,\n      \"persistence_consistency\": 2,\n      \"resource_accumulation\": 1,\n      \"state_sequence\": 4,\n      \"type_contract\": 1\n    },\n    \"trigger_level_counts\": {\n      \"L1\": 6,\n      \"L2\": 8,\n      \"L3\": 7,\n      \"L4\": 3,\n      \"L5\": 1\n    },\n    \"symptom_counts\": {\n      \"crash\": 2,\n      \"non_crash\": 23\n    },\n    \"origin_counts\": {\n      \"engineered\": 25\n    },\n    \"status_counts\": {\n      \"VERIFIED\": 25\n    },\n    \"strict\": true\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "diagnostic_truth",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "-m",
+        "evaluator",
+        "validate",
+        "--manifest",
+        "ground-truth/diagnostic-v1.1.json",
+        "--strict",
+        "--check-evidence-files"
+      ],
+      "started_at_utc": "2026-11-26T14:38:38.543639+00:00",
+      "ended_at_utc": "2026-11-26T14:39:01.671964+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"valid\": true,\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"summary\": {\n    \"benchmark_version\": \"regular-v1.1-diagnostic\",\n    \"total_defects\": 100,\n    \"verified_defects\": 100,\n    \"category_counts\": {\n      \"android_lifecycle\": 6,\n      \"bounds_collection\": 8,\n      \"business_recovery\": 5,\n      \"component_ipc\": 7,\n      \"concurrency_async\": 10,\n      \"jni_native\": 5,\n      \"null_init\": 9,\n      \"numeric_time\": 7,\n      \"parse_serialization\": 8,\n      \"persistence_consistency\": 8,\n      \"recursion_termination\": 6,\n      \"resource_accumulation\": 6,\n      \"state_sequence\": 9,\n      \"type_contract\": 6\n    },\n    \"trigger_level_counts\": {\n      \"L1\": 20,\n      \"L2\": 22,\n      \"L3\": 30,\n      \"L4\": 15,\n      \"L5\": 13\n    },\n    \"symptom_counts\": {\n      \"crash\": 45,\n      \"non_crash\": 55\n    },\n    \"origin_counts\": {\n      \"engineered\": 75,\n      \"real_historical_abstract\": 25\n    },\n    \"status_counts\": {\n      \"VERIFIED\": 100\n    },\n    \"strict\": true\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "benchmark_apk_audit",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "verification/audit_apk_leakage.py",
+        "--apk",
+        "dist/public/pockethub-regular-v1.1.apk"
+      ],
+      "started_at_utc": "2026-11-26T14:39:01.671979+00:00",
+      "ended_at_utc": "2026-11-26T14:39:02.352461+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"apk_path\": \"dist\\\\public\\\\pockethub-regular-v1.1.apk\",\n  \"apk_sha256\": \"b7ce39d6b739adecb59d165a2a40f7f8449cd9d5d2b9de1d77d12cf102ef769b\",\n  \"apk_size_bytes\": 2727265,\n  \"manifest_present\": true,\n  \"dex_files\": [\n    \"classes.dex\",\n    \"classes10.dex\",\n    \"classes11.dex\",\n    \"classes12.dex\",\n    \"classes2.dex\",\n    \"classes3.dex\",\n    \"classes4.dex\",\n    \"classes5.dex\",\n    \"classes6.dex\",\n    \"classes7.dex\",\n    \"classes8.dex\",\n    \"classes9.dex\"\n  ],\n  \"native_libs\": [],\n  \"leak_count\": 0,\n  \"leaks\": [],\n  \"missing_expected_business_classes\": [],\n  \"allow_diagnostic\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "blind_apk_audit",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "verification/audit_apk_leakage.py",
+        "--apk",
+        "dist/blind/pockethub-blind-v1.1.apk"
+      ],
+      "started_at_utc": "2026-11-26T14:39:02.352478+00:00",
+      "ended_at_utc": "2026-11-26T14:39:03.626330+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"apk_path\": \"dist\\\\blind\\\\pockethub-blind-v1.1.apk\",\n  \"apk_sha256\": \"e4a479aab088caf694799a2254c0f444dda9251c8d96adacb3ea25ad4008b000\",\n  \"apk_size_bytes\": 2761828,\n  \"manifest_present\": true,\n  \"dex_files\": [\n    \"classes.dex\",\n    \"classes10.dex\",\n    \"classes11.dex\",\n    \"classes12.dex\",\n    \"classes13.dex\",\n    \"classes2.dex\",\n    \"classes3.dex\",\n    \"classes4.dex\",\n    \"classes5.dex\",\n    \"classes6.dex\",\n    \"classes7.dex\",\n    \"classes8.dex\",\n    \"classes9.dex\"\n  ],\n  \"native_libs\": [],\n  \"leak_count\": 0,\n  \"leaks\": [],\n  \"missing_expected_business_classes\": [],\n  \"allow_diagnostic\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "control_apk_audit",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "verification/audit_apk_leakage.py",
+        "--apk",
+        "app/build/outputs/apk/control/debug/app-control-debug.apk"
+      ],
+      "started_at_utc": "2026-11-26T14:39:03.626349+00:00",
+      "ended_at_utc": "2026-11-26T14:39:04.452211+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"apk_path\": \"app\\\\build\\\\outputs\\\\apk\\\\control\\\\debug\\\\app-control-debug.apk\",\n  \"apk_sha256\": \"25ec88f3b01d0c913fbb3b3881b830be8a5df8854c8a31c49787a8ea98b427dd\",\n  \"apk_size_bytes\": 2733837,\n  \"manifest_present\": true,\n  \"dex_files\": [\n    \"classes.dex\",\n    \"classes10.dex\",\n    \"classes11.dex\",\n    \"classes12.dex\",\n    \"classes2.dex\",\n    \"classes3.dex\",\n    \"classes4.dex\",\n    \"classes5.dex\",\n    \"classes6.dex\",\n    \"classes7.dex\",\n    \"classes8.dex\",\n    \"classes9.dex\"\n  ],\n  \"native_libs\": [],\n  \"leak_count\": 0,\n  \"leaks\": [],\n  \"missing_expected_business_classes\": [],\n  \"allow_diagnostic\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "diagnostic_apk_audit",
+      "command": [
+        "D:\\Environment\\Python\\Python314\\python.exe",
+        "verification/audit_apk_leakage.py",
+        "--apk",
+        "app/build/outputs/apk/diagnostic/debug/app-diagnostic-debug.apk",
+        "--allow-diagnostic"
+      ],
+      "started_at_utc": "2026-11-26T14:39:04.452230+00:00",
+      "ended_at_utc": "2026-11-26T14:39:05.825996+00:00",
+      "exit_code": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"apk_path\": \"app\\\\build\\\\outputs\\\\apk\\\\diagnostic\\\\debug\\\\app-diagnostic-debug.apk\",\n  \"apk_sha256\": \"3215fb113dbe3463a66bb4f89d0e59b14d803622a86dad83be972adcab982ddd\",\n  \"apk_size_bytes\": 2747256,\n  \"manifest_present\": true,\n  \"dex_files\": [\n    \"classes.dex\",\n    \"classes10.dex\",\n    \"classes11.dex\",\n    \"classes12.dex\",\n    \"classes13.dex\",\n    \"classes2.dex\",\n    \"classes3.dex\",\n    \"classes4.dex\",\n    \"classes5.dex\",\n    \"classes6.dex\",\n    \"classes7.dex\",\n    \"classes8.dex\",\n    \"classes9.dex\"\n  ],\n  \"native_libs\": [],\n  \"leak_count\": 0,\n  \"leaks\": [],\n  \"missing_expected_business_classes\": [],\n  \"allow_diagnostic\": true\n}\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "apk_sha256": "36a5ce117dbaf7ada5c236d0e1a0fdf4116c602f72bb7c6e171210dc026723a7",
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBlindDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind14_failedWorkClaimStillReachesTerminalState",
+    "--continue",
+    "--console=plain"
+  ],
+  "complete": true,
+  "config": {
+    "device_serial": "68a077ab",
+    "extra_args": [
+      "--tests",
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest.blind14_failedWorkClaimStillReachesTerminalState",
+      "--continue"
+    ],
+    "flavor": "blind",
+    "kind": "repeatability_jvm",
+    "rerun": true,
+    "tasks": [
+      ":app:testBlindDebugUnitTest"
+    ]
+  },
+  "config_sha256": "25fcf09c2dfb17881274c3bd1334c3a88da1030c65c80addcc0bb6d82b460b04",
+  "device_serial": "68a077ab",
+  "exit_codes": [
+    1
+  ],
+  "expected_outcome": "RED",
+  "finished_utc": "2026-11-25T15:41:05.544103+00:00",
+  "flavor": "blind",
+  "kind": "repeatability_jvm",
+  "path": "runs/20261125T154105526166Z-blind-repeatability_jvm-68f626b138",
+  "run_id": "20261125T154105526166Z-blind-repeatability_jvm-68f626b138",
+  "run_index": null,
+  "started_utc": "2026-11-25T15:40:57.505555+00:00",
+  "trial_index": 10,
+  "xml_parse_errors": [],
+  "xml_paths": [
+    "junit/jvm/TEST-com.desaysv.bugbenchmark.BlindBusinessContractTest.xml"
+  ]
+}

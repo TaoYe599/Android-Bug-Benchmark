@@ -1,0 +1,1 @@
+{"budget_seconds":28800.0,"max_calls":100000000,"max_depth":16,"max_events":20000,"method_patterns":[".*"],"package_prefixes":["com.desaysv.bugbenchmark"],"safe_mode":true,"seed":20261125,"target_package":"com.desaysv.bugbenchmark"}

@@ -1,0 +1,41 @@
+--- benchmark/com/desaysv/bugbenchmark/telemetry/RollingTelemetryRing.java
++++ control/com/desaysv/bugbenchmark/telemetry/RollingTelemetryRing.java
+@@ -1,7 +1,7 @@
+ package com.desaysv.bugbenchmark.telemetry;
+ 
+ /**
+- * Fixed-capacity rolling telemetry sample ring with threshold window compaction.
++ * Fixed-capacity rolling telemetry sample ring with wrap-around indexing.
+  */
+ public class RollingTelemetryRing {
+     public static final int CAPACITY = 32;
+@@ -17,19 +17,9 @@
+         if (value < 0L) {
+             throw new IllegalArgumentException("value must be non-negative");
+         }
+-        if (writePos == CAPACITY) {
+-            compactWindow();
+-        }
+         slots[writePos] = value;
+-        writePos++;
++        writePos = (writePos + 1) % CAPACITY;
+         totalRecorded++;
+-    }
+-
+-    private void compactWindow() {
+-        for (int i = 0; i < CAPACITY; i++) {
+-            slots[i] = slots[i + 1];
+-        }
+-        writePos = CAPACITY - 1;
+     }
+ 
+     public synchronized int getTotalRecorded() {
+@@ -40,6 +30,7 @@
+         if (totalRecorded == 0) {
+             return -1L;
+         }
+-        return slots[Math.max(0, writePos - 1)];
++        int lastIdx = (writePos - 1 + CAPACITY) % CAPACITY;
++        return slots[lastIdx];
+     }
+ }

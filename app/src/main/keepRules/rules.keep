@@ -1,0 +1,3 @@
+# Keep all PocketHub benchmark business classes, methods, and Android components intact.
+-keep class com.desaysv.bugbenchmark.** { *; }
+-keepattributes Signature,InnerClasses,EnclosingMethod,LineNumberTable,SourceFile

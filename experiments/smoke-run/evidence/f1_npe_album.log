@@ -1,0 +1,3 @@
+java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.String java.lang.String.trim()' on a null object reference
+    at com.desaysv.bugbenchmark.media.MediaTrack.formatDisplaySubtitle(MediaTrack.java:43)
+Input: MediaTrack("trk-smoke", "Solo", null, 120000L)

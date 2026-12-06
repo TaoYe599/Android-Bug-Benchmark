@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "public_dir": "E:\\Projects\\Android Bug Benchmark\\dist\\public",
+  "checked_file_count": 3,
+  "errors": [],
+  "warnings": [],
+  "acl_info": {
+    "platform": "win32",
+    "os_account_verified": false,
+    "ground_truth_acl_sample": [
+      "E:\\Projects\\Android Bug Benchmark\\ground-truth NT AUTHORITY\\Authenticated Users:(I)(OI)(CI)(F)",
+      "                                               NT AUTHORITY\\SYSTEM:(I)(OI)(CI)(F)",
+      "                                               BUILTIN\\Administrators:(I)(OI)(CI)(F)",
+      "                                               BUILTIN\\Users:(I)(OI)(CI)(F)",
+      "",
+      "Successfully processed 1 files; Failed processing 0 files"
+    ]
+  }
+}

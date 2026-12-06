@@ -1,0 +1,21 @@
+{
+  "schema_version": "diagnostic-observability-summary-v1",
+  "run_id": "20261126T132410117874Z-diagnostic-observability_android-e5046a9aff",
+  "test_class": "com.desaysv.bugbenchmark.DiagnosticObservabilityTest",
+  "totals": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "suites": [
+    {
+      "name": "",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "passed": true
+}

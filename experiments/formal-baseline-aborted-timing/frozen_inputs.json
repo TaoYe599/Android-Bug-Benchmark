@@ -1,0 +1,12 @@
+{
+  "dist/public/pockethub-regular-v1.0.apk": "b1281663aa610dcebf3a6c61619e0627c7f7cb0baf9a21e1111454e5f76bd902",
+  "ground-truth/regular-v1.0.json": "4b6dffa33f9642b2100f14f921b1e05624dd738f23c5bb177eb1197c088de8b0",
+  "experiments/protocol-v1.0.json": "3288c246f8eceba4735af4ebebd8895971005274b61bdc45d4fb587aebd0c9e1",
+  "tools/reference_explorer_formal_config.json": "a4350a654c10da6b9e92096bb518d6aa03e011f71a539c6137128e88ec5b486c",
+  "tools/reference_explorer.py": "21b5f0897878847eaa38b1a935f690a3678d4cb991713e6118dc20d09d318043",
+  "explorer/build.gradle.kts": "719e9504916d78dbbb7b0002546fa907c2912229b406a58d29ffc7109806ebaa",
+  "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/RuntimeExplorer.java": "3876fe513bd6d1df24c80999c71ff65862c125bc47b6d45290bd15c45118161c",
+  "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/DexInventory.java": "0597447f0e4f37f229b1eeb18846e971edfa3af2a0a93077ea1f85f327c95fe1",
+  "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/ExplorerConfig.java": "3f67d7fd0dfaf8138f912fef3e1c78bf4710834d7a9edaa90f73193c480658d0",
+  "explorer/src/main/java/com/desaysv/bugbenchmark/explorer/ReferenceExplorerTest.java": "5e429b86251b9be0b188e17755c3941e165dbc06d4bb1391726658af6dc18819"
+}

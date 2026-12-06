@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "benchmark_source": "archive-v1 benchmark repeatability",
+  "diagnostic_source": "archive-v1 diagnostic perturbation",
+  "trials_per_defect": 10,
+  "results": [
+    {
+      "test": "verify036_batchExecutorDrainWithBudgetStopsAtDeadline",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify037_mainThreadInspectorDoesNotStallUiThread",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify045_syncJournalOppositeTransfersNoDeadlock",
+      "benchmark": {
+        "attempts": 20,
+        "reproduced": 4
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 8
+      }
+    },
+    {
+      "test": "verify046_priorityWorkQueueConcurrentThreadSafety",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify048_batchExecutorLateListenerStillReceivesResult",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify067_syncJournalCompactPreservesConcurrentAppends",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify068_artworkCacheRespectsMaxEntriesBound",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify069_noteLedgerDaoClosesSqliteCursors",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify070_exportBroadcastReceiverUnsubscribesCleanly",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify075_packetMarshallerRoundTripsPayload",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify076_sharedSegmentChannelClosesNativeSharedMemoryFds",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify078_deltaMergerRollbackOnBatchFailureAtomic",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify079_rateLimiterRejectedOversizedBurstPreservesTokens",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    },
+    {
+      "test": "verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid",
+      "benchmark": {
+        "attempts": 10,
+        "reproduced": 10
+      },
+      "diagnostic": {
+        "attempts": 10,
+        "reproduced": 10
+      }
+    }
+  ],
+  "conclusion": "PASS_FOR_21_INCONCLUSIVE_045",
+  "notes": [
+    "ABB-REG-045 is probabilistic. Benchmark and Diagnostic SyncJournal sources are byte-identical and contain no probe. The 4/20 vs 8/10 difference is treated as inconclusive timing variance, not evidence of diagnostic equivalence or a new defect."
+  ]
+}

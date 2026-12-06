@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "mode": "formal",
+  "status": "OPEN",
+  "reason": "BLOCKED_DEVICE_UNAVAILABLE",
+  "required_valid_runs": 10,
+  "valid_scored_runs": 0,
+  "valid_run_ids": [],
+  "reused_valid_runs": 0,
+  "budget_seconds_per_run": 28800,
+  "runs": [
+    {
+      "run_id": "formal-20261126T031558Z-01",
+      "status": "CLEANUP_FAILED",
+      "explorer_exit_code": 2,
+      "score_exit_code": 0,
+      "budget_seconds": 28800,
+      "cleanup_ok": false
+    },
+    {
+      "run_id": "formal-20261126T050608Z-02",
+      "status": "BLOCKED_DEVICE_UNAVAILABLE",
+      "error": "error: device '68a077ab' not found\n"
+    }
+  ],
+  "report_exit_code": 1,
+  "blocking": true,
+  "finished_at_utc": "2026-11-26T05:06:09.552184+00:00",
+  "sealed_evidence_files": 54
+}

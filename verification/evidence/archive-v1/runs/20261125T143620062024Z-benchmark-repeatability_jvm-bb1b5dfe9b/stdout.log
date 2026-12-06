@@ -1,0 +1,75 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preBenchmarkDebugBuild UP-TO-DATE
+> Task :app:preBenchmarkDebugUnitTestBuild UP-TO-DATE
+> Task :app:mapBenchmarkDebugSourceSetPaths UP-TO-DATE
+> Task :app:javaPreCompileBenchmarkDebug UP-TO-DATE
+> Task :app:extractDeepLinksBenchmarkDebug UP-TO-DATE
+> Task :app:generateBenchmarkDebugResources UP-TO-DATE
+> Task :app:createBenchmarkDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:javaPreCompileBenchmarkDebugUnitTest UP-TO-DATE
+> Task :app:packageBenchmarkDebugResources UP-TO-DATE
+> Task :app:checkBenchmarkDebugAarMetadata UP-TO-DATE
+> Task :app:processBenchmarkDebugNavigationResources UP-TO-DATE
+> Task :app:mergeBenchmarkDebugResources UP-TO-DATE
+> Task :app:parseBenchmarkDebugLocalResources UP-TO-DATE
+> Task :app:compileBenchmarkDebugNavigationResources UP-TO-DATE
+> Task :app:generateBenchmarkDebugRFile UP-TO-DATE
+> Task :app:processBenchmarkDebugMainManifest UP-TO-DATE
+> Task :app:processBenchmarkDebugManifest UP-TO-DATE
+> Task :app:processBenchmarkDebugManifestForPackage UP-TO-DATE
+> Task :app:processBenchmarkDebugResources UP-TO-DATE
+> Task :app:compileBenchmarkDebugKotlin UP-TO-DATE
+> Task :app:compressBenchmarkDebugJavaRes UP-TO-DATE
+> Task :app:compileBenchmarkDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleBenchmarkDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleBenchmarkDebugClassesToCompileJar UP-TO-DATE
+> Task :app:compileBenchmarkDebugUnitTestKotlin NO-SOURCE
+> Task :app:compressBenchmarkDebugUnitTestJavaRes NO-SOURCE
+> Task :app:extractBenchmarkDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:compileBenchmarkDebugUnitTestJavaWithJavac UP-TO-DATE
+
+> Task :app:testBenchmarkDebugUnitTest
+
+ContractVerificationUnitTest > verify067_syncJournalCompactPreservesConcurrentAppends FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:692
+
+ContractVerificationUnitTest > verify046_priorityWorkQueueConcurrentThreadSafety FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:545
+
+ContractVerificationUnitTest > verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:635
+
+ContractVerificationUnitTest > verify078_deltaMergerRollbackOnBatchFailureAtomic FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:750
+
+ContractVerificationUnitTest > verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:581
+
+ContractVerificationUnitTest > verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:627
+
+ContractVerificationUnitTest > verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:714
+
+ContractVerificationUnitTest > verify068_artworkCacheRespectsMaxEntriesBound FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:702
+
+ContractVerificationUnitTest > verify036_batchExecutorDrainWithBudgetStopsAtDeadline FAILED
+    java.util.concurrent.TimeoutException at ContractVerificationUnitTest.java:371
+
+ContractVerificationUnitTest > verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:472
+
+ContractVerificationUnitTest > verify048_batchExecutorLateListenerStillReceivesResult FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:595
+
+ContractVerificationUnitTest > verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:767
+
+ContractVerificationUnitTest > verify079_rateLimiterRejectedOversizedBurstPreservesTokens FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:758
+
+> Task :app:testBenchmarkDebugUnitTest FAILED
+25 actionable tasks: 1 executed, 24 up-to-date
+Configuration cache entry reused.

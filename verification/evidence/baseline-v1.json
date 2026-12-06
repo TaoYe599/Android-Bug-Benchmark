@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "baseline_id": "pre-closeout-20261125",
+  "generated_utc": "2026-11-25T11:19:10.114389+00:00",
+  "legacy_evidence_status": "LEGACY_AGGREGATE",
+  "assets": {
+    "app/build/outputs/apk/benchmark/debug/app-benchmark-debug.apk": {
+      "exists": true,
+      "sha256": "b8554e958b576d6ca506143516d349797ef79739c1946595e36f8b24801c9019"
+    },
+    "app/build/outputs/apk/control/debug/app-control-debug.apk": {
+      "exists": true,
+      "sha256": "8237a25d478d17255d0cf8f95a111054e66b7cfabe7e839530ba230b62994b10"
+    },
+    "app/build/outputs/apk/diagnostic/debug/app-diagnostic-debug.apk": {
+      "exists": true,
+      "sha256": "0afcec2d2be854e794dfc911d5d828c7da928b89b6414c22c5c33c29d5103072"
+    },
+    "ground-truth/regular-v1.0.json": {
+      "exists": true,
+      "sha256": "60f838e2b49b0409f70ab867f6e96809bfe77725dfe530916dbcc57acfcb1ff8"
+    },
+    "ground-truth/prototype-v0.1.json": {
+      "exists": true,
+      "sha256": "a00b5ea87efe716a2aa460ad0d8011c92f64c6f5a8ac328dc4035a4876def051"
+    },
+    "ground-truth/negative-controls-v1.0.json": {
+      "exists": true,
+      "sha256": "4e13fe79f82d254d38c29a2269ce6f03ba101c631d35e1175ff31e855426f8d1"
+    },
+    "verification/evidence/benchmark_run1.json": {
+      "exists": true,
+      "sha256": "05756c2da7314220f0d058152f7dd5ccc66becf8292a09e82ce9fcdf2051c6f8"
+    },
+    "verification/evidence/benchmark_run2.json": {
+      "exists": true,
+      "sha256": "c8eb004701beaef8b9d679cf3aea30a27efa192a34e36d29a6e386cdb91debec"
+    },
+    "verification/evidence/benchmark_run3.json": {
+      "exists": true,
+      "sha256": "a2c6f0281c018d30a8ccc77f00cc27aab8f799e4f665966409e3c6455a545626"
+    },
+    "verification/evidence/control_run1.json": {
+      "exists": true,
+      "sha256": "0f6304849df6fc11b12a091ea2c72fb553c4a24d6a89dc00c3e6cf3c711f8d37"
+    },
+    "verification/evidence/control_run2.json": {
+      "exists": true,
+      "sha256": "b05554fce2c99dc8ba16e8413a93006c3ee4275dfcb3287ce938ad9db496c084"
+    },
+    "verification/evidence/control_run3.json": {
+      "exists": true,
+      "sha256": "b14fdbe4ad51c6763e3a82806d3d8e7f89d9d008f54570ca3552fb9c668e7285"
+    },
+    "verification/evidence/repeatability_summary.json": {
+      "exists": true,
+      "sha256": "7bf2eed24e7e374cfbe767f40846000cb8d888049b661ae8723f6ecc6e5f6442"
+    },
+    "experiments/protocol-v1.0.json": {
+      "exists": true,
+      "sha256": "a90104b2adddd24144c284569cbb0c2b0beb74c7885d5b0684cb3197926c5a13"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "apk_sha256": "b1281663aa610dcebf3a6c61619e0627c7f7cb0baf9a21e1111454e5f76bd902",
+  "apk_bytes": 13531601,
+  "dex_files": [
+    {
+      "entry": "classes.dex",
+      "bytes": 11367920,
+      "sha256": "71511de27ab726103af0a4d417134cfb17502f95a01e9edce1d572b90ceb7e23",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes10.dex",
+      "bytes": 4520,
+      "sha256": "08b06651d4ad62af7c51b2b7b7cb6d9940a5a3f7e58e5bcd537f8460e2dcd670",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes11.dex",
+      "bytes": 78212,
+      "sha256": "20c198b7bb6369d19c21ba3d7be9cbd75e7274703cd417505ef005f2bdf30c5a",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes2.dex",
+      "bytes": 515484,
+      "sha256": "3cf49fe3d16323ccd48e34314b696f9e5807ef5c077287042c7976f9e88ccc61",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes3.dex",
+      "bytes": 17296,
+      "sha256": "5d66a18e7dbe1a76f656f8d3dd3d50d30ac58cfb750c35a41df636ae8a9bd895",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes4.dex",
+      "bytes": 8336,
+      "sha256": "15b3e38564745c49c20582cc27403d1cd15d2ddd248bda7a27eb56cdd56bc789",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes5.dex",
+      "bytes": 5764,
+      "sha256": "4d9f8ef6e1525f623b7766c015c4645f0bb9e2038ed96d116eccb402d5d9e048",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes6.dex",
+      "bytes": 28712,
+      "sha256": "1787733be5902efaf509262f083bda5d8aafb7717719fbcc0976cd06ac7b594e",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes7.dex",
+      "bytes": 9708,
+      "sha256": "14654f650aae5dde91a74ae775eea3c360b020b094f900a9186c4948df00d1aa",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes8.dex",
+      "bytes": 8648,
+      "sha256": "2f707185a1472e500da3af2384e23ee7454a78d745f3bd46126f3ea8efd70ecf",
+      "zip_crc_verified": true
+    },
+    {
+      "entry": "classes9.dex",
+      "bytes": 10576,
+      "sha256": "40a5360fed81272e1a8835d93ed936a2901592d52bde1c85e897b1401b12c5b2",
+      "zip_crc_verified": true
+    }
+  ]
+}

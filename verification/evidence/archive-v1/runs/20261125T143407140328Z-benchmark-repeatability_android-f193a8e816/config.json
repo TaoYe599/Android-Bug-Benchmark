@@ -1,0 +1,13 @@
+{
+  "device_serial": "68a077ab",
+  "extra_args": [
+    "-Pandroid.testInstrumentationRunnerArguments.class=com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify037_mainThreadInspectorDoesNotStallUiThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify069_noteLedgerDaoClosesSqliteCursors,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify070_exportBroadcastReceiverUnsubscribesCleanly,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify075_packetMarshallerRoundTripsPayload,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify076_sharedSegmentChannelClosesNativeSharedMemoryFds",
+    "--continue"
+  ],
+  "flavor": "benchmark",
+  "kind": "repeatability_android",
+  "rerun": true,
+  "tasks": [
+    ":app:connectedBenchmarkDebugAndroidTest"
+  ]
+}

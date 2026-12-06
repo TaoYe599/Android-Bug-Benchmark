@@ -1,0 +1,11 @@
+--- benchmark/com/desaysv/bugbenchmark/schedule/TimeZoneWindow.java
++++ control/com/desaysv/bugbenchmark/schedule/TimeZoneWindow.java
+@@ -6,7 +6,7 @@
+         if (utcOffsetMinutes < -720 || utcOffsetMinutes > 840) {
+             throw new IllegalArgumentException("utcOffsetMinutes out of valid range: " + utcOffsetMinutes);
+         }
+-        return localEpochMillis + (utcOffsetMinutes * 60_000L);
++        return localEpochMillis - (utcOffsetMinutes * 60_000L);
+     }
+ 
+     public long toLocalEpochMillis(long utcEpochMillis, int utcOffsetMinutes) {

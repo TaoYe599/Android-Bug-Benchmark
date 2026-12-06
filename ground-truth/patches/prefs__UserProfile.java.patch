@@ -1,0 +1,31 @@
+--- benchmark/com/desaysv/bugbenchmark/prefs/UserProfile.java
++++ control/com/desaysv/bugbenchmark/prefs/UserProfile.java
+@@ -35,7 +35,10 @@
+     }
+ 
+     public String getPrimaryContactDomain(boolean preferBackup) {
+-        String email = preferBackup ? contactInfo.getBackupEmail().trim() : contactInfo.getPrimaryEmail();
++        String email = contactInfo.getPrimaryEmail();
++        if (preferBackup && contactInfo.getBackupEmail() != null && contactInfo.getBackupEmail().contains("@")) {
++            email = contactInfo.getBackupEmail().trim();
++        }
+         int at = email.indexOf('@');
+         return at >= 0 ? email.substring(at + 1) : "";
+     }
+@@ -45,7 +48,7 @@
+         if (this == o) {
+             return true;
+         }
+-        if (!(o instanceof UserProfile)) {
++        if (o == null || getClass() != o.getClass()) {
+             return false;
+         }
+         UserProfile that = (UserProfile) o;
+@@ -54,6 +57,6 @@
+ 
+     @Override
+     public int hashCode() {
+-        return Objects.hash(userId);
++        return Objects.hash(getClass(), userId);
+     }
+ }

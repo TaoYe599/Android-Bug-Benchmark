@@ -1,0 +1,13 @@
+{
+  "device_serial": "68a077ab",
+  "extra_args": [
+    "--continue"
+  ],
+  "flavor": "control",
+  "kind": "paired",
+  "rerun": true,
+  "tasks": [
+    ":app:testControlDebugUnitTest",
+    ":app:connectedControlDebugAndroidTest"
+  ]
+}

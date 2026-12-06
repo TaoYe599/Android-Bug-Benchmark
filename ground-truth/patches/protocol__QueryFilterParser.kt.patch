@@ -1,0 +1,18 @@
+--- benchmark/com/desaysv/bugbenchmark/protocol/QueryFilterParser.kt
++++ control/com/desaysv/bugbenchmark/protocol/QueryFilterParser.kt
+@@ -35,8 +35,13 @@
+         while (i < inner.length) {
+             val ch = inner[i]
+             if (ch == '\\') {
+-                out.append(inner[i + 1])
+-                i += 2
++                if (i + 1 < inner.length) {
++                    out.append(inner[i + 1])
++                    i += 2
++                } else {
++                    out.append('\\')
++                    i += 1
++                }
+             } else {
+                 out.append(ch)
+                 i += 1

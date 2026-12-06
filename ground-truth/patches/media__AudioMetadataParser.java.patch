@@ -1,0 +1,27 @@
+--- benchmark/com/desaysv/bugbenchmark/media/AudioMetadataParser.java
++++ control/com/desaysv/bugbenchmark/media/AudioMetadataParser.java
+@@ -9,7 +9,8 @@
+         if (maxLen < 0) {
+             throw new IllegalArgumentException("maxLen must be non-negative");
+         }
+-        return rawTag.substring(0, maxLen);
++        int end = Math.min(maxLen, rawTag.length());
++        return rawTag.substring(0, end);
+     }
+ 
+     public long parseDurationTag(String formatted) {
+@@ -25,6 +26,14 @@
+                 throw new IllegalArgumentException("Invalid mm:ss duration: " + formatted);
+             }
+             return (mins * 60L + secs) * 1000L;
++        } else if (parts.length == 3) {
++            long hours = Long.parseLong(parts[0].trim());
++            long mins = Long.parseLong(parts[1].trim());
++            long secs = Long.parseLong(parts[2].trim());
++            if (hours < 0 || mins < 0 || mins >= 60 || secs < 0 || secs >= 60) {
++                throw new IllegalArgumentException("Invalid hh:mm:ss duration: " + formatted);
++            }
++            return (hours * 3600L + mins * 60L + secs) * 1000L;
+         }
+         throw new IllegalArgumentException("Unsupported duration format: " + formatted);
+     }

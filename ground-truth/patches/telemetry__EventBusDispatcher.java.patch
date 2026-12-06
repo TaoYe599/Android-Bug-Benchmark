@@ -1,0 +1,13 @@
+--- benchmark/com/desaysv/bugbenchmark/telemetry/EventBusDispatcher.java
++++ control/com/desaysv/bugbenchmark/telemetry/EventBusDispatcher.java
+@@ -38,8 +38,9 @@
+         if (list == null || list.isEmpty()) {
+             return 0;
+         }
++        List<EventListener> snapshot = new ArrayList<>(list);
+         int delivered = 0;
+-        for (EventListener listener : list) {
++        for (EventListener listener : snapshot) {
+             listener.onEvent(cleanTopic, payload == null ? "" : payload);
+             delivered++;
+         }

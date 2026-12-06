@@ -1,0 +1,11 @@
+--- benchmark/com/desaysv/bugbenchmark/schedule/ReminderCoordinator.java
++++ control/com/desaysv/bugbenchmark/schedule/ReminderCoordinator.java
+@@ -10,7 +10,7 @@
+         if (venue == null) {
+             return event.getTitle() + " @ Unassigned";
+         }
+-        if (includeRoom) {
++        if (includeRoom && venue.getRoomCode() != null && !venue.getRoomCode().trim().isEmpty()) {
+             return event.getTitle() + " @ " + venue.getBuilding() + " (" + venue.getRoomCode().trim() + ")";
+         }
+         return event.getTitle() + " @ " + venue.getBuilding();

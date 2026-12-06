@@ -1,0 +1,15 @@
+--- benchmark/com/desaysv/bugbenchmark/protocol/TelemetryFrameParser.java
++++ control/com/desaysv/bugbenchmark/protocol/TelemetryFrameParser.java
+@@ -40,9 +40,9 @@
+         if (frame[frame.length - 1] != expectedChecksum) {
+             throw new IllegalArgumentException("Telemetry frame checksum mismatch");
+         }
+-        int payloadLen = (frame[3] << 8) | frame[4];
+-        if (payloadLen + 6 > frame.length) {
+-            throw new IllegalArgumentException("Declared payload exceeds frame boundary");
++        int payloadLen = ((frame[3] & 0xFF) << 8) | (frame[4] & 0xFF);
++        if (payloadLen + 6 != frame.length) {
++            throw new IllegalArgumentException("Declared payload length does not match frame");
+         }
+         byte[] payload = new byte[payloadLen];
+         System.arraycopy(frame, 5, payload, 0, payloadLen);

@@ -1,0 +1,34 @@
+--- benchmark/com/desaysv/bugbenchmark/sync/SyncRecord.kt
++++ control/com/desaysv/bugbenchmark/sync/SyncRecord.kt
+@@ -1,5 +1,6 @@
+ package com.desaysv.bugbenchmark.sync
+ 
++import java.util.Collections
+ import java.util.Locale
+ 
+ class SyncRecord(
+@@ -7,7 +8,7 @@
+     val updatedAt: Long,
+     tags: List<String> = emptyList()
+ ) {
+-    private val storedTags: List<String> = tags
++    private val storedTags: List<String> = Collections.unmodifiableList(ArrayList(tags))
+ 
+     init {
+         require(recordId.isNotBlank()) { "recordId must not be blank" }
+@@ -16,13 +17,13 @@
+     fun getTags(): List<String> = storedTags
+ 
+     fun copyWithTags(newTags: MutableList<String>): SyncRecord {
+-        return SyncRecord(recordId, updatedAt, newTags)
++        return SyncRecord(recordId, updatedAt, ArrayList(newTags))
+     }
+ 
+     fun mergePayloadMetadata(javaMetadata: Map<String, String?>): Map<String, String> {
+         val result = LinkedHashMap<String, String>()
+         for ((k, v) in javaMetadata) {
+-            val normalized = v!!.trim().uppercase(Locale.ROOT)
++            val normalized = v?.trim()?.uppercase(Locale.ROOT) ?: ""
+             result[k] = normalized
+         }
+         return result

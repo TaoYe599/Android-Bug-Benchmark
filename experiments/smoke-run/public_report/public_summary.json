@@ -1,0 +1,209 @@
+{
+  "report_type": "SANITIZED_PUBLIC_EXPERIMENT_SUMMARY",
+  "summary": {
+    "tool_name": "generic-method-explorer-smoke",
+    "tool_version": "0.1.0-smoke",
+    "benchmark_version": "prototype-v0.1",
+    "apk_sha256": "b8554e958b576d6ca506143516d349797ef79739c1946595e36f8b24801c9019",
+    "budget_seconds": 900.0,
+    "device_profile": {
+      "serial": "68a077ab",
+      "model": "desaysv_iCockpit_system",
+      "api_level": 34,
+      "abi": "arm64-v8a"
+    },
+    "total_runs": 1,
+    "valid_runs": 1,
+    "env_failure_run_ids": [],
+    "N": 12,
+    "detection_rate_stats": {
+      "median": 33.33,
+      "iqr": 0.0,
+      "q1": 33.33,
+      "q3": 33.33,
+      "min": 33.33,
+      "max": 33.33
+    },
+    "cumulative_dedup_detected": 4,
+    "cumulative_dedup_detection_rate_pct": 33.33,
+    "cumulative_note": "Cross-run deduplicated cumulative rate; NOT a per-run average.",
+    "fp_stats": {
+      "median": 1.0,
+      "iqr": 0.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "unresolved_stats": {
+      "median": 1.0,
+      "iqr": 0.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "evidence_rate_stats": {
+      "median": 75.0,
+      "iqr": 0.0,
+      "q1": 75.0,
+      "q3": 75.0,
+      "min": 75.0,
+      "max": 75.0
+    },
+    "per_run_summaries": [
+      {
+        "run_id": "smoke-proto-20261125-01",
+        "validity": "VALID",
+        "run_status": "COMPLETED",
+        "D": 4,
+        "N": 12,
+        "detection_rate_pct": 33.33,
+        "FP": 1,
+        "U": 1,
+        "valid_evidence_rate_pct": 75.0
+      }
+    ]
+  },
+  "runs": [
+    {
+      "report_type": "SANITIZED_PUBLIC_SUMMARY",
+      "run_id": "smoke-proto-20261125-01",
+      "tool_name": "generic-method-explorer-smoke",
+      "tool_version": "0.1.0-smoke",
+      "benchmark_version": "prototype-v0.1",
+      "apk_sha256": "b8554e958b576d6ca506143516d349797ef79739c1946595e36f8b24801c9019",
+      "run_mode": "smoke",
+      "run_status": "COMPLETED",
+      "validity": "VALID",
+      "budget_seconds": 900.0,
+      "elapsed_seconds": 900.0,
+      "metrics": {
+        "N": 12,
+        "D": 4,
+        "E": 3,
+        "TP": 4,
+        "FP": 1,
+        "U": 1,
+        "new_defects_confirmed": 0,
+        "detection_rate_pct": 33.33,
+        "valid_evidence_rate_pct": 75.0,
+        "precision_pct": 80.0
+      },
+      "breakdowns": {
+        "category": {
+          "android_lifecycle": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "bounds_collection": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "component_ipc": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "concurrency_async": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "null_init": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "numeric_time": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "parse_serialization": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "persistence_consistency": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "recursion_termination": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "resource_accumulation": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          }
+        },
+        "trigger_level": {
+          "L1": {
+            "detected": 3,
+            "total": 3,
+            "rate_pct": 100.0
+          },
+          "L2": {
+            "detected": 1,
+            "total": 3,
+            "rate_pct": 33.33
+          },
+          "L3": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "L4": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          },
+          "L5": {
+            "suppressed": true,
+            "reason": "bucket_total < 3"
+          }
+        },
+        "symptom_type": {
+          "crash": {
+            "detected": 2,
+            "total": 3,
+            "rate_pct": 66.67
+          },
+          "non_crash": {
+            "detected": 2,
+            "total": 9,
+            "rate_pct": 22.22
+          }
+        },
+        "origin": {
+          "real_historical_abstract": {
+            "detected": 4,
+            "total": 12,
+            "rate_pct": 33.33
+          }
+        }
+      },
+      "discovery_curve": [
+        {
+          "time_sec": 900,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 3600,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 7200,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 14400,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 28800,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        }
+      ]
+    }
+  ]
+}

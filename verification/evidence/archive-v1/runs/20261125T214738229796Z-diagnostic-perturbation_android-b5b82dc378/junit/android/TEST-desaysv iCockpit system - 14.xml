@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="8" failures="8" errors="0" skipped="0" time="0.000" timestamp="2026-11-25T21:47:29" hostname="localhost">
+  <testsuite name="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" tests="8" failures="8" errors="0" skipped="0" time="3.201" timestamp="2026-11-25T21:47:29" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="verify075_packetMarshallerRoundTripsPayload" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.010">
+      <failure>array lengths differed, expected.length=18 actual.length=0; arrays first differed at element [0]; expected:&lt;65&gt; but was:&lt;end of array&gt;
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:89)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:28)
+	at org.junit.Assert.internalArrayEquals(Assert.java:534)
+	at org.junit.Assert.assertArrayEquals(Assert.java:343)
+	at org.junit.Assert.assertArrayEquals(Assert.java:354)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.verify075_packetMarshallerRoundTripsPayload(AndroidContractVerificationInstrumentedTest.java:409)
+	... 32 trimmed
+Caused by: java.lang.AssertionError: expected:&lt;65&gt; but was:&lt;end of array&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:87)
+	... 38 more
+</failure>
+    </testcase>
+    <testcase name="verify037_mainThreadInspectorDoesNotStallUiThread" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="1.248">
+      <failure>java.lang.AssertionError: UI thread stalled for 1234ms
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.verify037_mainThreadInspectorDoesNotStallUiThread(AndroidContractVerificationInstrumentedTest.java:89)
+</failure>
+    </testcase>
+    <testcase name="verify070_exportBroadcastReceiverUnsubscribesCleanly" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.009">
+      <failure>java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.verify070_exportBroadcastReceiverUnsubscribesCleanly(AndroidContractVerificationInstrumentedTest.java:359)
+</failure>
+    </testcase>
+    <testcase name="verify069_noteLedgerDaoClosesSqliteCursors" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.225">
+      <failure>java.lang.AssertionError: SQLite Cursor leak detected by StrictMode expected:&lt;0&gt; but was:&lt;2&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:647)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.verify069_noteLedgerDaoClosesSqliteCursors(AndroidContractVerificationInstrumentedTest.java:343)
+</failure>
+    </testcase>
+    <testcase name="verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.830">
+      <failure>java.lang.NullPointerException: Attempt to invoke virtual method 'void android.widget.TextView.setText(java.lang.CharSequence)' on a null object reference
+	at com.desaysv.bugbenchmark.platform.MediaDetailActivity.deliverAsyncMetadata(MediaDetailActivity.java:88)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.lambda$verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy$0(AndroidContractVerificationInstrumentedTest.java:116)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest$$ExternalSyntheticLambda11.run(D8$$SyntheticClass:0)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at android.app.Instrumentation$SyncRunnable.run(Instrumentation.java:2420)
+	at android.os.Handler.handleCallback(Handler.java:958)
+	at android.os.Handler.dispatchMessage(Handler.java:99)
+	at android.os.Looper.loopOnce(Looper.java:205)
+	at android.os.Looper.loop(Looper.java:294)
+	at android.app.ActivityThread.main(ActivityThread.java:8301)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:556)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:986)
+</failure>
+    </testcase>
+    <testcase name="verify076_sharedSegmentChannelClosesNativeSharedMemoryFds" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.016">
+      <failure>java.lang.AssertionError: SharedMemory native FD leak detected: before=99, after=139
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.verify076_sharedSegmentChannelClosesNativeSharedMemoryFds(AndroidContractVerificationInstrumentedTest.java:422)
+</failure>
+    </testcase>
+    <testcase name="verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.015">
+      <failure>java.lang.AssertionError: FileInputStream FD leak detected: before=139, after=178
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak(AndroidContractVerificationInstrumentedTest.java:381)
+</failure>
+    </testcase>
+    <testcase name="verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.848">
+      <failure>java.lang.AssertionError: Background status post threw: android.view.ViewRootImpl$CalledFromWrongThreadException: Only the original thread that created a view hierarchy can touch its views. Expected: main Calling: Thread-2 expected null, but was:&lt;android.view.ViewRootImpl$CalledFromWrongThreadException: Only the original thread that created a view hierarchy can touch its views. Expected: main Calling: Thread-2&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotNull(Assert.java:756)
+	at org.junit.Assert.assertNull(Assert.java:738)
+	at com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest.verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread(AndroidContractVerificationInstrumentedTest.java:247)
+</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

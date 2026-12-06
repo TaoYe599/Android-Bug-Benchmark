@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\Environment\\Python\\Python314\\python.exe",
+    "E:\\Projects\\Android Bug Benchmark\\verification\\audit_formal_baseline.py",
+    "--baseline-dir",
+    "E:\\Projects\\Android Bug Benchmark\\experiments\\formal-baseline",
+    "--out",
+    "E:\\Projects\\Android Bug Benchmark\\verification\\evidence\\formal-baseline-audit.json"
+  ],
+  "started_at_utc": "2026-11-26T05:07:01.142751+00:00",
+  "ended_at_utc": "2026-11-26T05:07:02.199942+00:00",
+  "exit_code": 2,
+  "stdout": "{\n  \"out\": \"E:\\\\Projects\\\\Android Bug Benchmark\\\\verification\\\\evidence\\\\formal-baseline-audit.json\",\n  \"status\": \"OPEN\",\n  \"errors\": [\n    \"BASELINE_NOT_COMPLETE: OPEN\",\n    \"INSUFFICIENT_VALID_RUNS\",\n    \"INVALID_VALID_RUN_ID_LIST\",\n    \"REPORT_GENERATION_FAILED\",\n    \"NO_SCORED_RUNS_FOR_REPORT_AUDIT\"\n  ]\n}\n",
+  "stderr": ""
+}

@@ -1,0 +1,23 @@
+--- benchmark/com/desaysv/bugbenchmark/telemetry/RateWindowCounter.java
++++ control/com/desaysv/bugbenchmark/telemetry/RateWindowCounter.java
+@@ -17,12 +17,15 @@
+     }
+ 
+     public boolean tryAdmit() {
+-        if (admitted.get() >= maxPerWindow) {
+-            return false;
++        while (true) {
++            int current = admitted.get();
++            if (current >= maxPerWindow) {
++                return false;
++            }
++            if (admitted.compareAndSet(current, current + 1)) {
++                return true;
++            }
+         }
+-        Thread.yield();
+-        admitted.incrementAndGet();
+-        return true;
+     }
+ 
+     public int getAdmittedCount() {

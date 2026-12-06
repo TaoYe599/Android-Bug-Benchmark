@@ -1,0 +1,44 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/DeepLinkDispatcher.java
++++ control/com/desaysv/bugbenchmark/platform/DeepLinkDispatcher.java
+@@ -27,14 +27,36 @@
+             return "home:0";
+         }
+         if ("/play".equals(path)) {
+-            int priority = 0;
+-            Bundle extras = intent.getExtras();
+-            if (extras != null && extras.containsKey(EXTRA_PRIORITY)) {
+-                priority = (Integer) extras.get(EXTRA_PRIORITY);
+-            }
++            int priority = parsePriority(intent.getExtras());
+             String track = uri.getQueryParameter("track");
+             return "play:" + (track == null ? "default" : track) + ":" + priority;
+         }
+         return "route:" + path.substring(1);
+     }
++
++    @SuppressWarnings("deprecation")
++    private static int parsePriority(Bundle extras) {
++        if (extras == null || !extras.containsKey(EXTRA_PRIORITY)) {
++            return 0;
++        }
++        Object raw = extras.get(EXTRA_PRIORITY);
++        if (raw instanceof Number) {
++            return ((Number) raw).intValue();
++        }
++        if (raw instanceof String) {
++            String text = ((String) raw).trim().toLowerCase();
++            if ("high".equals(text)) {
++                return 2;
++            }
++            if ("normal".equals(text)) {
++                return 1;
++            }
++            try {
++                return Integer.parseInt(text);
++            } catch (NumberFormatException ignored) {
++                return 0;
++            }
++        }
++        return 0;
++    }
+ }

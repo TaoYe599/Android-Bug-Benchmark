@@ -1,0 +1,37 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preBlindDebugBuild UP-TO-DATE
+> Task :app:preBlindDebugUnitTestBuild UP-TO-DATE
+> Task :app:createBlindDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:javaPreCompileBlindDebug UP-TO-DATE
+> Task :app:mapBlindDebugSourceSetPaths UP-TO-DATE
+> Task :app:extractDeepLinksBlindDebug UP-TO-DATE
+> Task :app:javaPreCompileBlindDebugUnitTest UP-TO-DATE
+> Task :app:generateBlindDebugResources UP-TO-DATE
+> Task :app:packageBlindDebugResources UP-TO-DATE
+> Task :app:checkBlindDebugAarMetadata UP-TO-DATE
+> Task :app:processBlindDebugNavigationResources UP-TO-DATE
+> Task :app:compileBlindDebugNavigationResources UP-TO-DATE
+> Task :app:parseBlindDebugLocalResources UP-TO-DATE
+> Task :app:mergeBlindDebugResources UP-TO-DATE
+> Task :app:generateBlindDebugRFile UP-TO-DATE
+> Task :app:processBlindDebugMainManifest UP-TO-DATE
+> Task :app:processBlindDebugManifest UP-TO-DATE
+> Task :app:processBlindDebugManifestForPackage UP-TO-DATE
+> Task :app:processBlindDebugResources UP-TO-DATE
+> Task :app:compileBlindDebugKotlin UP-TO-DATE
+> Task :app:compressBlindDebugJavaRes UP-TO-DATE
+> Task :app:compileBlindDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleBlindDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleBlindDebugClassesToCompileJar UP-TO-DATE
+> Task :app:compileBlindDebugUnitTestKotlin NO-SOURCE
+> Task :app:compressBlindDebugUnitTestJavaRes NO-SOURCE
+> Task :app:extractBlindDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:compileBlindDebugUnitTestJavaWithJavac UP-TO-DATE
+
+> Task :app:testBlindDebugUnitTest FAILED
+
+BlindBusinessContractTest > blind13_barrierRecoversAfterTimeout FAILED
+    java.util.concurrent.BrokenBarrierException at BlindBusinessContractTest.java:222
+25 actionable tasks: 1 executed, 24 up-to-date
+Configuration cache entry reused.

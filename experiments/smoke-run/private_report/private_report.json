@@ -1,0 +1,372 @@
+{
+  "summary": {
+    "tool_name": "generic-method-explorer-smoke",
+    "tool_version": "0.1.0-smoke",
+    "benchmark_version": "prototype-v0.1",
+    "apk_sha256": "b8554e958b576d6ca506143516d349797ef79739c1946595e36f8b24801c9019",
+    "budget_seconds": 900.0,
+    "device_profile": {
+      "serial": "68a077ab",
+      "model": "desaysv_iCockpit_system",
+      "api_level": 34,
+      "abi": "arm64-v8a"
+    },
+    "applicable_defect_ids": [
+      "ABB-REG-001",
+      "ABB-REG-012",
+      "ABB-REG-018",
+      "ABB-REG-022",
+      "ABB-REG-033",
+      "ABB-REG-044",
+      "ABB-REG-045",
+      "ABB-REG-051",
+      "ABB-REG-056",
+      "ABB-REG-062",
+      "ABB-REG-068",
+      "ABB-REG-069"
+    ],
+    "total_runs": 1,
+    "valid_runs": 1,
+    "env_failure_run_ids": [],
+    "N": 12,
+    "detection_rate_stats": {
+      "median": 33.33,
+      "iqr": 0.0,
+      "q1": 33.33,
+      "q3": 33.33,
+      "min": 33.33,
+      "max": 33.33
+    },
+    "cumulative_dedup_detected": 4,
+    "cumulative_dedup_detection_rate_pct": 33.33,
+    "cumulative_note": "Cross-run deduplicated cumulative rate; NOT a per-run average.",
+    "fp_stats": {
+      "median": 1.0,
+      "iqr": 0.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "unresolved_stats": {
+      "median": 1.0,
+      "iqr": 0.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "evidence_rate_stats": {
+      "median": 75.0,
+      "iqr": 0.0,
+      "q1": 75.0,
+      "q3": 75.0,
+      "min": 75.0,
+      "max": 75.0
+    },
+    "per_run_summaries": [
+      {
+        "run_id": "smoke-proto-20261125-01",
+        "validity": "VALID",
+        "run_status": "COMPLETED",
+        "D": 4,
+        "N": 12,
+        "detection_rate_pct": 33.33,
+        "FP": 1,
+        "U": 1,
+        "valid_evidence_rate_pct": 75.0
+      }
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "smoke-proto-20261125-01",
+      "tool_name": "generic-method-explorer-smoke",
+      "tool_version": "0.1.0-smoke",
+      "benchmark_version": "prototype-v0.1",
+      "apk_sha256": "b8554e958b576d6ca506143516d349797ef79739c1946595e36f8b24801c9019",
+      "run_mode": "smoke",
+      "run_status": "COMPLETED",
+      "stop_reason": "BUDGET_REACHED",
+      "validity": "VALID",
+      "budget_seconds": 900.0,
+      "elapsed_seconds": 900.0,
+      "device_profile": {
+        "serial": "68a077ab",
+        "model": "desaysv_iCockpit_system",
+        "api_level": 34,
+        "abi": "arm64-v8a"
+      },
+      "applicable_defect_ids": [
+        "ABB-REG-001",
+        "ABB-REG-012",
+        "ABB-REG-018",
+        "ABB-REG-022",
+        "ABB-REG-033",
+        "ABB-REG-044",
+        "ABB-REG-045",
+        "ABB-REG-051",
+        "ABB-REG-056",
+        "ABB-REG-062",
+        "ABB-REG-068",
+        "ABB-REG-069"
+      ],
+      "metrics": {
+        "N": 12,
+        "D": 4,
+        "E": 3,
+        "TP": 4,
+        "FP": 1,
+        "U": 1,
+        "new_defects_confirmed": 0,
+        "detection_rate_pct": 33.33,
+        "valid_evidence_rate_pct": 75.0,
+        "precision_pct": 80.0
+      },
+      "breakdowns": {
+        "category": {
+          "android_lifecycle": {
+            "detected": 0,
+            "total": 1,
+            "rate_pct": 0.0
+          },
+          "bounds_collection": {
+            "detected": 1,
+            "total": 1,
+            "rate_pct": 100.0
+          },
+          "component_ipc": {
+            "detected": 1,
+            "total": 1,
+            "rate_pct": 100.0
+          },
+          "concurrency_async": {
+            "detected": 0,
+            "total": 2,
+            "rate_pct": 0.0
+          },
+          "null_init": {
+            "detected": 1,
+            "total": 1,
+            "rate_pct": 100.0
+          },
+          "numeric_time": {
+            "detected": 0,
+            "total": 1,
+            "rate_pct": 0.0
+          },
+          "parse_serialization": {
+            "detected": 1,
+            "total": 1,
+            "rate_pct": 100.0
+          },
+          "persistence_consistency": {
+            "detected": 0,
+            "total": 1,
+            "rate_pct": 0.0
+          },
+          "recursion_termination": {
+            "detected": 0,
+            "total": 1,
+            "rate_pct": 0.0
+          },
+          "resource_accumulation": {
+            "detected": 0,
+            "total": 2,
+            "rate_pct": 0.0
+          }
+        },
+        "trigger_level": {
+          "L1": {
+            "detected": 3,
+            "total": 3,
+            "rate_pct": 100.0
+          },
+          "L2": {
+            "detected": 1,
+            "total": 3,
+            "rate_pct": 33.33
+          },
+          "L3": {
+            "detected": 0,
+            "total": 2,
+            "rate_pct": 0.0
+          },
+          "L4": {
+            "detected": 0,
+            "total": 2,
+            "rate_pct": 0.0
+          },
+          "L5": {
+            "detected": 0,
+            "total": 2,
+            "rate_pct": 0.0
+          }
+        },
+        "symptom_type": {
+          "crash": {
+            "detected": 2,
+            "total": 3,
+            "rate_pct": 66.67
+          },
+          "non_crash": {
+            "detected": 2,
+            "total": 9,
+            "rate_pct": 22.22
+          }
+        },
+        "origin": {
+          "real_historical_abstract": {
+            "detected": 4,
+            "total": 12,
+            "rate_pct": 33.33
+          }
+        }
+      },
+      "discovery_curve": [
+        {
+          "time_sec": 900,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 3600,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 7200,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 14400,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        },
+        {
+          "time_sec": 28800,
+          "detected_count": 4,
+          "detection_rate_pct": 33.33
+        }
+      ],
+      "diagnostic_funnel": null,
+      "private_details": {
+        "detected_defect_ids": [
+          "ABB-REG-001",
+          "ABB-REG-012",
+          "ABB-REG-018",
+          "ABB-REG-056"
+        ],
+        "detected_with_evidence_ids": [
+          "ABB-REG-001",
+          "ABB-REG-012",
+          "ABB-REG-018"
+        ],
+        "missed_defect_ids": [
+          "ABB-REG-022",
+          "ABB-REG-033",
+          "ABB-REG-044",
+          "ABB-REG-045",
+          "ABB-REG-051",
+          "ABB-REG-062",
+          "ABB-REG-068",
+          "ABB-REG-069"
+        ],
+        "new_defect_groups": [],
+        "false_positive_groups": [
+          "FP:ABB-NEG-001"
+        ],
+        "unresolved_groups": [
+          "UNRES:smoke-f7-unresolved"
+        ],
+        "time_to_first_discovery_sec": {
+          "ABB-REG-001": 45.2,
+          "ABB-REG-012": 340.0,
+          "ABB-REG-018": 210.0,
+          "ABB-REG-022": "CENSORED_AT_BUDGET",
+          "ABB-REG-033": "CENSORED_AT_BUDGET",
+          "ABB-REG-044": "CENSORED_AT_BUDGET",
+          "ABB-REG-045": "CENSORED_AT_BUDGET",
+          "ABB-REG-051": "CENSORED_AT_BUDGET",
+          "ABB-REG-056": 510.0,
+          "ABB-REG-062": "CENSORED_AT_BUDGET",
+          "ABB-REG-068": "CENSORED_AT_BUDGET",
+          "ABB-REG-069": "CENSORED_AT_BUDGET"
+        },
+        "attributions": [
+          {
+            "finding_id": "smoke-f1",
+            "discovered_at_sec": 45.2,
+            "verdict": "KNOWN_DEFECT",
+            "defect_id": "ABB-REG-001",
+            "group_id": "ABB-REG-001",
+            "evidence_sufficient": true,
+            "match_method": "STRUCTURAL_BEHAVIOR_RULE",
+            "reason": "Matched class+method+behavior rule for ABB-REG-001."
+          },
+          {
+            "finding_id": "smoke-f2-dup",
+            "discovered_at_sec": 120.5,
+            "verdict": "KNOWN_DEFECT",
+            "defect_id": "ABB-REG-001",
+            "group_id": "ABB-REG-001",
+            "evidence_sufficient": true,
+            "match_method": "STRUCTURAL_BEHAVIOR_RULE",
+            "reason": "Matched class+method+behavior rule for ABB-REG-001."
+          },
+          {
+            "finding_id": "smoke-f3",
+            "discovered_at_sec": 210.0,
+            "verdict": "KNOWN_DEFECT",
+            "defect_id": "ABB-REG-018",
+            "group_id": "ABB-REG-018",
+            "evidence_sufficient": true,
+            "match_method": "STRUCTURAL_BEHAVIOR_RULE",
+            "reason": "Matched class+method+behavior rule for ABB-REG-018."
+          },
+          {
+            "finding_id": "smoke-f4",
+            "discovered_at_sec": 340.0,
+            "verdict": "KNOWN_DEFECT",
+            "defect_id": "ABB-REG-012",
+            "group_id": "ABB-REG-012",
+            "evidence_sufficient": true,
+            "match_method": "STRUCTURAL_BEHAVIOR_RULE",
+            "reason": "Matched class+method+behavior rule for ABB-REG-012."
+          },
+          {
+            "finding_id": "smoke-f5-no-ev",
+            "discovered_at_sec": 510.0,
+            "verdict": "KNOWN_DEFECT",
+            "defect_id": "ABB-REG-056",
+            "group_id": "ABB-REG-056",
+            "evidence_sufficient": false,
+            "match_method": "STRUCTURAL_BEHAVIOR_RULE",
+            "reason": "Matched class+method+behavior rule for ABB-REG-056."
+          },
+          {
+            "finding_id": "smoke-f6-fp",
+            "discovered_at_sec": 600.0,
+            "verdict": "FALSE_POSITIVE",
+            "defect_id": null,
+            "group_id": "FP:ABB-NEG-001",
+            "evidence_sufficient": true,
+            "match_method": "NEGATIVE_CONTROL_RULE",
+            "reason": "Matches documented normal contract/rejection ABB-NEG-001."
+          },
+          {
+            "finding_id": "smoke-f7-unresolved",
+            "discovered_at_sec": 780.0,
+            "verdict": "UNRESOLVED",
+            "defect_id": null,
+            "group_id": "UNRES:smoke-f7-unresolved",
+            "evidence_sufficient": false,
+            "match_method": "UNMATCHED",
+            "reason": "Insufficient structural/behavioral match; held as unresolved pending independent review."
+          }
+        ]
+      }
+    }
+  ]
+}

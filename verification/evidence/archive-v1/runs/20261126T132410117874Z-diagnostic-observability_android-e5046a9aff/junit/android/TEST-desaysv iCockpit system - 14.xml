@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="4" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-11-26T13:24:05" hostname="localhost">
+  <testsuite name="com.desaysv.bugbenchmark.DiagnosticObservabilityTest" tests="4" failures="0" errors="0" skipped="0" time="1.682" timestamp="2026-11-26T13:24:05" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="defectPathsTriggerOnlyVerifiedErrorStates" classname="com.desaysv.bugbenchmark.DiagnosticObservabilityTest" time="0.844" />
+    <testcase name="ioFailureIsExplicitlyUnknown" classname="com.desaysv.bugbenchmark.DiagnosticObservabilityTest" time="0.021" />
+    <testcase name="normalPathsOnlyReachAllReviewedProbes" classname="com.desaysv.bugbenchmark.DiagnosticObservabilityTest" time="0.799" />
+    <testcase name="incompleteSessionIsUnknownUntilEndAndResetClearsState" classname="com.desaysv.bugbenchmark.DiagnosticObservabilityTest" time="0.018" />
+  </testsuite>
+</testsuites>

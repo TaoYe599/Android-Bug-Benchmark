@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.desaysv.bugbenchmark.ExampleUnitTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-26T13:05:37.483Z" hostname="HZHT10520C" time="0.0">
+  <properties/>
+  <testcase name="addition_isCorrect" classname="com.desaysv.bugbenchmark.ExampleUnitTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

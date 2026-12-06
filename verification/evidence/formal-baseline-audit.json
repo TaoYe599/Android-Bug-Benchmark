@@ -1,0 +1,19 @@
+{
+  "schema_version": "formal-baseline-audit-v1",
+  "generated_at_utc": "2026-11-26T05:07:02.186711+00:00",
+  "baseline_dir": "E:\\Projects\\Android Bug Benchmark\\experiments\\formal-baseline",
+  "status": "OPEN",
+  "required_valid_runs": 10,
+  "valid_scored_runs": 0,
+  "valid_run_ids": [],
+  "protocol_signature_count": 0,
+  "recomputed_summary": null,
+  "round_errors": {},
+  "errors": [
+    "BASELINE_NOT_COMPLETE: OPEN",
+    "INSUFFICIENT_VALID_RUNS",
+    "INVALID_VALID_RUN_ID_LIST",
+    "REPORT_GENERATION_FAILED",
+    "NO_SCORED_RUNS_FOR_REPORT_AUDIT"
+  ]
+}

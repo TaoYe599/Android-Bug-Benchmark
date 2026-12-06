@@ -1,0 +1,78 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDiagnosticDebugBuild UP-TO-DATE
+> Task :app:preDiagnosticDebugUnitTestBuild UP-TO-DATE
+> Task :app:generateDiagnosticDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDiagnosticDebug UP-TO-DATE
+> Task :app:mapDiagnosticDebugSourceSetPaths UP-TO-DATE
+> Task :app:packageDiagnosticDebugResources UP-TO-DATE
+> Task :app:createDiagnosticDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDiagnosticDebug UP-TO-DATE
+> Task :app:javaPreCompileDiagnosticDebugUnitTest UP-TO-DATE
+> Task :app:processDiagnosticDebugNavigationResources UP-TO-DATE
+> Task :app:parseDiagnosticDebugLocalResources UP-TO-DATE
+> Task :app:compileDiagnosticDebugNavigationResources UP-TO-DATE
+> Task :app:checkDiagnosticDebugAarMetadata UP-TO-DATE
+> Task :app:mergeDiagnosticDebugResources UP-TO-DATE
+> Task :app:generateDiagnosticDebugRFile UP-TO-DATE
+> Task :app:processDiagnosticDebugMainManifest UP-TO-DATE
+> Task :app:processDiagnosticDebugManifest UP-TO-DATE
+> Task :app:processDiagnosticDebugManifestForPackage UP-TO-DATE
+> Task :app:processDiagnosticDebugResources UP-TO-DATE
+> Task :app:compileDiagnosticDebugKotlin UP-TO-DATE
+> Task :app:compressDiagnosticDebugJavaRes UP-TO-DATE
+> Task :app:compileDiagnosticDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleDiagnosticDebugClassesToCompileJar UP-TO-DATE
+> Task :app:bundleDiagnosticDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:compileDiagnosticDebugUnitTestKotlin NO-SOURCE
+> Task :app:compressDiagnosticDebugUnitTestJavaRes NO-SOURCE
+> Task :app:extractDiagnosticDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:compileDiagnosticDebugUnitTestJavaWithJavac UP-TO-DATE
+
+> Task :app:testDiagnosticDebugUnitTest
+
+ContractVerificationUnitTest > verify067_syncJournalCompactPreservesConcurrentAppends FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:692
+
+ContractVerificationUnitTest > verify046_priorityWorkQueueConcurrentThreadSafety FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:545
+
+ContractVerificationUnitTest > verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:635
+
+ContractVerificationUnitTest > verify078_deltaMergerRollbackOnBatchFailureAtomic FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:750
+
+ContractVerificationUnitTest > verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:581
+
+ContractVerificationUnitTest > verify045_syncJournalOppositeTransfersNoDeadlock FAILED
+    java.util.concurrent.TimeoutException at ContractVerificationUnitTest.java:507
+
+ContractVerificationUnitTest > verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:627
+
+ContractVerificationUnitTest > verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:714
+
+ContractVerificationUnitTest > verify068_artworkCacheRespectsMaxEntriesBound FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:702
+
+ContractVerificationUnitTest > verify036_batchExecutorDrainWithBudgetStopsAtDeadline FAILED
+    java.util.concurrent.TimeoutException at ContractVerificationUnitTest.java:371
+
+ContractVerificationUnitTest > verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:472
+
+ContractVerificationUnitTest > verify048_batchExecutorLateListenerStillReceivesResult FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:595
+
+ContractVerificationUnitTest > verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:767
+
+ContractVerificationUnitTest > verify079_rateLimiterRejectedOversizedBurstPreservesTokens FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:758
+
+> Task :app:testDiagnosticDebugUnitTest FAILED
+25 actionable tasks: 1 executed, 24 up-to-date
+Configuration cache entry reused.

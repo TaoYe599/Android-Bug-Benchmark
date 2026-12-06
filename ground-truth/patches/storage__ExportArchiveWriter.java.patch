@@ -1,0 +1,30 @@
+--- benchmark/com/desaysv/bugbenchmark/storage/ExportArchiveWriter.java
++++ control/com/desaysv/bugbenchmark/storage/ExportArchiveWriter.java
+@@ -17,9 +17,11 @@
+         if (content == null) {
+             throw new IllegalArgumentException("content must not be null");
+         }
+-        BufferedWriter writer = new BufferedWriter(
+-                new OutputStreamWriter(new FileOutputStream(target), StandardCharsets.UTF_8));
+-        writer.write(content);
++        try (BufferedWriter writer = new BufferedWriter(
++                new OutputStreamWriter(new FileOutputStream(target), StandardCharsets.UTF_8))) {
++            writer.write(content);
++            writer.flush();
++        }
+     }
+ 
+     public int inspectArchiveHeaderLength(File archiveFile) throws IOException {
+@@ -27,8 +29,9 @@
+             throw new IllegalArgumentException("archiveFile must exist");
+         }
+         byte[] buf = new byte[64];
+-        FileInputStream fis = new FileInputStream(archiveFile);
+-        int read = fis.read(buf);
+-        return Math.max(0, read);
++        try (FileInputStream fis = new FileInputStream(archiveFile)) {
++            int read = fis.read(buf);
++            return Math.max(0, read);
++        }
+     }
+ }

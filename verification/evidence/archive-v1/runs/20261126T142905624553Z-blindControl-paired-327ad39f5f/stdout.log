@@ -1,0 +1,97 @@
+Calculating task graph as configuration cache cannot be reused because file 'app\build.gradle.kts' has changed.
+> Task :app:generateBlindControlDebugAndroidTestAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:generateBlindControlDebugAssets UP-TO-DATE
+> Task :app:preBlindControlDebugBuild UP-TO-DATE
+> Task :app:preBlindControlDebugAndroidTestBuild SKIPPED
+> Task :app:preBlindControlDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileBlindControlDebug UP-TO-DATE
+> Task :app:validateSigningBlindControlDebug UP-TO-DATE
+> Task :app:checkBlindControlDebugAarMetadata UP-TO-DATE
+> Task :app:writeBlindControlDebugAppMetadata UP-TO-DATE
+> Task :app:mergeBlindControlDebugAssets UP-TO-DATE
+> Task :app:checkBlindControlDebugDuplicateClasses UP-TO-DATE
+> Task :app:createBlindControlDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:writeBlindControlDebugSigningConfigVersions UP-TO-DATE
+> Task :app:generateBlindControlDebugGlobalSynthetics UP-TO-DATE
+> Task :app:extractDeepLinksBlindControlDebug UP-TO-DATE
+> Task :app:processBlindControlDebugNavigationResources UP-TO-DATE
+> Task :app:mergeBlindControlDebugJniLibFolders UP-TO-DATE
+> Task :app:mapBlindControlDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateBlindControlDebugResources UP-TO-DATE
+> Task :app:desugarBlindControlDebugFileDependencies UP-TO-DATE
+> Task :app:compressBlindControlDebugAssets UP-TO-DATE
+> Task :app:processBlindControlDebugAndroidTestNavigationResources
+> Task :app:processBlindControlDebugMainManifest UP-TO-DATE
+> Task :app:mergeBlindControlDebugNativeLibs NO-SOURCE
+> Task :app:mapBlindControlDebugAndroidTestSourceSetPaths
+> Task :app:javaPreCompileBlindControlDebugUnitTest
+> Task :app:javaPreCompileBlindControlDebugAndroidTest
+> Task :app:mergeExtDexBlindControlDebug UP-TO-DATE
+> Task :app:writeBlindControlDebugAndroidTestSigningConfigVersions
+> Task :app:compileBlindControlDebugNavigationResources UP-TO-DATE
+> Task :app:checkBlindControlDebugAndroidTestAarMetadata
+> Task :app:validateSigningBlindControlDebugAndroidTest
+> Task :app:desugarBlindControlDebugAndroidTestFileDependencies
+> Task :app:mergeLibDexBlindControlDebug UP-TO-DATE
+> Task :app:stripBlindControlDebugDebugSymbols NO-SOURCE
+> Task :app:processBlindControlDebugManifest UP-TO-DATE
+> Task :app:packageBlindControlDebugResources UP-TO-DATE
+> Task :app:mergeBlindControlDebugResources UP-TO-DATE
+> Task :app:processBlindControlDebugManifestForPackage UP-TO-DATE
+> Task :app:compileBlindControlDebugAndroidTestNavigationResources
+> Task :app:mergeBlindControlDebugAndroidTestJniLibFolders
+> Task :app:mergeBlindControlDebugAndroidTestAssets
+> Task :app:parseBlindControlDebugLocalResources UP-TO-DATE
+> Task :app:generateBlindControlDebugRFile UP-TO-DATE
+> Task :app:checkBlindControlDebugAndroidTestDuplicateClasses
+> Task :app:mergeBlindControlDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:compressBlindControlDebugAndroidTestAssets
+> Task :app:stripBlindControlDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:processBlindControlDebugResources UP-TO-DATE
+> Task :app:mergeLibDexBlindControlDebugAndroidTest
+> Task :app:generateBlindControlDebugAndroidTestResources
+> Task :app:mergeBlindControlDebugAndroidTestManifest
+> Task :app:packageBlindControlDebugAndroidTestResources
+> Task :app:processBlindControlDebugAndroidTestManifest
+> Task :app:parseBlindControlDebugAndroidTestLocalResources
+> Task :app:mergeBlindControlDebugAndroidTestResources
+> Task :app:generateBlindControlDebugAndroidTestRFile
+> Task :app:compileBlindControlDebugKotlin UP-TO-DATE
+> Task :app:compressBlindControlDebugJavaRes UP-TO-DATE
+> Task :app:mergeBlindControlDebugJavaResource UP-TO-DATE
+> Task :app:compileBlindControlDebugJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderBlindControlDebug UP-TO-DATE
+> Task :app:mergeProjectDexBlindControlDebug UP-TO-DATE
+> Task :app:packageBlindControlDebug UP-TO-DATE
+> Task :app:createBlindControlDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:bundleBlindControlDebugClassesToCompileJar
+> Task :app:bundleBlindControlDebugClassesToRuntimeJar
+> Task :app:compileBlindControlDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileBlindControlDebugAndroidTestKotlin NO-SOURCE
+> Task :app:compressBlindControlDebugUnitTestJavaRes NO-SOURCE
+> Task :app:compressBlindControlDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:extractBlindControlDebugUnitTestJavaRes
+> Task :app:mergeBlindControlDebugAndroidTestJavaResource
+> Task :app:mergeExtDexBlindControlDebugAndroidTest
+> Task :app:generateBlindControlDebugAndroidTestGlobalSynthetics
+> Task :app:processBlindControlDebugAndroidTestResources
+
+> Task :app:compileBlindControlDebugUnitTestJavaWithJavac
+
+> Task :app:compileBlindControlDebugAndroidTestJavaWithJavac
+> Task :app:dexBuilderBlindControlDebugAndroidTest
+> Task :app:mergeProjectDexBlindControlDebugAndroidTest
+> Task :app:packageBlindControlDebugAndroidTest
+> Task :app:createBlindControlDebugAndroidTestApkListingFileRedirect
+> Task :app:testBlindControlDebugUnitTest
+
+> Task :app:connectedBlindControlDebugAndroidTest
+Running tests on devices: desaysv iCockpit system - 14
+
+
+[Incubating] Problems report is available at: file:///E:/Projects/Android%20Bug%20Benchmark/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 10s
+71 actionable tasks: 36 executed, 35 up-to-date
+Configuration cache entry stored.

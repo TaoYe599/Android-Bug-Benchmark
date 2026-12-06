@@ -1,0 +1,14 @@
+--- benchmark/com/desaysv/bugbenchmark/workflow/ProfileSyncBridge.java
++++ control/com/desaysv/bugbenchmark/workflow/ProfileSyncBridge.java
+@@ -28,7 +28,10 @@
+         if (!alreadySynced) {
+             entry = prefix + "create:" + primary;
+         } else {
+-            String backup = profile.getContactInfo().getBackupEmail().trim().toLowerCase(Locale.ROOT);
++            String rawBackup = profile.getContactInfo().getBackupEmail();
++            String backup = (rawBackup == null || rawBackup.trim().isEmpty())
++                    ? "none"
++                    : rawBackup.trim().toLowerCase(Locale.ROOT);
+             entry = prefix + "update:" + primary + ":" + backup;
+         }
+         journal.append(entry);

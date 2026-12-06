@@ -1,0 +1,35 @@
+--- benchmark/com/desaysv/bugbenchmark/sync/DeltaMerger.java
++++ control/com/desaysv/bugbenchmark/sync/DeltaMerger.java
+@@ -24,6 +24,12 @@
+                 merged.add(second.get(j++));
+             }
+         }
++        while (i < first.size()) {
++            merged.add(first.get(i++));
++        }
++        while (j < second.size()) {
++            merged.add(second.get(j++));
++        }
+         return merged;
+     }
+ 
+@@ -32,6 +38,7 @@
+             throw new IllegalArgumentException("operations must not be null");
+         }
+         synchronized (stateLock) {
++            Map<String, String> staged = new LinkedHashMap<>(committedState);
+             for (Map.Entry<String, String> op : operations) {
+                 if (op == null || op.getKey() == null || op.getKey().trim().isEmpty()) {
+                     throw new IllegalArgumentException("Operation key must not be blank");
+@@ -39,8 +46,10 @@
+                 if (op.getValue() == null) {
+                     throw new IllegalArgumentException("Operation value must not be null");
+                 }
+-                committedState.put(op.getKey().trim(), op.getValue());
++                staged.put(op.getKey().trim(), op.getValue());
+             }
++            committedState.clear();
++            committedState.putAll(staged);
+         }
+     }
+ 

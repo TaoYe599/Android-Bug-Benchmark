@@ -1,0 +1,21 @@
+--- benchmark/com/desaysv/bugbenchmark/graphics/DirectCanvasBridge.java
++++ control/com/desaysv/bugbenchmark/graphics/DirectCanvasBridge.java
+@@ -18,10 +18,16 @@
+         if (dst.getWidth() != src.getWidth() || dst.getHeight() != src.getHeight()) {
+             throw new IllegalArgumentException("Bitmap dimensions must match");
+         }
+-        Canvas canvas = new Canvas(dst);
++        Bitmap target = dst.isMutable()
++                ? dst
++                : dst.copy(Bitmap.Config.ARGB_8888, true);
++        if (target == null) {
++            throw new IllegalStateException("Failed to allocate mutable target bitmap");
++        }
++        Canvas canvas = new Canvas(target);
+         Paint paint = new Paint();
+         paint.setAlpha(180);
+         canvas.drawBitmap(src, 0f, 0f, paint);
+-        return dst;
++        return target;
+     }
+ }

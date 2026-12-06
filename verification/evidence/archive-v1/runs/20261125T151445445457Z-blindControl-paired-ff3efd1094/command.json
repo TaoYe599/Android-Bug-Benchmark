@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBlindcontrolDebugUnitTest",
+    "--rerun",
+    ":app:connectedBlindcontrolDebugAndroidTest",
+    "--rerun",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "GREEN",
+  "run_id": "20261125T151445445457Z-blindControl-paired-ff3efd1094",
+  "started_utc": "2026-11-25T15:14:03.142221+00:00"
+}

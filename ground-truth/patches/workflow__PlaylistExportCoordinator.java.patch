@@ -1,0 +1,48 @@
+--- benchmark/com/desaysv/bugbenchmark/workflow/PlaylistExportCoordinator.java
++++ control/com/desaysv/bugbenchmark/workflow/PlaylistExportCoordinator.java
+@@ -3,6 +3,7 @@
+ import com.desaysv.bugbenchmark.media.PlaylistManager;
+ import com.desaysv.bugbenchmark.prefs.PreferenceStore;
+ 
++import java.util.Locale;
+ import java.util.Map;
+ 
+ /**
+@@ -20,8 +21,35 @@
+             return "empty:0kbps";
+         }
+         Map<String, Object> snapshot = prefs.createSnapshot();
+-        Object rawBitrate = snapshot.get(KEY_EXPORT_BITRATE);
+-        int bitrateKbps = rawBitrate == null ? 128 : ((Number) rawBitrate).intValue();
++        int bitrateKbps = resolveBitrate(snapshot.get(KEY_EXPORT_BITRATE));
+         return "tracks=" + count + ";bitrate=" + bitrateKbps + "kbps";
+     }
++
++    private static int resolveBitrate(Object rawBitrate) {
++        if (rawBitrate == null) {
++            return 128;
++        }
++        if (rawBitrate instanceof Number) {
++            int val = ((Number) rawBitrate).intValue();
++            return val > 0 ? val : 128;
++        }
++        String text = rawBitrate.toString().trim().toLowerCase(Locale.ROOT);
++        switch (text) {
++            case "low":
++                return 96;
++            case "standard":
++                return 128;
++            case "high":
++                return 256;
++            case "lossless":
++                return 1411;
++            default:
++                try {
++                    int parsed = Integer.parseInt(text);
++                    return parsed > 0 ? parsed : 128;
++                } catch (NumberFormatException ignored) {
++                    return 128;
++                }
++        }
++    }
+ }

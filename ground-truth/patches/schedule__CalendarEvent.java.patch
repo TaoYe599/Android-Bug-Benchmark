@@ -1,0 +1,11 @@
+--- benchmark/com/desaysv/bugbenchmark/schedule/CalendarEvent.java
++++ control/com/desaysv/bugbenchmark/schedule/CalendarEvent.java
+@@ -40,7 +40,7 @@
+         if (other == null) {
+             throw new NullPointerException("other event must not be null");
+         }
+-        int cmp = (int) (this.startEpochMs - other.startEpochMs);
++        int cmp = Long.compare(this.startEpochMs, other.startEpochMs);
+         if (cmp != 0) {
+             return cmp;
+         }

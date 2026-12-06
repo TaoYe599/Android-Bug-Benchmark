@@ -1,0 +1,12 @@
+--- benchmark/com/desaysv/bugbenchmark/cache/SnapshotBuffer.java
++++ control/com/desaysv/bugbenchmark/cache/SnapshotBuffer.java
+@@ -27,6 +27,9 @@
+     }
+ 
+     public String readHeaderTag() {
++        if (!payloadLoaded || payloadHeader == null) {
++            return "";
++        }
+         int colon = payloadHeader.indexOf(':');
+         return colon >= 0 ? payloadHeader.substring(0, colon) : payloadHeader;
+     }

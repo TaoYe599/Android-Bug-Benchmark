@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\Environment\\Python\\Python314\\python.exe",
+    "-m",
+    "evaluator",
+    "validate",
+    "--manifest",
+    "E:\\Projects\\Android Bug Benchmark\\ground-truth\\regular-v1.0.json",
+    "--strict",
+    "--check-evidence-files"
+  ],
+  "started_at_utc": "2026-11-25T18:20:47.206244+00:00",
+  "ended_at_utc": "2026-11-25T18:20:59.784117+00:00",
+  "elapsed_seconds": 12.577873,
+  "exit_code": 0,
+  "stdout": "{\n  \"valid\": true,\n  \"error_count\": 0,\n  \"warning_count\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"summary\": {\n    \"benchmark_version\": \"regular-v1.0\",\n    \"total_defects\": 80,\n    \"verified_defects\": 80,\n    \"category_counts\": {\n      \"android_lifecycle\": 5,\n      \"bounds_collection\": 7,\n      \"business_recovery\": 4,\n      \"component_ipc\": 6,\n      \"concurrency_async\": 7,\n      \"jni_native\": 4,\n      \"null_init\": 8,\n      \"numeric_time\": 6,\n      \"parse_serialization\": 6,\n      \"persistence_consistency\": 6,\n      \"recursion_termination\": 5,\n      \"resource_accumulation\": 5,\n      \"state_sequence\": 6,\n      \"type_contract\": 5\n    },\n    \"trigger_level_counts\": {\n      \"L1\": 20,\n      \"L2\": 18,\n      \"L3\": 20,\n      \"L4\": 12,\n      \"L5\": 10\n    },\n    \"symptom_counts\": {\n      \"crash\": 29,\n      \"non_crash\": 51\n    },\n    \"origin_counts\": {\n      \"engineered\": 55,\n      \"real_historical_abstract\": 25\n    },\n    \"status_counts\": {\n      \"VERIFIED\": 80\n    },\n    \"strict\": true\n  }\n}\n",
+  "stderr": ""
+}

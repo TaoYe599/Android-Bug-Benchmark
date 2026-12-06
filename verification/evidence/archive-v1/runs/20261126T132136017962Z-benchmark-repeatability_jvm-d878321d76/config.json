@@ -1,0 +1,14 @@
+{
+  "device_serial": "68a077ab",
+  "extra_args": [
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify096_rateWindowCounterEnforcesStrictLimitUnderConcurrency",
+    "--continue"
+  ],
+  "flavor": "benchmark",
+  "kind": "repeatability_jvm",
+  "rerun": true,
+  "tasks": [
+    ":app:testBenchmarkDebugUnitTest"
+  ]
+}

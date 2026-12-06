@@ -1,0 +1,22 @@
+--- benchmark/com/desaysv/bugbenchmark/media/EqualizerProfile.java
++++ control/com/desaysv/bugbenchmark/media/EqualizerProfile.java
+@@ -9,6 +9,9 @@
+     public double medianGainDb(List<Double> bandGains) {
+         if (bandGains == null) {
+             throw new IllegalArgumentException("bandGains must not be null");
++        }
++        if (bandGains.isEmpty()) {
++            return 0.0;
+         }
+         List<Double> sorted = new ArrayList<>(bandGains);
+         Collections.sort(sorted);
+@@ -23,6 +26,9 @@
+         if (activeBandCount < 0) {
+             throw new IllegalArgumentException("activeBandCount must be non-negative");
+         }
++        if (activeBandCount == 0) {
++            return 0;
++        }
+         return totalGainDb / activeBandCount;
+     }
+ }

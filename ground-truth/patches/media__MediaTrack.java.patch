@@ -1,0 +1,21 @@
+--- benchmark/com/desaysv/bugbenchmark/media/MediaTrack.java
++++ control/com/desaysv/bugbenchmark/media/MediaTrack.java
+@@ -41,7 +41,7 @@
+     }
+ 
+     public String formatDisplaySubtitle() {
+-        String normalizedAlbum = album.trim().isEmpty() ? "Single" : album.trim();
++        String normalizedAlbum = (album == null || album.trim().isEmpty()) ? "Single" : album.trim();
+         return title + " - " + normalizedAlbum;
+     }
+ 
+@@ -56,4 +56,9 @@
+         MediaTrack that = (MediaTrack) o;
+         return Objects.equals(trackId, that.trackId);
+     }
++
++    @Override
++    public int hashCode() {
++        return Objects.hash(trackId);
++    }
+ }

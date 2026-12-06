@@ -1,0 +1,47 @@
+--- benchmark/com/desaysv/bugbenchmark/sync/CheckpointEngine.java
++++ control/com/desaysv/bugbenchmark/sync/CheckpointEngine.java
+@@ -1,4 +1,6 @@
+ package com.desaysv.bugbenchmark.sync;
++
++import java.util.concurrent.atomic.AtomicBoolean;
+ 
+ public class CheckpointEngine {
+     public interface CompletionCallback {
+@@ -8,7 +10,7 @@
+     private boolean active = false;
+     private String activeToken = null;
+     private int committedSequence = 0;
+-    private volatile boolean completionNotified = false;
++    private final AtomicBoolean completionNotified = new AtomicBoolean(false);
+ 
+     public synchronized void begin(String token) {
+         if (token == null || token.trim().isEmpty()) {
+@@ -16,7 +18,7 @@
+         }
+         active = true;
+         activeToken = token.trim();
+-        completionNotified = false;
++        completionNotified.set(false);
+     }
+ 
+     public synchronized boolean commitCheckpoint(String token) {
+@@ -24,6 +26,8 @@
+             return false;
+         }
+         committedSequence++;
++        active = false;
++        activeToken = null;
+         return true;
+     }
+ 
+@@ -35,9 +39,8 @@
+         if (callback == null) {
+             throw new IllegalArgumentException("callback must not be null");
+         }
+-        if (!completionNotified) {
++        if (completionNotified.compareAndSet(false, true)) {
+             callback.onCompleted(getCommittedSequence());
+-            completionNotified = true;
+         }
+     }
+ }

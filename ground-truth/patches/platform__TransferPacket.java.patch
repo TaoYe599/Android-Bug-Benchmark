@@ -1,0 +1,12 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/TransferPacket.java
++++ control/com/desaysv/bugbenchmark/platform/TransferPacket.java
+@@ -19,8 +19,8 @@
+ 
+     protected TransferPacket(Parcel in) {
+         this.packetId = in.readString();
++        this.priority = in.readInt();
+         this.checksum = in.readInt();
+-        this.priority = in.readInt();
+     }
+ 
+     public static final Creator<TransferPacket> CREATOR = new Creator<TransferPacket>() {

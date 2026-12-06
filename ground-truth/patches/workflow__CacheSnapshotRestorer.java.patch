@@ -1,0 +1,22 @@
+--- benchmark/com/desaysv/bugbenchmark/workflow/CacheSnapshotRestorer.java
++++ control/com/desaysv/bugbenchmark/workflow/CacheSnapshotRestorer.java
+@@ -18,10 +18,19 @@
+         if (!"v2".equals(tag)) {
+             throw new IllegalArgumentException("Unsupported snapshot version tag: " + tag);
+         }
++        if (encodedBody.trim().isEmpty()) {
++            return 0;
++        }
+         String[] parts = encodedBody.split(";");
+         int restored = 0;
+         for (String part : parts) {
++            if (part.trim().isEmpty()) {
++                continue;
++            }
+             String[] kv = part.split("=", 2);
++            if (kv.length < 2) {
++                throw new IllegalArgumentException("Malformed snapshot entry: " + part);
++            }
+             String key = kv[0].trim();
+             String value = kv[1].trim();
+             if (!key.isEmpty()) {

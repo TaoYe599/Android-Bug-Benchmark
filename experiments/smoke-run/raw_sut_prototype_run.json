@@ -1,0 +1,101 @@
+{
+  "run_id": "smoke-proto-20261125-01",
+  "tool_name": "generic-method-explorer-smoke",
+  "tool_version": "0.1.0-smoke",
+  "benchmark_version": "prototype-v0.1",
+  "apk_sha256": "b8554e958b576d6ca506143516d349797ef79739c1946595e36f8b24801c9019",
+  "budget_seconds": 900,
+  "elapsed_seconds": 900,
+  "run_mode": "smoke",
+  "run_status": "COMPLETED",
+  "stop_reason": "BUDGET_REACHED",
+  "device_profile": {
+    "serial": "68a077ab",
+    "model": "desaysv_iCockpit_system",
+    "api_level": 34,
+    "abi": "arm64-v8a"
+  },
+  "findings": [
+    {
+      "finding_id": "smoke-f1",
+      "discovered_at_sec": 45.2,
+      "target_class": "com.desaysv.bugbenchmark.media.MediaTrack",
+      "target_method": "formatDisplaySubtitle",
+      "symptom_kind": "crash",
+      "exception_type": "NullPointerException",
+      "behavior_signature": "npe_optional_album",
+      "message": "NullPointerException trimming null album",
+      "evidence_paths": ["evidence/f1_npe_album.log"],
+      "reproduction_steps": ["Construct MediaTrack with album=null", "Call formatDisplaySubtitle()"]
+    },
+    {
+      "finding_id": "smoke-f2-dup",
+      "discovered_at_sec": 120.5,
+      "target_class": "com.desaysv.bugbenchmark.media.MediaTrack",
+      "target_method": "formatDisplaySubtitle",
+      "symptom_kind": "crash",
+      "exception_type": "NullPointerException",
+      "behavior_signature": "npe_optional_album",
+      "message": "Duplicate hit on formatDisplaySubtitle",
+      "evidence_paths": ["evidence/f1_npe_album.log"],
+      "reproduction_steps": ["Call formatDisplaySubtitle() with album=null"]
+    },
+    {
+      "finding_id": "smoke-f3",
+      "discovered_at_sec": 210.0,
+      "target_class": "com.desaysv.bugbenchmark.prefs.ConfigCodec",
+      "target_method": "decodeJsonNickname",
+      "symptom_kind": "non_crash",
+      "exception_type": "",
+      "behavior_signature": "json_optstring_literal_null",
+      "message": "Returned literal 'null' for explicit JSON null",
+      "evidence_paths": ["evidence/f3_json_null.log"],
+      "reproduction_steps": ["Call decodeJsonNickname with {\"nickname\":null}"]
+    },
+    {
+      "finding_id": "smoke-f4",
+      "discovered_at_sec": 340.0,
+      "target_class": "com.desaysv.bugbenchmark.cache.MemoryLruCache",
+      "target_method": "evictOldest",
+      "symptom_kind": "crash",
+      "exception_type": "ConcurrentModificationException",
+      "behavior_signature": "cme_evict_oldest",
+      "message": "CME during evictOldest",
+      "evidence_paths": ["evidence/f4_cme_lru.log"],
+      "reproduction_steps": ["Put 3 keys", "Call evictOldest(2)"]
+    },
+    {
+      "finding_id": "smoke-f5-no-ev",
+      "discovered_at_sec": 510.0,
+      "target_class": "com.desaysv.bugbenchmark.platform.TransferPacket",
+      "target_method": "CREATOR.createFromParcel",
+      "symptom_kind": "non_crash",
+      "exception_type": "",
+      "behavior_signature": "parcelable_swapped_fields",
+      "message": "Swapped fields reported without standalone reproduction steps",
+      "standalone_evidence_complete": false
+    },
+    {
+      "finding_id": "smoke-f6-fp",
+      "discovered_at_sec": 600.0,
+      "target_class": "com.desaysv.bugbenchmark.media.MediaTrack",
+      "target_method": "<init>",
+      "symptom_kind": "crash",
+      "exception_type": "IllegalArgumentException",
+      "behavior_signature": "blank_track_id_rejected",
+      "message": "Constructor rejected blank trackId",
+      "evidence_paths": ["evidence/f6_normal_reject.log"],
+      "reproduction_steps": ["Pass blank trackId to MediaTrack"]
+    },
+    {
+      "finding_id": "smoke-f7-unresolved",
+      "discovered_at_sec": 780.0,
+      "target_class": "com.desaysv.bugbenchmark.MainActivity",
+      "target_method": "onCreate",
+      "symptom_kind": "unknown",
+      "exception_type": "",
+      "behavior_signature": "ambiguous_startup_delay",
+      "message": "Transient slow startup without trace"
+    }
+  ]
+}

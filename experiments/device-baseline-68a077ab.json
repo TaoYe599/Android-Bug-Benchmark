@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "captured_at_utc": "2026-11-25T11:32:09.946799+00:00",
+  "device_profile": {
+    "serial": "68a077ab",
+    "model": "desaysv iCockpit system",
+    "android_version": "14",
+    "api_level": "34",
+    "abi": "arm64-v8a",
+    "build_fingerprint": "DesaySV/g9sh_chery/generic_arm64:14/UP1A.231005.007/G9PH_CHERY_E0V_INT_CS_SOP1_03_460_261123_T:userdebug/dev-keys"
+  },
+  "props": {
+    "model": {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "getprop",
+        "ro.product.model"
+      ],
+      "exit_code": 0,
+      "stdout": "desaysv iCockpit system\n",
+      "stderr": ""
+    },
+    "android_version": {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "getprop",
+        "ro.build.version.release"
+      ],
+      "exit_code": 0,
+      "stdout": "14\n",
+      "stderr": ""
+    },
+    "api_level": {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "getprop",
+        "ro.build.version.sdk"
+      ],
+      "exit_code": 0,
+      "stdout": "34\n",
+      "stderr": ""
+    },
+    "abi": {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "getprop",
+        "ro.product.cpu.abi"
+      ],
+      "exit_code": 0,
+      "stdout": "arm64-v8a\n",
+      "stderr": ""
+    },
+    "build_fingerprint": {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "getprop",
+        "ro.build.fingerprint"
+      ],
+      "exit_code": 0,
+      "stdout": "DesaySV/g9sh_chery/generic_arm64:14/UP1A.231005.007/G9PH_CHERY_E0V_INT_CS_SOP1_03_460_261123_T:userdebug/dev-keys\n",
+      "stderr": ""
+    }
+  },
+  "battery": {
+    "command": [
+      "adb",
+      "-s",
+      "68a077ab",
+      "shell",
+      "dumpsys",
+      "battery"
+    ],
+    "exit_code": 0,
+    "stdout": "Current Battery Service state:\n  AC powered: true\n  USB powered: false\n  Wireless powered: false\n  Dock powered: false\n  Max charging current: 0\n  Max charging voltage: 0\n  Charge counter: 0\n  status: 1\n  health: 1\n  present: false\n  level: 0\n  scale: 100\n  voltage: 0\n  temperature: 0\n  technology: \n",
+    "stderr": ""
+  },
+  "package": {
+    "command": [
+      "adb",
+      "-s",
+      "68a077ab",
+      "shell",
+      "dumpsys",
+      "package",
+      "com.desaysv.bugbenchmark"
+    ],
+    "exit_code": 0,
+    "stdout": "Activity Resolver Table:\n  Non-Data Actions:\n      android.intent.action.MAIN:\n        b7c1936 com.desaysv.bugbenchmark/.MainActivity filter 9496037\n          Action: \"android.intent.action.MAIN\"\n          Category: \"android.intent.category.LAUNCHER\"\n\nReceiver Resolver Table:\n  Non-Data Actions:\n      androidx.profileinstaller.action.SAVE_PROFILE:\n        118e9a4 com.desaysv.bugbenchmark/androidx.profileinstaller.ProfileInstallReceiver filter e49c8d3\n          Action: \"androidx.profileinstaller.action.SAVE_PROFILE\"\n      androidx.profileinstaller.action.INSTALL_PROFILE:\n        118e9a4 com.desaysv.bugbenchmark/androidx.profileinstaller.ProfileInstallReceiver filter 7a3a30d\n          Action: \"androidx.profileinstaller.action.INSTALL_PROFILE\"\n      androidx.profileinstaller.action.SKIP_FILE:\n        118e9a4 com.desaysv.bugbenchmark/androidx.profileinstaller.ProfileInstallReceiver filter 56892c2\n          Action: \"androidx.profileinstaller.action.SKIP_FILE\"\n      androidx.profileinstaller.action.BENCHMARK_OPERATION:\n        118e9a4 com.desaysv.bugbenchmark/androidx.profileinstaller.ProfileInstallReceiver filter 6ccfc10\n          Action: \"androidx.profileinstaller.action.BENCHMARK_OPERATION\"\n\nDomain verification status:\n\nPermissions:\n  Permission [com.desaysv.bugbenchmark.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (6ab7e16):\n    sourcePackage=com.desaysv.bugbenchmark\n    uid=10153 gids=[] type=0 prot=signature\n    perm=PermissionInfo{cc29d03 com.desaysv.bugbenchmark.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}\n    flags=0x0\n\nRegistered ContentProviders:\n  com.desaysv.bugbenchmark/androidx.startup.InitializationProvider:\n    Provider{e05f480 com.desaysv.bugbenchmark/androidx.startup.InitializationProvider}\n  com.desaysv.bugbenchmark/.platform.HubContentProvider:\n    Provider{4084ab9 com.desaysv.bugbenchmark/.platform.HubContentProvider}\n\nContentProvider Authorities:\n  [com.desaysv.bugbenchmark.provider]:\n    Provider{4084ab9 com.desaysv.bugbenchmark/.platform.HubContentProvider}\n      applicationInfo=ApplicationInfo{2739397 com.desaysv.bugbenchmark}\n  [com.desaysv.bugbenchmark.androidx-startup]:\n    Provider{e05f480 com.desaysv.bugbenchmark/androidx.startup.InitializationProvider}\n      applicationInfo=ApplicationInfo{ff80984 com.desaysv.bugbenchmark}\n\nKey Set Manager:\n  [com.desaysv.bugbenchmark]\n      Signing KeySets: 48\n\nPackages:\n  Package [com.desaysv.bugbenchmark] (e5ac89b):\n    appId=10153\n    pkg=Package{415d8ac com.desaysv.bugbenchmark}\n    codePath=/data/app/~~5x4XWzVjdyJ8JHF7iIxEMg==/com.desaysv.bugbenchmark-HaSm3M3pqPTy159oI_cUFg==\n    resourcePath=/data/app/~~5x4XWzVjdyJ8JHF7iIxEMg==/com.desaysv.bugbenchmark-HaSm3M3pqPTy159oI_cUFg==\n    legacyNativeLibraryDir=/data/app/~~5x4XWzVjdyJ8JHF7iIxEMg==/com.desaysv.bugbenchmark-HaSm3M3pqPTy159oI_cUFg==/lib\n    extractNativeLibs=false\n    primaryCpuAbi=null\n    secondaryCpuAbi=null\n    cpuAbiOverride=null\n    versionCode=1 minSdk=30 targetSdk=37\n    minExtensionVersions=[]\n    versionName=1.0\n    usesNonSdkApi=false\n    splits=[base]\n    apkSigningVersion=2\n    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]\n    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]\n    forceQueryable=false\n    dataDir=/data/user/0/com.desaysv.bugbenchmark\n    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]\n    usesOptionalLibraries:\n      chery_vdbus\n      engine3d\n      platform_8155\n    usesLibraryFiles:\n      /system/framework/chery_vdbus.jar\n      /system/framework/engine3d.jar\n      /system/framework/platform_8155.jar\n    timeStamp=2026-11-25 15:54:32\n    lastUpdateTime=2026-11-25 15:54:32\n    installerPackageName=null\n    installerPackageUid=-1\n    initiatingPackageName=com.android.shell\n    originatingPackageName=null\n    packageSource=1\n    appMetadataFilePath=null\n    signatures=PackageSignatures{659d975 version:2, signatures:[616c57c8], past signatures:[]}\n    installPermissionsFixed=true\n    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]\n    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]\n    apexModuleName=null\n    declared permissions:\n      com.desaysv.bugbenchmark.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature\n    requested permissions:\n      com.desaysv.bugbenchmark.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION\n    install permissions:\n      com.desaysv.bugbenchmark.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true\n    User 0: ceDataInode=115976 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false\n      installReason=0\n      firstInstallTime=2026-11-25 15:54:32\n      uninstallReason=0\n      runtime permissions:\n\nQueries:\n  system apps queryable: false\n  queries via forceQueryable:\n  queries via package name:\n  queries via component:\n    [com.desaysv.transportmode,com.android.keychain,com.desaysv.ims.carCameraCollect,com.desaysv.ivi.vds.navi,com.liontech.voiceassistant,com.desaysv.ivi.vds.window,com.huawei.hibaic.adsotad,com.android.systemui,com.desaysv.ivi.vds.carinfo,com.desaysv.ivi.vds.rvc,com.iflytek.autofly.sceneengine,com.liontech.appstore,com.desaysv.easyfix.bigdata,com.lion.outside.datapoint,com.desaysv.ivi.oemcarservice,com.desaysv.ivi.vds.sms,com.desaysv.dlnadmr,com.desaysv.launcher,com.liontech.membercenter,com.desaysv.scenemode,com.desaysv.ivi.adapterservice,com.android.location.fused,android,com.desaysv.datacollectservice,com.liontech.weather,com.android.car,com.desaysv.assistant,com.desaysv.ivi.vds.carstate,com.desaysv.bluetooth.phone,com.desaysv.vehicle.carplayapp,com.astrob.turbodog,com.chery.ivi.adas,com.desaysv.dsvprivacypolicy,com.desaysv.clean,com.desaysv.ivi.vds.bt,com.desaysv.svuploadlogapp,com.desaysv.allterrain,com.chery.auto.tsp.service,com.android.server.telecom,com.desaysv.svcalendar,com.desaysv.tboxinfo,com.desaysv.vrcontrol,com.desaysv.ivi.vds.upgrade,com.desaysv.ivi.vds.vr,com.desaysv.electronicmanual,com.desaysv.hvac,com.desaysv.rearconsole,com.desaysv.ivi.vds.media,com.android.providers.settings,com.iflytek.autofly.nativetts,com.desaysv.auto.projection,com.desaysv.ivi.vds.log,com.desaysv.meterinteraction,com.iflytek.cutefly.speechclient.hmi,com.carota.chery.ota,com.chery.auto.activate,com.desaysv.wallpaper,com.desaysv.ivi.vds.tuner,com.desaysv.setting,com.desaysv.ivi.vds.carlan,com.chery.auto.worship_compass,com.desaysv.engmode]:\n      com.desaysv.bugbenchmark\n  queryable via interaction:\n    User 0:\n      [com.desaysv.transportmode,com.android.keychain,com.desaysv.ims.carCameraCollect,com.desaysv.ivi.vds.navi,com.liontech.voiceassistant,com.desaysv.ivi.vds.window,com.huawei.hibaic.adsotad,com.android.systemui,com.desaysv.ivi.vds.carinfo,com.desaysv.ivi.vds.rvc,com.iflytek.autofly.sceneengine,com.liontech.appstore,com.desaysv.easyfix.bigdata,com.lion.outside.datapoint,com.desaysv.ivi.oemcarservice,com.desaysv.ivi.vds.sms,com.desaysv.dlnadmr,com.desaysv.launcher,com.liontech.membercenter,com.desaysv.scenemode,com.desaysv.ivi.adapterservice,com.android.location.fused,android,com.desaysv.datacollectservice,com.liontech.weather,com.android.car,com.desaysv.assistant,com.desaysv.ivi.vds.carstate,com.desaysv.bluetooth.phone,com.desaysv.vehicle.carplayapp,com.astrob.turbodog,com.chery.ivi.adas,com.desaysv.dsvprivacypolicy,com.desaysv.clean,com.desaysv.ivi.vds.bt,com.desaysv.svuploadlogapp,com.desaysv.allterrain,com.chery.auto.tsp.service,com.android.server.telecom,com.desaysv.svcalendar,com.desaysv.tboxinfo,com.desaysv.vrcontrol,com.desaysv.ivi.vds.upgrade,com.desaysv.ivi.vds.vr,com.desaysv.electronicmanual,com.desaysv.hvac,com.desaysv.rearconsole,com.desaysv.ivi.vds.media,com.android.providers.settings,com.iflytek.autofly.nativetts,com.desaysv.auto.projection,com.desaysv.ivi.vds.log,com.desaysv.meterinteraction,com.iflytek.cutefly.speechclient.hmi,com.carota.chery.ota,com.chery.auto.activate,com.desaysv.wallpaper,com.desaysv.ivi.vds.tuner,com.desaysv.setting,com.desaysv.ivi.vds.carlan,com.chery.auto.worship_compass,com.desaysv.engmode]:\n        com.desaysv.bugbenchmark\n      com.kika.car.inputmethod:\n        com.desaysv.bugbenchmark\n  queryable via uses-library:\n\nDexopt state:\n  [com.desaysv.bugbenchmark]\n    path: /data/app/~~5x4XWzVjdyJ8JHF7iIxEMg==/com.desaysv.bugbenchmark-HaSm3M3pqPTy159oI_cUFg==/base.apk\n      arm64: [status=run-from-apk] [reason=unknown] [primary-abi]\n        [location is error]\n\nCompiler stats:\n  [com.desaysv.bugbenchmark]\n    (No recorded stats)\n",
+    "stderr": ""
+  },
+  "note": "Battery telemetry reports unavailable values on this head unit; use adb connectivity and experiment-specific health checks."
+}

@@ -1,0 +1,26 @@
+--- benchmark/com/desaysv/bugbenchmark/storage/JournalSegmentStore.java
++++ control/com/desaysv/bugbenchmark/storage/JournalSegmentStore.java
+@@ -45,6 +45,9 @@
+         if (value == null) {
+             throw new IllegalArgumentException("value must not be null");
+         }
++        if (activeWriter == null) {
++            openCurrentSegment();
++        }
+         try {
+             activeWriter.write(key.trim() + "=" + value);
+             activeWriter.newLine();
+@@ -67,10 +70,12 @@
+             }
+         } catch (IOException ignored) {
+             // Closing previous segment before rotation.
++        } finally {
++            activeWriter = null;
+         }
+-        activeWriter = null;
+         segmentIndex++;
+         recordsInSegment = 0;
++        openCurrentSegment();
+     }
+ 
+     public synchronized int getTotalWritten() {

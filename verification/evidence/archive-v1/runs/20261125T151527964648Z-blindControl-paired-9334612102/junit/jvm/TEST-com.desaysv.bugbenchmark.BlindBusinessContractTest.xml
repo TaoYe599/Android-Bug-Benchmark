@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.desaysv.bugbenchmark.BlindBusinessContractTest" tests="42" skipped="0" failures="0" errors="0" timestamp="2026-11-25T15:14:54.057Z" hostname="HZHT10520C" time="0.084">
+  <properties/>
+  <testcase name="blind05_restoreShiftKeyReadsNamePrefix" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.005"/>
+  <testcase name="normal20_revisionJournalReadsSingleRecord" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.004"/>
+  <testcase name="normal11_finishEmptySession" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal23_remoteUpdateReplacesMirrorRecord" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal10_newerRevisionReplacesSnapshot" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="normal22_transientFailureCanRetry" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal12_acquireBothSucceeds" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="blind04_addMinutesWrapsAtMidnight" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal19_configPartitionReadsAscii" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.006"/>
+  <testcase name="normal25_requeueSingleFailedJob" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind06_decodeFormValueTreatsPlusAsSpace" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind21_closedUploadsReleaseAllBytes" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal09_reservationConsumesQuota" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="blind08_quoteSearchTermEscapesBackslashes" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal21_singleUploadReleasesBytes" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="normal02_allocateEvenSlots" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind23_remoteTombstoneRemovesMirrorRecord" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal07_decodeAsciiEscape" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="normal13_barrierReleasesBothParties" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.002"/>
+  <testcase name="blind14_failedWorkClaimStillReachesTerminalState" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal04_addMinutesWithinSameDay" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="normal06_decodePercentEncodedSpace" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind22_permanentFailureIsNotRetried" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind24_fallbackSkipsUnhealthyNode" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="blind10_equalRevisionDoesNotOverwriteSnapshot" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal01_selectFirstAvailable" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind09_cancelReservationReleasesQuota" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="normal08_quotePlainSearchTerm" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind01_selectNextAvailableSkipsOffDuty" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="blind25_requeueFailedPreservesOriginalOrder" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="normal24_fallbackUsesFirstHealthyNode" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="normal14_successfulWorkClaimFinishes" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind13_barrierRecoversAfterTimeout" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.008"/>
+  <testcase name="blind07_decodeUtf8EscapesGroupsBytes" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.0"/>
+  <testcase name="blind02_allocateSlotsPreservesRemainder" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind11_finishSessionDrainsPendingCompletions" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind20_revisionJournalSeparatesRecords" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.002"/>
+  <testcase name="blind12_acquireBothReleasesFirstLockOnFailure" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.023"/>
+  <testcase name="normal05_restoreNightShiftKey" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <testcase name="blind19_configPartitionReadsUtf8" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.002"/>
+  <testcase name="normal03_normalizeAsciiVehicleCode" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.004"/>
+  <testcase name="blind03_normalizeVehicleCodeUsesCompatibilityForm" classname="com.desaysv.bugbenchmark.BlindBusinessContractTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

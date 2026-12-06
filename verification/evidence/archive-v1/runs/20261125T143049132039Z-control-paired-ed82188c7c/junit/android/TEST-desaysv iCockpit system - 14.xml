@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="31" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-11-25T14:30:45" hostname="localhost">
+  <testsuite name="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" tests="22" failures="0" errors="0" skipped="0" time="4.674" timestamp="2026-11-25T14:30:45" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="verify055_mediaDetailActivityGuardsPendingFilterAfterDestroy" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.793" />
+    <testcase name="verify051_mediaDetailActivityPreservesSelectedTrackOnRecreate" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.835" />
+    <testcase name="verify060_contentProviderItemIdUriQuerySucceeds" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.025" />
+    <testcase name="verify074_thumbnailPipelineDoesNotReturnRecycledBitmap" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.006" />
+    <testcase name="verify062_transactionManagerCommitsNoteBatch" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.021" />
+    <testcase name="verify075_packetMarshallerRoundTripsPayload" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.006" />
+    <testcase name="verify037_mainThreadInspectorDoesNotStallUiThread" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.012" />
+    <testcase name="verify058_sessionBinderServiceUnparcelsPacketFromCleanClassLoaderBundle" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.007" />
+    <testcase name="verify056_transferPacketParcelableRoundTripPreservesFields" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.007" />
+    <testcase name="verify070_exportBroadcastReceiverUnsubscribesCleanly" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.005" />
+    <testcase name="verify057_navigationRouterDefaultLaunchIntentWithNullData" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.006" />
+    <testcase name="verify064_transactionManagerAtomicRenameRollsBackOnFailure" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.017" />
+    <testcase name="verify063_noteLedgerDaoUpsertDoesNotDuplicateRows" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.018" />
+    <testcase name="verify018_configCodecJsonNullUsesFallback" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.005" />
+    <testcase name="verify069_noteLedgerDaoClosesSqliteCursors" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.197" />
+    <testcase name="verify054_mediaDetailActivityDoesNotDuplicateObserversAcrossResumeCycles" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="1.068" />
+    <testcase name="verify059_permissionGateCorrectlyDeniesUnheldPermission" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.008" />
+    <testcase name="verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.831" />
+    <testcase name="verify053_syncForegroundServiceHandlesNullRestartIntent" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.005" />
+    <testcase name="verify076_sharedSegmentChannelClosesNativeSharedMemoryFds" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.015" />
+    <testcase name="verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.008" />
+    <testcase name="verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread" classname="com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest" time="0.779" />
+  </testsuite>
+  <testsuite name="com.desaysv.bugbenchmark.ExampleInstrumentedTest" tests="1" failures="0" errors="0" skipped="0" time="0.005" timestamp="2026-11-25T14:30:45" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="useAppContext" classname="com.desaysv.bugbenchmark.ExampleInstrumentedTest" time="0.005" />
+  </testsuite>
+  <testsuite name="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" tests="8" failures="0" errors="0" skipped="0" time="1.616" timestamp="2026-11-25T14:30:45" hostname="localhost">
+    <properties>
+      <property name="device" value="68a077ab" />
+    </properties>
+    <testcase name="neg35_thumbnailPipelineAndSharedSegmentRejectInvalidArgs" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.005" />
+    <testcase name="neg32_sessionBinderServiceRejectsNullBundle" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.005" />
+    <testcase name="neg29_mainActivityLaunchesCleanly" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.808" />
+    <testcase name="neg34_syncServiceHandlesValidExplicitIntent" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.007" />
+    <testcase name="neg30_navigationRouterValidUriReturnsLastSegment" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.005" />
+    <testcase name="neg31_permissionGateRejectsBlankPermission" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.008" />
+    <testcase name="neg36_exportReceiverIgnoresUnrelatedBroadcastAndDaoHandlesNormalNote" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.767" />
+    <testcase name="neg33_contentProviderRejectsUnknownUri" classname="com.desaysv.bugbenchmark.NegativeControlInstrumentedTest" time="0.011" />
+  </testsuite>
+</testsuites>

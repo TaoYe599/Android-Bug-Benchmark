@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBenchmarkDebugUnitTest",
+    "--rerun",
+    "--tests",
+    "com.desaysv.bugbenchmark.ContractVerificationUnitTest.verify096_rateWindowCounterEnforcesStrictLimitUnderConcurrency",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "RED",
+  "run_id": "20261126T132142539842Z-benchmark-repeatability_jvm-5ea32670e2",
+  "started_utc": "2026-11-26T13:21:37.569458+00:00"
+}

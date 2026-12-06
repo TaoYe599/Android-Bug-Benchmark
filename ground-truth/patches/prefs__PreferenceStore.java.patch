@@ -1,0 +1,29 @@
+--- benchmark/com/desaysv/bugbenchmark/prefs/PreferenceStore.java
++++ control/com/desaysv/bugbenchmark/prefs/PreferenceStore.java
+@@ -22,7 +22,17 @@
+         if (raw == null) {
+             return defaultValue;
+         }
+-        return (Integer) raw;
++        if (raw instanceof Number) {
++            return ((Number) raw).intValue();
++        }
++        if (raw instanceof String) {
++            try {
++                return Integer.parseInt(((String) raw).trim());
++            } catch (NumberFormatException ignored) {
++                return defaultValue;
++            }
++        }
++        return defaultValue;
+     }
+ 
+     public synchronized Map<String, Object> createSnapshot() {
+@@ -33,6 +43,7 @@
+         if (snapshot == null) {
+             throw new IllegalArgumentException("snapshot must not be null");
+         }
++        values.clear();
+         values.putAll(snapshot);
+     }
+ 

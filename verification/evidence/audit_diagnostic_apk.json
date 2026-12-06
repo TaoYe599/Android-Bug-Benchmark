@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "apk_path": "app\\build\\outputs\\apk\\diagnostic\\debug\\app-diagnostic-debug.apk",
+  "apk_sha256": "0afcec2d2be854e794dfc911d5d828c7da928b89b6414c22c5c33c29d5103072",
+  "apk_size_bytes": 13538132,
+  "manifest_present": true,
+  "dex_files": [
+    "classes.dex",
+    "classes10.dex",
+    "classes11.dex",
+    "classes12.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex",
+    "classes7.dex",
+    "classes8.dex",
+    "classes9.dex"
+  ],
+  "native_libs": [],
+  "leak_count": 0,
+  "leaks": [],
+  "missing_expected_business_classes": [],
+  "allow_diagnostic": true
+}

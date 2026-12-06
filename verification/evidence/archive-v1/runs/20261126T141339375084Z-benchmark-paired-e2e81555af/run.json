@@ -1,0 +1,47 @@
+{
+  "apk_sha256": "b7ce39d6b739adecb59d165a2a40f7f8449cd9d5d2b9de1d77d12cf102ef769b",
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testBenchmarkDebugUnitTest",
+    "--rerun",
+    ":app:connectedBenchmarkDebugAndroidTest",
+    "--rerun",
+    "--continue",
+    "--console=plain"
+  ],
+  "complete": true,
+  "config": {
+    "device_serial": "68a077ab",
+    "extra_args": [
+      "--continue"
+    ],
+    "flavor": "benchmark",
+    "kind": "paired",
+    "rerun": true,
+    "tasks": [
+      ":app:testBenchmarkDebugUnitTest",
+      ":app:connectedBenchmarkDebugAndroidTest"
+    ]
+  },
+  "config_sha256": "1cdb78c73c6d85e0fa508b62d8e834fb7bcd7e81af77e97d4ee9241a3b4c41d9",
+  "device_serial": "68a077ab",
+  "exit_codes": [
+    1
+  ],
+  "expected_outcome": "RED",
+  "finished_utc": "2026-11-26T14:13:39.398082+00:00",
+  "flavor": "benchmark",
+  "kind": "paired",
+  "path": "runs/20261126T141339375084Z-benchmark-paired-e2e81555af",
+  "run_id": "20261126T141339375084Z-benchmark-paired-e2e81555af",
+  "run_index": 2,
+  "started_utc": "2026-11-26T14:12:28.382198+00:00",
+  "trial_index": null,
+  "xml_parse_errors": [],
+  "xml_paths": [
+    "junit/android/TEST-desaysv iCockpit system - 14.xml",
+    "junit/jvm/TEST-com.desaysv.bugbenchmark.ContractVerificationUnitTest.xml",
+    "junit/jvm/TEST-com.desaysv.bugbenchmark.ExampleUnitTest.xml",
+    "junit/jvm/TEST-com.desaysv.bugbenchmark.NegativeControlUnitTest.xml"
+  ]
+}

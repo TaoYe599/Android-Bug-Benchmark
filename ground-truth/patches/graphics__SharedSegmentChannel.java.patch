@@ -1,0 +1,28 @@
+--- benchmark/com/desaysv/bugbenchmark/graphics/SharedSegmentChannel.java
++++ control/com/desaysv/bugbenchmark/graphics/SharedSegmentChannel.java
+@@ -15,11 +15,19 @@
+             throw new IllegalArgumentException("data must not be empty");
+         }
+         SharedMemory shm = SharedMemory.create(segmentName.trim(), data.length);
+-        ByteBuffer mapped = shm.mapReadWrite();
+-        mapped.put(data);
+-        mapped.flip();
+-        byte[] copy = new byte[data.length];
+-        mapped.get(copy);
+-        return copy;
++        ByteBuffer mapped = null;
++        try {
++            mapped = shm.mapReadWrite();
++            mapped.put(data);
++            mapped.flip();
++            byte[] copy = new byte[data.length];
++            mapped.get(copy);
++            return copy;
++        } finally {
++            if (mapped != null) {
++                SharedMemory.unmap(mapped);
++            }
++            shm.close();
++        }
+     }
+ }

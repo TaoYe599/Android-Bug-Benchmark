@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:testControlDebugUnitTest",
+    "--rerun",
+    ":app:connectedControlDebugAndroidTest",
+    "--rerun",
+    "--continue",
+    "--console=plain"
+  ],
+  "cwd": "E:\\Projects\\Android Bug Benchmark",
+  "environment": {
+    "ANDROID_SERIAL": "68a077ab"
+  },
+  "expected_outcome": "GREEN",
+  "run_id": "20261125T143115183931Z-control-paired-874a346771",
+  "started_utc": "2026-11-25T14:30:49.920956+00:00"
+}

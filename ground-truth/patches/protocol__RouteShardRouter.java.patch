@@ -1,0 +1,11 @@
+--- benchmark/com/desaysv/bugbenchmark/protocol/RouteShardRouter.java
++++ control/com/desaysv/bugbenchmark/protocol/RouteShardRouter.java
+@@ -15,7 +15,7 @@
+         for (int i = 0; i < shardCount; i++) {
+             shards[i] = "shard-" + i;
+         }
+-        int bucket = Math.abs(routeKey.hashCode()) % shardCount;
++        int bucket = Math.floorMod(routeKey.hashCode(), shardCount);
+         return shards[bucket];
+     }
+ }

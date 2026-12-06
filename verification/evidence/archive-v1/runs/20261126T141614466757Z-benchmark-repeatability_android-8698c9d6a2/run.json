@@ -1,0 +1,43 @@
+{
+  "apk_sha256": "b7ce39d6b739adecb59d165a2a40f7f8449cd9d5d2b9de1d77d12cf102ef769b",
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:connectedBenchmarkDebugAndroidTest",
+    "--rerun",
+    "-Pandroid.testInstrumentationRunnerArguments.class=com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify037_mainThreadInspectorDoesNotStallUiThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify069_noteLedgerDaoClosesSqliteCursors,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify070_exportBroadcastReceiverUnsubscribesCleanly,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify075_packetMarshallerRoundTripsPayload,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify076_sharedSegmentChannelClosesNativeSharedMemoryFds,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify100_walCheckpointStoreConcurrentCasSingleWinner",
+    "--continue",
+    "--console=plain"
+  ],
+  "complete": true,
+  "config": {
+    "device_serial": "68a077ab",
+    "extra_args": [
+      "-Pandroid.testInstrumentationRunnerArguments.class=com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify037_mainThreadInspectorDoesNotStallUiThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify069_noteLedgerDaoClosesSqliteCursors,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify070_exportBroadcastReceiverUnsubscribesCleanly,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify075_packetMarshallerRoundTripsPayload,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify076_sharedSegmentChannelClosesNativeSharedMemoryFds,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify100_walCheckpointStoreConcurrentCasSingleWinner",
+      "--continue"
+    ],
+    "flavor": "benchmark",
+    "kind": "repeatability_android",
+    "rerun": true,
+    "tasks": [
+      ":app:connectedBenchmarkDebugAndroidTest"
+    ]
+  },
+  "config_sha256": "a202d0bc3ed03cd827b0762b9a16ab0d83fdaa11f696e2fc22257fa4d48e577c",
+  "device_serial": "68a077ab",
+  "exit_codes": [
+    1
+  ],
+  "expected_outcome": "RED",
+  "finished_utc": "2026-11-26T14:16:14.480472+00:00",
+  "flavor": "benchmark",
+  "kind": "repeatability_android",
+  "path": "runs/20261126T141614466757Z-benchmark-repeatability_android-8698c9d6a2",
+  "run_id": "20261126T141614466757Z-benchmark-repeatability_android-8698c9d6a2",
+  "run_index": null,
+  "started_utc": "2026-11-26T14:15:56.613075+00:00",
+  "trial_index": 3,
+  "xml_parse_errors": [],
+  "xml_paths": [
+    "junit/android/TEST-desaysv iCockpit system - 14.xml"
+  ]
+}

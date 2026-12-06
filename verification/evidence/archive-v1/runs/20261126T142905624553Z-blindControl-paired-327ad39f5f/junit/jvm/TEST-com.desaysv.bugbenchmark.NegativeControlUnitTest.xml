@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.desaysv.bugbenchmark.NegativeControlUnitTest" tests="33" skipped="0" failures="0" errors="0" timestamp="2026-11-26T14:27:58.105Z" hostname="HZHT10520C" time="0.045">
+  <properties/>
+  <testcase name="neg03_playlistRejectsOutOfBoundsSelect" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg37_inputSanitizerAndSessionGuardRejectMalformedInputs" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.002"/>
+  <testcase name="neg10_subtitleTokenizerRejectsZeroWidth" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg17_profileValidatorRejectsDiscountOver100" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg12_venueInfoRejectsBlankBuilding" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg16_configCodecRejectsLineWithoutEquals" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg20_rateLimiterRejectsZeroPermits" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg27_normalExportArchiveAndFrameBufferRejectsInvalidArgs" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg40_workflowCoordinatorsAndAliasResolverRejectInvalidInputs" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg38_protocolParsersRejectInvalidMagicAndSyntax" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg15_contactInfoRejectsMalformedEmail" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg24_normalSyncAndSchedulerContracts" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg21_taskDependencyGraphRejectsUnknownRoot" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg22_normalMediaAndScheduleContracts" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg05_playbackQueueRejectsStartWhenEmpty" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg13_recurrenceRejectsNonPositiveYear" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg18_memoryLruCacheRejectsNegativeEvictCount" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg41_journalStoreAndEventBusNormalOperations" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.002"/>
+  <testcase name="neg23_normalPrefsAndCacheContracts" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg11_artworkCacheRejectsZeroCapacity" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg09_equalizerRejectsNegativeBandCount" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg39_telemetryRingAndTokenManagerNormalFlowAndRejections" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg01_mediaTrackRejectsBlankId" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg08_audioMetadataParserRejectsInvalidSeconds" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg06_playbackQueueRejectsEnqueueAfterRelease" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg02_mediaTrackRejectsNegativeDuration" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg04_playlistRejectsNullTrack" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg07_audioMetadataParserRejectsNegativeMaxLen" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.0"/>
+  <testcase name="neg25_normalWorkflowTimeoutReturnsFalseCleanly" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.021"/>
+  <testcase name="neg28_normalBatchExecutorAndSyncJournal" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg26_normalAgendaAndPriorityQueue" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg19_diskCacheRejectsPathTraversalKey" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <testcase name="neg14_timeZoneWindowRejectsOutOfRangeOffset" classname="com.desaysv.bugbenchmark.NegativeControlUnitTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

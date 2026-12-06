@@ -1,0 +1,47 @@
+{
+  "schema_version": "plan-completion-audit-v1",
+  "audit_date": "2026-11-26",
+  "reviewer": "independent-readonly-plan-audit-agent",
+  "mode": "READ_ONLY",
+  "construction_status": "OPEN",
+  "verified": {
+    "python_tests": 116,
+    "archive_runs": 151,
+    "archive_artifacts": 1716,
+    "regular_verified": 80,
+    "negative_controls_verified": 36,
+    "blind_verified": 25,
+    "smoke": {"N": 80, "D": 4, "E": 4, "FP": 0, "U": 17},
+    "diagnostic_valid_rounds": 3
+  },
+  "stages": {
+    "0": {"status": "OPEN", "passed": ["asset hashes", "LEGACY_AGGREGATE registration", "archive-v1 creation"], "open": ["original frozen APK and truth byte copies not retained"]},
+    "1": {"status": "PASS", "note": "All current cause_mismatches are zero; manual failure-cause review is not applicable."},
+    "2": {"status": "OPEN", "passed": ["strict references", "evidence hashes", "49 source reviews", "25 located historical sources", "protocol comparison", "frozen denominator"], "open": ["negative-control reference binding is incomplete", "protocol template seed/state/order/config fields are null"]},
+    "3": {"status": "OPEN", "passed": ["14 observable and 66 UNKNOWN", "recorder fields", "APK leakage audits"], "open": ["diagnostic END is host-appended", "perturbation scope and ABB-REG-045 remain incomplete", "DiagnosticObservabilityTest raw XML not archived"], "unknown": ["normal/defect/IO acceptance lacks raw XML"]},
+    "4": {"status": "OPEN", "passed": ["generic APK exploration", "bad APK fail-closed", "no answer library", "real smoke", "sealed evidence"], "open": ["raw Explorer evidence paths do not directly load through load_run_bundle"]},
+    "5": {"status": "OPEN", "passed": ["25 verified blind defects", "independent root-cause comparison", "APK leakage audit"], "open": ["blind repeatability summary uses wrong suite counts"], "unknown": ["independent implementation-session provenance not found"]},
+    "6": {"status": "OPEN", "passed": ["real smoke", "private/public reports", "frozen 10x28800 protocol"], "open": ["formal baseline 0/10", "git_commit is null", "BLOCKED_DEVICE_UNAVAILABLE not implemented"], "unknown": ["frozen per-round device evidence until completion"]},
+    "7": {"status": "OPEN", "passed": ["negative controls", "regression tests", "public sanitization", "release asset hashes"], "open": ["independent closeout review scope is too narrow", "diagnostic and baseline not closed"], "unknown": ["blind independence provenance"]}
+  },
+  "non_baseline_gaps": [
+    "original frozen byte copies",
+    "negative-control reference binding",
+    "protocol template freeze fields",
+    "device-produced diagnostic END and raw observability XML",
+    "perturbation coverage",
+    "Explorer raw evidence paths",
+    "blind summary counts and implementation-session provenance",
+    "source commit identifier",
+    "BLOCKED_DEVICE_UNAVAILABLE classification",
+    "full-scope independent closeout review"
+  ],
+  "post_baseline_actions": [
+    "complete 10 valid 28800-second rounds",
+    "seal raw evidence and generate private/public reports",
+    "run audit_formal_baseline.py to PASS",
+    "recompute release hashes and final acceptance report",
+    "perform full-scope independent closeout review"
+  ],
+  "notes": "The formal baseline was stopped and archived after this audit because fixes affect frozen inputs. Short formal checks are not baseline rounds."
+}

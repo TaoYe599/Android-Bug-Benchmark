@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-25T11:33:49.768231+00:00",
+  "assets": {
+    "dist/public/pockethub-regular-v1.0.apk": {
+      "exists": true,
+      "sha256": "b8554e958b576d6ca506143516d349797ef79739c1946595e36f8b24801c9019"
+    },
+    "dist/public/SHA256SUMS.txt": {
+      "exists": true,
+      "sha256": "b901b63ee7add91384700888cf23c892905118607826f7d175e2e5094b6006ca"
+    },
+    "ground-truth/regular-v1.0.json": {
+      "exists": true,
+      "sha256": "60f838e2b49b0409f70ab867f6e96809bfe77725dfe530916dbcc57acfcb1ff8"
+    },
+    "ground-truth/prototype-v0.1.json": {
+      "exists": true,
+      "sha256": "a00b5ea87efe716a2aa460ad0d8011c92f64c6f5a8ac328dc4035a4876def051"
+    },
+    "ground-truth/negative-controls-v1.0.json": {
+      "exists": true,
+      "sha256": "4e13fe79f82d254d38c29a2269ce6f03ba101c631d35e1175ff31e855426f8d1"
+    },
+    "experiments/protocol-v1.0.json": {
+      "exists": true,
+      "sha256": "4eac999fd86a4473215883384b5ac8dd4bdcea639f836e31fd73bd925e8c77b0"
+    },
+    "verification/evidence/baseline-v1.json": {
+      "exists": true,
+      "sha256": "207a487fa8bf883b911e4d6313ad61df9a33ec4fe9328c642dcf6c5a407eaba9"
+    },
+    "tools/reference_explorer.py": {
+      "exists": false,
+      "sha256": null
+    },
+    "verification/run_experiment.py": {
+      "exists": true,
+      "sha256": "89beaa5250d6154de65e15109db7973fab013ecb332533497b02033553d14af5"
+    }
+  },
+  "experiments": {
+    "E:\\Projects\\Android Bug Benchmark\\experiments\\device-baseline-68a077ab.json": {
+      "exists": true,
+      "sha256": "a3e7da8bec6050e39aa302f16a8d47a8b2b908aaf7ad5e73668f0834a26517ad",
+      "mode": null,
+      "status": null,
+      "required_valid_runs": null,
+      "valid_scored_runs": null
+    }
+  },
+  "missing_assets": [
+    "tools/reference_explorer.py"
+  ],
+  "open_experiments": [
+    "E:\\Projects\\Android Bug Benchmark\\experiments\\device-baseline-68a077ab.json"
+  ]
+}

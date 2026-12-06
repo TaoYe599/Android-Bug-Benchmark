@@ -1,0 +1,15 @@
+{
+  "package_prefixes": [
+    "com.desaysv.bugbenchmark"
+  ],
+  "target_package": "com.desaysv.bugbenchmark",
+  "method_patterns": [
+    ".*"
+  ],
+  "seed": 20261125,
+  "max_calls": 100000000,
+  "max_depth": 16,
+  "max_events": 20000,
+  "budget_seconds": 28800,
+  "safe_mode": true
+}

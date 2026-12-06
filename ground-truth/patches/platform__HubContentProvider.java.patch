@@ -1,0 +1,18 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/HubContentProvider.java
++++ control/com/desaysv/bugbenchmark/platform/HubContentProvider.java
+@@ -39,12 +39,12 @@
+         if (match == CODE_NOTES) {
+             return db.query(HubDatabaseHelper.TABLE_NOTES, projection, selection, selectionArgs, null, null, sortOrder);
+         } else if (match == CODE_NOTE_ID) {
+-            String rawPath = uri.getPath();
++            long id = ContentUris.parseId(uri);
+             return db.query(
+                     HubDatabaseHelper.TABLE_NOTES,
+                     projection,
+-                    HubDatabaseHelper.COL_ID + " = " + rawPath,
+-                    null,
++                    HubDatabaseHelper.COL_ID + " = ?",
++                    new String[]{String.valueOf(id)},
+                     null, null, sortOrder);
+         }
+         throw new IllegalArgumentException("Unsupported URI: " + uri);

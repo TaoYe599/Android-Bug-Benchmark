@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PocketHub</string>
+    <string name="hub_title">PocketHub Offline Workspace</string>
+    <string name="open_media_detail">Open Media Detail</string>
+    <string name="run_workspace_sync">Run Workspace Sync</string>
+    <string name="refresh_workspace">Refresh Telemetry</string>
+    <string name="media_detail_title">Media Detail</string>
+    <string name="status_ready">Workspace ready</string>
+</resources>

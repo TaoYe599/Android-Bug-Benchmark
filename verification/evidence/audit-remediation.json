@@ -1,0 +1,83 @@
+{
+  "schema_version": "audit-remediation-v1",
+  "generated_at_utc": "2026-11-26T03:16:00+00:00",
+  "source_audit": "verification/evidence/plan-completion-audit.json",
+  "fixed": [
+    {
+      "gap": "negative-control reference binding",
+      "evidence": "All four manifests contain negative_control_coverage and pass strict validation.",
+      "status": "PASS"
+    },
+    {
+      "gap": "protocol template freeze fields",
+      "evidence": "experiments/protocol-v1.0.json now freezes seed_group, initial_state_hash, run_order_rule and formal config_hash.",
+      "status": "PASS"
+    },
+    {
+      "gap": "diagnostic host-appended END",
+      "evidence": "diagnostic-real-17 has three DEVICE_BROADCAST END events and no host-appended marker.",
+      "status": "PASS"
+    },
+    {
+      "gap": "DiagnosticObservabilityTest raw XML",
+      "evidence": "archive-v1 contains observability_android run with 4 tests, 0 failures, 0 errors, 0 skipped.",
+      "status": "PASS"
+    },
+    {
+      "gap": "Explorer raw evidence paths",
+      "evidence": "smoke-real-11 explorer/run.json loads through load_run_bundle with no errors before runner rewriting.",
+      "status": "PASS"
+    },
+    {
+      "gap": "blind repeatability summary",
+      "evidence": "Blind summary recomputed from raw XML: JVM 19 passed/23 failed, Android 4 passed/4 failed; blindControl all green.",
+      "status": "PASS"
+    },
+    {
+      "gap": "BLOCKED_DEVICE_UNAVAILABLE",
+      "evidence": "run_experiment.py records adb get-state failure as BLOCKED_DEVICE_UNAVAILABLE.",
+      "status": "PASS"
+    },
+    {
+      "gap": "Gradle JDK toolchain",
+      "evidence": "Gradle daemon criteria now requires locally available JDK 27; auto-download disabled; Explorer build passes.",
+      "status": "PASS"
+    },
+    {
+      "gap": "actual initial-state verification",
+      "evidence": "Each experiment round records device APK SHA-256 and stopped-process check before instrumentation.",
+      "status": "PASS"
+    }
+  ],
+  "unresolved": [
+    {
+      "gap": "phase-0 original frozen bytes",
+      "reason": "Seven legacy APK/truth/evidence hashes have no matching surviving copy.",
+      "status": "OPEN",
+      "mitigation": "Current pre-fix bytes preserved in verification/evidence/frozen-current-v1/."
+    },
+    {
+      "gap": "blind independent implementation-session provenance",
+      "reason": "Repository contains static independence review but no session/agent construction record.",
+      "status": "UNKNOWN"
+    },
+    {
+      "gap": "Git commit hash",
+      "reason": "Repository has no commits; no commit was created without user request.",
+      "status": "OPEN",
+      "mitigation": "Raw reports record tool source tree SHA-256 and UNAVAILABLE_NO_GIT_COMMITS."
+    },
+    {
+      "gap": "ABB-REG-045 perturbation equivalence",
+      "reason": "Benchmark 4/20 versus diagnostic 8/10 remains probabilistically inconclusive.",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "gap": "formal baseline",
+      "reason": "Final frozen baseline restarted with 0/10 valid rounds.",
+      "status": "RUNNING"
+    }
+  ],
+  "perturbation_scope_note": "All observable concurrency/resource probes ABB-REG-044, ABB-REG-068, ABB-REG-069 and ABB-REG-075 are included in the existing 22-defect L4/L5 perturbation report. ABB-REG-045 has no diagnostic probe and remains INCONCLUSIVE.",
+  "tests_after_remediation": 122
+}

@@ -1,0 +1,13 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/ExportBroadcastReceiver.java
++++ control/com/desaysv/bugbenchmark/platform/ExportBroadcastReceiver.java
+@@ -20,7 +20,9 @@
+         if (listener == null) {
+             throw new IllegalArgumentException("listener must not be null");
+         }
+-        listeners.add(archiveName -> listener.onExportCompleted(archiveName));
++        if (!listeners.contains(listener)) {
++            listeners.add(listener);
++        }
+     }
+ 
+     public synchronized boolean unsubscribeUpdates(ExportListener listener) {

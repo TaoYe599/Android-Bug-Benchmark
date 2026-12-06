@@ -1,0 +1,10 @@
+com.desaysv.bugbenchmark.explorer-diagnostic-0 E:\Projects\Android Bug Benchmark\explorer\build\generated\res\pngs\diagnostic\debug
+com.desaysv.bugbenchmark.explorer-updated_navigation_xml-1 E:\Projects\Android Bug Benchmark\explorer\build\generated\updated_navigation_xml\diagnosticDebug
+com.desaysv.bugbenchmark.explorer-packageDiagnosticDebugResources-2 E:\Projects\Android Bug Benchmark\explorer\build\intermediates\incremental\diagnosticDebug\packageDiagnosticDebugResources\merged.dir
+com.desaysv.bugbenchmark.explorer-packageDiagnosticDebugResources-3 E:\Projects\Android Bug Benchmark\explorer\build\intermediates\incremental\diagnosticDebug\packageDiagnosticDebugResources\stripped.dir
+com.desaysv.bugbenchmark.explorer-diagnosticDebug-4 E:\Projects\Android Bug Benchmark\explorer\build\intermediates\merged_res\diagnosticDebug\mergeDiagnosticDebugResources
+com.desaysv.bugbenchmark.explorer-debug-5 E:\Projects\Android Bug Benchmark\explorer\src\debug\res
+com.desaysv.bugbenchmark.explorer-diagnostic-6 E:\Projects\Android Bug Benchmark\explorer\src\diagnostic\res
+com.desaysv.bugbenchmark.explorer-diagnosticDebug-7 E:\Projects\Android Bug Benchmark\explorer\src\diagnosticDebug\res
+com.desaysv.bugbenchmark.explorer-main-8 E:\Projects\Android Bug Benchmark\explorer\src\main\res
+gradleHome-0 D:\Environment\Gradle\gradle-9.9.1\GradleRepository

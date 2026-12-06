@@ -1,0 +1,58 @@
+--- benchmark/com/desaysv/bugbenchmark/platform/MediaDetailActivity.java
++++ control/com/desaysv/bugbenchmark/platform/MediaDetailActivity.java
+@@ -47,11 +47,14 @@
+     protected void onResume() {
+         super.onResume();
+         stateSaved = false;
+-        observers.add(internalObserver);
++        if (!observers.contains(internalObserver)) {
++            observers.add(internalObserver);
++        }
+     }
+ 
+     @Override
+     protected void onPause() {
++        observers.remove(internalObserver);
+         super.onPause();
+     }
+ 
+@@ -59,7 +62,7 @@
+     protected void onSaveInstanceState(Bundle outState) {
+         super.onSaveInstanceState(outState);
+         stateSaved = true;
+-        outState.putString("track_id", selectedTrackId);
++        outState.putString(STATE_SELECTED_TRACK, selectedTrackId);
+     }
+ 
+     @Override
+@@ -80,6 +83,9 @@
+     }
+ 
+     public boolean deliverAsyncMetadata(String summary) {
++        if (isFinishing() || isDestroyed() || stateSaved || trackStatusView == null) {
++            return false;
++        }
+         trackStatusView.setText(summary == null ? "" : summary);
+         return true;
+     }
+@@ -99,16 +105,16 @@
+     }
+ 
+     public boolean applyPendingFilter(String filterLabel) {
++        if (isFinishing() || isDestroyed() || filterSummaryView == null) {
++            return false;
++        }
+         filterSummaryView.setText(filterLabel == null ? "" : filterLabel);
+         return true;
+     }
+ 
+     public boolean commitPendingBannerUpdate(String bannerText) {
+-        if (isDestroyed() || trackStatusView == null) {
++        if (isFinishing() || isDestroyed() || stateSaved || trackStatusView == null) {
+             return false;
+-        }
+-        if (stateSaved) {
+-            throw new IllegalStateException("Cannot commit banner update after onSaveInstanceState");
+         }
+         trackStatusView.setText(bannerText == null ? "" : bannerText);
+         return true;

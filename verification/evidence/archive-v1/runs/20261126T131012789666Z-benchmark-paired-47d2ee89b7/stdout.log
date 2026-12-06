@@ -1,0 +1,317 @@
+Reusing configuration cache.
+> Task :app:generateBenchmarkDebugAndroidTestAssets UP-TO-DATE
+> Task :app:generateBenchmarkDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preBenchmarkDebugUnitTestBuild UP-TO-DATE
+> Task :app:preBenchmarkDebugBuild UP-TO-DATE
+> Task :app:preBenchmarkDebugAndroidTestBuild SKIPPED
+> Task :app:javaPreCompileBenchmarkDebugUnitTest UP-TO-DATE
+> Task :app:generateBenchmarkDebugAndroidTestResources UP-TO-DATE
+> Task :app:mapBenchmarkDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:desugarBenchmarkDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:validateSigningBenchmarkDebugAndroidTest UP-TO-DATE
+> Task :app:mergeBenchmarkDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:processBenchmarkDebugNavigationResources UP-TO-DATE
+> Task :app:generateBenchmarkDebugResources UP-TO-DATE
+> Task :app:javaPreCompileBenchmarkDebug UP-TO-DATE
+> Task :app:checkBenchmarkDebugAarMetadata UP-TO-DATE
+> Task :app:javaPreCompileBenchmarkDebugAndroidTest UP-TO-DATE
+> Task :app:processBenchmarkDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:extractDeepLinksBenchmarkDebug UP-TO-DATE
+> Task :app:writeBenchmarkDebugAppMetadata UP-TO-DATE
+> Task :app:generateBenchmarkDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:writeBenchmarkDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :app:mapBenchmarkDebugSourceSetPaths UP-TO-DATE
+> Task :app:createBenchmarkDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:mergeBenchmarkDebugAssets UP-TO-DATE
+> Task :app:generateBenchmarkDebugGlobalSynthetics UP-TO-DATE
+> Task :app:checkBenchmarkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarBenchmarkDebugFileDependencies UP-TO-DATE
+> Task :app:writeBenchmarkDebugSigningConfigVersions UP-TO-DATE
+> Task :app:packageBenchmarkDebugAndroidTestResources UP-TO-DATE
+> Task :app:mergeBenchmarkDebugAndroidTestAssets UP-TO-DATE
+> Task :app:validateSigningBenchmarkDebug UP-TO-DATE
+> Task :app:mergeBenchmarkDebugJniLibFolders UP-TO-DATE
+> Task :app:compileBenchmarkDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:checkBenchmarkDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:packageBenchmarkDebugResources UP-TO-DATE
+> Task :app:mergeBenchmarkDebugResources UP-TO-DATE
+> Task :app:compileBenchmarkDebugNavigationResources UP-TO-DATE
+> Task :app:compressBenchmarkDebugAssets UP-TO-DATE
+> Task :app:mergeBenchmarkDebugAndroidTestManifest UP-TO-DATE
+> Task :app:mergeBenchmarkDebugAndroidTestResources UP-TO-DATE
+> Task :app:mergeLibDexBenchmarkDebug UP-TO-DATE
+> Task :app:processBenchmarkDebugMainManifest UP-TO-DATE
+> Task :app:compressBenchmarkDebugAndroidTestAssets UP-TO-DATE
+> Task :app:checkBenchmarkDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:mergeBenchmarkDebugNativeLibs NO-SOURCE
+> Task :app:processBenchmarkDebugManifest UP-TO-DATE
+> Task :app:parseBenchmarkDebugAndroidTestLocalResources UP-TO-DATE
+> Task :app:mergeExtDexBenchmarkDebug UP-TO-DATE
+> Task :app:processBenchmarkDebugManifestForPackage UP-TO-DATE
+> Task :app:parseBenchmarkDebugLocalResources UP-TO-DATE
+> Task :app:processBenchmarkDebugAndroidTestManifest UP-TO-DATE
+> Task :app:generateBenchmarkDebugAndroidTestRFile UP-TO-DATE
+> Task :app:mergeLibDexBenchmarkDebugAndroidTest UP-TO-DATE
+> Task :app:generateBenchmarkDebugRFile UP-TO-DATE
+> Task :app:stripBenchmarkDebugDebugSymbols NO-SOURCE
+> Task :app:mergeExtDexBenchmarkDebugAndroidTest UP-TO-DATE
+> Task :app:mergeBenchmarkDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripBenchmarkDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:processBenchmarkDebugResources UP-TO-DATE
+> Task :app:processBenchmarkDebugAndroidTestResources UP-TO-DATE
+> Task :app:compileBenchmarkDebugKotlin UP-TO-DATE
+> Task :app:compressBenchmarkDebugJavaRes UP-TO-DATE
+> Task :app:mergeBenchmarkDebugJavaResource UP-TO-DATE
+> Task :app:compileBenchmarkDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleBenchmarkDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleBenchmarkDebugClassesToCompileJar UP-TO-DATE
+> Task :app:dexBuilderBenchmarkDebug UP-TO-DATE
+> Task :app:mergeProjectDexBenchmarkDebug UP-TO-DATE
+> Task :app:packageBenchmarkDebug UP-TO-DATE
+> Task :app:createBenchmarkDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:compileBenchmarkDebugAndroidTestKotlin NO-SOURCE
+> Task :app:compressBenchmarkDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:compileBenchmarkDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:compileBenchmarkDebugUnitTestKotlin NO-SOURCE
+> Task :app:mergeBenchmarkDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:dexBuilderBenchmarkDebugAndroidTest UP-TO-DATE
+> Task :app:compressBenchmarkDebugUnitTestJavaRes NO-SOURCE
+> Task :app:mergeProjectDexBenchmarkDebugAndroidTest UP-TO-DATE
+> Task :app:extractBenchmarkDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:compileBenchmarkDebugUnitTestJavaWithJavac UP-TO-DATE
+> Task :app:packageBenchmarkDebugAndroidTest UP-TO-DATE
+> Task :app:createBenchmarkDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+
+> Task :app:testBenchmarkDebugUnitTest
+
+ContractVerificationUnitTest > verify030_calendarEventCompareToNoIntOverflow FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:316
+
+ContractVerificationUnitTest > verify090_profileSyncBridgeHandlesUpdateWithNullBackupEmail FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:889
+
+ContractVerificationUnitTest > verify066_exportArchiveWriterFlushesManifestFile FAILED
+    org.junit.ComparisonFailure at ContractVerificationUnitTest.java:670
+
+ContractVerificationUnitTest > verify025_timeZoneWindowUtcOffsetDirection FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:278
+
+ContractVerificationUnitTest > verify067_syncJournalCompactPreservesConcurrentAppends FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:710
+
+ContractVerificationUnitTest > verify039_checkpointEngineCommitIdempotent FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:412
+
+ContractVerificationUnitTest > verify095_configAliasResolverDetectsMultiHopCycle FAILED
+    java.lang.StackOverflowError at String.java:4223
+
+ContractVerificationUnitTest > verify046_priorityWorkQueueConcurrentThreadSafety FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:563
+
+ContractVerificationUnitTest > verify077_conflictResolverPicksNewerTimestamp FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:749
+
+ContractVerificationUnitTest > verify031_syncRecordCopyWithTagsDefensiveCopy FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:326
+
+ContractVerificationUnitTest > verify035_recurrenceFindNextBusinessDayWeekendTerminates FAILED
+    java.lang.StackOverflowError at RecurrenceCalculator.java:32
+
+ContractVerificationUnitTest > verify094_eventBusDispatcherAllowsSelfUnsubscribeDuringPublish FAILED
+    java.util.ConcurrentModificationException at ContractVerificationUnitTest.java:947
+
+ContractVerificationUnitTest > verify015_subtitleTokenizerSplitPreservesFinalCharacter FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:210
+
+ContractVerificationUnitTest > verify050_workflowCoordinatorAwaitReadyWhenSignaledBeforeWait FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:653
+
+ContractVerificationUnitTest > verify021_audioMetadataParserSupportsThreeSegmentDuration FAILED
+    java.lang.IllegalArgumentException at ContractVerificationUnitTest.java:251
+
+ContractVerificationUnitTest > verify034_subtitleTokenizerCompactBlankRunsTerminates FAILED
+    java.util.concurrent.ExecutionException at ContractVerificationUnitTest.java:355
+        Caused by: java.lang.OutOfMemoryError at ContractVerificationUnitTest.java:354
+
+ContractVerificationUnitTest > verify096_rateWindowCounterEnforcesStrictLimitUnderConcurrency FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:993
+
+ContractVerificationUnitTest > verify001_mediaTrackOptionalAlbumNull FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:100
+
+ContractVerificationUnitTest > verify006_syncRecordMergeNullableJavaMapValue FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:135
+
+ContractVerificationUnitTest > verify084_binaryPatchApplierRejectsSignedOverflowWindow FAILED
+    java.lang.ArrayIndexOutOfBoundsException at ContractVerificationUnitTest.java:821
+
+ContractVerificationUnitTest > verify088_telemetryTraceBufferEvictsSecondaryPayloadIndex FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:868
+
+ContractVerificationUnitTest > verify012_memoryLruCacheEvictOldestSafeIteration FAILED
+    java.util.ConcurrentModificationException at ContractVerificationUnitTest.java:182
+
+ContractVerificationUnitTest > verify014_deltaMergerPreservesRemainingTail FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:203
+
+ContractVerificationUnitTest > verify082_queryFilterParserHandlesTrailingEscapeInQuotedValue FAILED
+    java.lang.StringIndexOutOfBoundsException at ContractVerificationUnitTest.java:804
+
+ContractVerificationUnitTest > verify078_deltaMergerRollbackOnBatchFailureAtomic FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:768
+
+ContractVerificationUnitTest > verify016_configCodecEmptyValueAfterEquals FAILED
+    java.lang.ArrayIndexOutOfBoundsException at ContractVerificationUnitTest.java:215
+
+ContractVerificationUnitTest > verify022_playlistTotalDurationNoInt32Overflow FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:259
+
+ContractVerificationUnitTest > verify002_playlistActiveDurationBeforeSelect FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:106
+
+ContractVerificationUnitTest > verify086_sessionTokenManagerPreservesActiveTokenPastFourthRotation FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:843
+
+ContractVerificationUnitTest > verify083_routeShardRouterHandlesMinValueHashCode FAILED
+    java.lang.ArrayIndexOutOfBoundsException at ContractVerificationUnitTest.java:813
+
+ContractVerificationUnitTest > verify005_reminderCoordinatorOptionalRoomCodeNull FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:126
+
+ContractVerificationUnitTest > verify087_journalSegmentStoreContinuesWritingPastSegmentRollover FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:854
+
+ContractVerificationUnitTest > verify089_playlistExportCoordinatorSupportsStringBitratePreset FAILED
+    java.lang.ClassCastException at ContractVerificationUnitTest.java:878
+
+ContractVerificationUnitTest > verify023_equalizerAverageGainZeroBands FAILED
+    java.lang.ArithmeticException at ContractVerificationUnitTest.java:264
+
+ContractVerificationUnitTest > verify047_checkpointEngineNotifyCompletionOnceUnderConcurrency FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:599
+
+ContractVerificationUnitTest > verify017_subtitleTokenizerUtf16SurrogateSafeTruncate FAILED
+    org.junit.ComparisonFailure at ContractVerificationUnitTest.java:224
+
+ContractVerificationUnitTest > verify004_playbackQueuePeekAfterRelease FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:120
+
+ContractVerificationUnitTest > verify043_playlistRemoveLastSelectedTrackUpdatesCursor FAILED
+    java.lang.IndexOutOfBoundsException at ContractVerificationUnitTest.java:460
+
+ContractVerificationUnitTest > verify027_rateLimiterBackoffNoNegativeShiftOverflow FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:291
+
+ContractVerificationUnitTest > verify049_memoryLruCacheConcurrentGetOrComputeSingleEvaluation FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:645
+
+ContractVerificationUnitTest > verify003_userProfilePreferBackupWhenBackupNull FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:112
+
+ContractVerificationUnitTest > verify011_equalizerMedianEmptyBands FAILED
+    java.lang.IndexOutOfBoundsException at ContractVerificationUnitTest.java:173
+
+ContractVerificationUnitTest > verify093_asyncCacheWarmerHandlesConcurrentBatchWithoutCme FAILED
+    java.util.ConcurrentModificationException at ContractVerificationUnitTest.java:929
+
+ContractVerificationUnitTest > verify038_playbackQueueRestartAfterPauseStop FAILED
+    java.lang.IllegalStateException at ContractVerificationUnitTest.java:403
+
+ContractVerificationUnitTest > verify085_rollingTelemetryRingWrapsPastCapacity32 FAILED
+    java.lang.ArrayIndexOutOfBoundsException at ContractVerificationUnitTest.java:832
+
+ContractVerificationUnitTest > verify092_transactionalConfigMigratorRollsBackOnProtectedSystemKey FAILED
+    org.junit.ComparisonFailure at ContractVerificationUnitTest.java:918
+
+ContractVerificationUnitTest > verify071_batchExecutorRunIsolatedJobDoesNotLeakThreads FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:732
+
+ContractVerificationUnitTest > verify068_artworkCacheRespectsMaxEntriesBound FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:720
+
+ContractVerificationUnitTest > verify036_batchExecutorDrainWithBudgetStopsAtDeadline FAILED
+    java.util.concurrent.TimeoutException at ContractVerificationUnitTest.java:389
+
+ContractVerificationUnitTest > verify081_telemetryFrameParserHandlesUnsigned16BitPayloadLength FAILED
+    java.lang.NegativeArraySizeException at ContractVerificationUnitTest.java:797
+
+ContractVerificationUnitTest > verify044_keyDigestIndexConcurrentIncrementsNoLostUpdate FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:490
+
+ContractVerificationUnitTest > verify041_workflowCoordinatorReentrantDispatchPreservesNextStep FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:438
+
+ContractVerificationUnitTest > verify048_batchExecutorLateListenerStillReceivesResult FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:613
+
+ContractVerificationUnitTest > verify073_frameBufferCodecDirectByteBufferRoundTrip FAILED
+    org.junit.internal.ArrayComparisonFailure at ContractVerificationUnitTest.java:741
+        Caused by: java.lang.AssertionError at ContractVerificationUnitTest.java:741
+
+ContractVerificationUnitTest > verify010_audioMetadataPrefixShorterThanMaxLen FAILED
+    java.lang.StringIndexOutOfBoundsException at ContractVerificationUnitTest.java:168
+
+ContractVerificationUnitTest > verify028_preferenceStoreNumericStringAndLongCoercion FAILED
+    java.lang.ClassCastException at ContractVerificationUnitTest.java:298
+
+ContractVerificationUnitTest > verify024_recurrenceCenturyNonLeapYear FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:270
+
+ContractVerificationUnitTest > verify019_configCodecCsvRoundTripWithCommasAndQuotes FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:235
+
+ContractVerificationUnitTest > verify029_mediaTrackHashCodeConsistentWithEquals FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:306
+
+ContractVerificationUnitTest > verify008_workflowCoordinatorResetClearsFailureReason FAILED
+    org.junit.ComparisonFailure at ContractVerificationUnitTest.java:152
+
+ContractVerificationUnitTest > verify065_diskCacheUpdateInvalidatesMemoryCache FAILED
+    org.junit.ComparisonFailure at ContractVerificationUnitTest.java:662
+
+ContractVerificationUnitTest > verify020_localeFormatterTurkishLocaleSafe FAILED
+    org.junit.ComparisonFailure at ContractVerificationUnitTest.java:243
+
+ContractVerificationUnitTest > verify080_syncJournalRecoverSkipsMalformedLinesAndPreservesValid FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:785
+
+ContractVerificationUnitTest > verify007_snapshotBufferReadHeaderBeforePayloadLoad FAILED
+    java.lang.NullPointerException at ContractVerificationUnitTest.java:144
+
+ContractVerificationUnitTest > verify033_taskDependencyGraphDetectsCycleWithoutStackOverflow FAILED
+    java.lang.StackOverflowError at HashMap.java:628
+
+ContractVerificationUnitTest > verify042_preferenceStoreRestoreSnapshotClearsAddedKeys FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:449
+
+ContractVerificationUnitTest > verify009_playlistSliceUpToSize FAILED
+    java.lang.IndexOutOfBoundsException at ContractVerificationUnitTest.java:160
+
+ContractVerificationUnitTest > verify091_cacheSnapshotRestorerHandlesEmptyV2SnapshotBody FAILED
+    java.lang.ArrayIndexOutOfBoundsException at ContractVerificationUnitTest.java:899
+
+ContractVerificationUnitTest > verify079_rateLimiterRejectedOversizedBurstPreservesTokens FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:776
+
+ContractVerificationUnitTest > verify013_agendaRepositoryTrimToExactCapacity FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:195
+
+ContractVerificationUnitTest > verify040_diskCacheManagerReopenAfterClose FAILED
+    java.lang.IllegalStateException at ContractVerificationUnitTest.java:422
+
+ContractVerificationUnitTest > verify032_userProfileEqualsSymmetryWithAdminSubclass FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:334
+
+ContractVerificationUnitTest > verify026_profileValidatorExactCurrencyRounding FAILED
+    java.lang.AssertionError at ContractVerificationUnitTest.java:284
+
+> Task :app:testBenchmarkDebugUnitTest FAILED
+
+> Task :app:connectedBenchmarkDebugAndroidTest
+Running tests on devices: desaysv iCockpit system - 14
+
+
+> Task :app:connectedBenchmarkDebugAndroidTest FAILED
+71 actionable tasks: 2 executed, 69 up-to-date
+Configuration cache entry reused.

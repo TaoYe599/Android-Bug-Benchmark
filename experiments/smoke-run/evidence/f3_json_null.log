@@ -1,0 +1,3 @@
+Observed output: "null" (expected fallback "Guest")
+Input: ConfigCodec.decodeJsonNickname("{\"nickname\": null}", "Guest")
+Device: 68a077ab (Android 14 / API 34)

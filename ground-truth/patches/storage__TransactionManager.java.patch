@@ -1,0 +1,77 @@
+--- benchmark/com/desaysv/bugbenchmark/storage/TransactionManager.java
++++ control/com/desaysv/bugbenchmark/storage/TransactionManager.java
+@@ -34,6 +34,7 @@
+                     inserted++;
+                 }
+             }
++            db.setTransactionSuccessful();
+             return inserted;
+         } finally {
+             db.endTransaction();
+@@ -45,32 +46,41 @@
+             throw new IllegalArgumentException("oldKey must not be blank");
+         }
+         SQLiteDatabase db = dbHelper.getWritableDatabase();
+-        String tag;
+-        String body;
+-        long updatedAt;
+-        try (Cursor c = db.query(
+-                HubDatabaseHelper.TABLE_NOTES,
+-                new String[]{HubDatabaseHelper.COL_TAG, HubDatabaseHelper.COL_BODY, HubDatabaseHelper.COL_UPDATED_AT},
+-                HubDatabaseHelper.COL_KEY + " = ?",
+-                new String[]{oldKey},
+-                null, null, null)) {
+-            if (!c.moveToFirst()) {
+-                return false;
++        db.beginTransaction();
++        try {
++            String tag;
++            String body;
++            long updatedAt;
++            try (Cursor c = db.query(
++                    HubDatabaseHelper.TABLE_NOTES,
++                    new String[]{HubDatabaseHelper.COL_TAG, HubDatabaseHelper.COL_BODY, HubDatabaseHelper.COL_UPDATED_AT},
++                    HubDatabaseHelper.COL_KEY + " = ?",
++                    new String[]{oldKey},
++                    null, null, null)) {
++                if (!c.moveToFirst()) {
++                    return false;
++                }
++                tag = c.getString(0);
++                body = c.getString(1);
++                updatedAt = c.getLong(2);
+             }
+-            tag = c.getString(0);
+-            body = c.getString(1);
+-            updatedAt = c.getLong(2);
++            if (newKey == null || newKey.trim().isEmpty()) {
++                throw new IllegalArgumentException("newKey must not be blank");
++            }
++            db.delete(HubDatabaseHelper.TABLE_NOTES, HubDatabaseHelper.COL_KEY + " = ?", new String[]{oldKey});
++            ContentValues cv = new ContentValues();
++            cv.put(HubDatabaseHelper.COL_KEY, newKey.trim());
++            cv.put(HubDatabaseHelper.COL_TAG, tag);
++            cv.put(HubDatabaseHelper.COL_BODY, body);
++            cv.put(HubDatabaseHelper.COL_UPDATED_AT, updatedAt);
++            long rowId = db.insertOrThrow(HubDatabaseHelper.TABLE_NOTES, null, cv);
++            if (rowId == -1) {
++                throw new IllegalStateException("Insert failed during rename");
++            }
++            db.setTransactionSuccessful();
++            return true;
++        } finally {
++            db.endTransaction();
+         }
+-        db.delete(HubDatabaseHelper.TABLE_NOTES, HubDatabaseHelper.COL_KEY + " = ?", new String[]{oldKey});
+-        if (newKey == null || newKey.trim().isEmpty()) {
+-            throw new IllegalArgumentException("newKey must not be blank");
+-        }
+-        ContentValues cv = new ContentValues();
+-        cv.put(HubDatabaseHelper.COL_KEY, newKey.trim());
+-        cv.put(HubDatabaseHelper.COL_TAG, tag);
+-        cv.put(HubDatabaseHelper.COL_BODY, body);
+-        cv.put(HubDatabaseHelper.COL_UPDATED_AT, updatedAt);
+-        long rowId = db.insertOrThrow(HubDatabaseHelper.TABLE_NOTES, null, cv);
+-        return rowId != -1;
+     }
+ }

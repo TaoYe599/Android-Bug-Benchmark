@@ -1,0 +1,32 @@
+{
+  "apk_sha256": "9b13c88f40d9496161056a9adadbd97cb2cef2c4c2cb687a54fdec64ce3e72f8",
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:connectedDiagnosticDebugAndroidTest",
+    "-Pandroid.testInstrumentationRunnerArguments.class=com.desaysv.bugbenchmark.DiagnosticObservabilityTest",
+    "--console=plain"
+  ],
+  "complete": true,
+  "config": {
+    "serial": "68a077ab",
+    "test_class": "com.desaysv.bugbenchmark.DiagnosticObservabilityTest"
+  },
+  "config_sha256": "6d0847b201dfef1b4c03c0c6e1de23592f38d004e07f58cebd7f4c4aaca2c4ac",
+  "device_serial": "68a077ab",
+  "exit_codes": [
+    0
+  ],
+  "expected_outcome": "GREEN",
+  "finished_utc": "2026-11-26T01:11:26.373954+00:00",
+  "flavor": "diagnostic",
+  "kind": "observability_android",
+  "path": "runs/20261126T011126355865Z-diagnostic-observability_android-f056ec1766",
+  "run_id": "20261126T011126355865Z-diagnostic-observability_android-f056ec1766",
+  "run_index": null,
+  "started_utc": "2026-11-26T01:11:07.107413+00:00",
+  "trial_index": null,
+  "xml_parse_errors": [],
+  "xml_paths": [
+    "junit/android/TEST-desaysv iCockpit system - 14.xml"
+  ]
+}

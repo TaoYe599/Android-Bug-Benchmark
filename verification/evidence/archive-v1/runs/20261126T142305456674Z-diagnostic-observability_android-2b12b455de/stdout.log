@@ -1,0 +1,86 @@
+Starting a Gradle Daemon, 1 incompatible and 6 stopped Daemons could not be reused, use --status for details
+Calculating task graph as configuration cache cannot be reused because file 'app\build.gradle.kts' has changed.
+> Task :app:generateDiagnosticDebugAssets UP-TO-DATE
+> Task :app:generateDiagnosticDebugAndroidTestAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDiagnosticDebugBuild UP-TO-DATE
+> Task :app:preDiagnosticDebugAndroidTestBuild SKIPPED
+> Task :app:mapDiagnosticDebugSourceSetPaths UP-TO-DATE
+> Task :app:checkDiagnosticDebugDuplicateClasses UP-TO-DATE
+> Task :app:writeDiagnosticDebugAppMetadata UP-TO-DATE
+> Task :app:validateSigningDiagnosticDebug UP-TO-DATE
+> Task :app:desugarDiagnosticDebugFileDependencies UP-TO-DATE
+> Task :app:mergeDiagnosticDebugJniLibFolders UP-TO-DATE
+> Task :app:writeDiagnosticDebugSigningConfigVersions UP-TO-DATE
+> Task :app:javaPreCompileDiagnosticDebug UP-TO-DATE
+> Task :app:processDiagnosticDebugNavigationResources UP-TO-DATE
+> Task :app:createDiagnosticDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:checkDiagnosticDebugAarMetadata UP-TO-DATE
+> Task :app:generateDiagnosticDebugGlobalSynthetics UP-TO-DATE
+> Task :app:generateDiagnosticDebugResources UP-TO-DATE
+> Task :app:mergeDiagnosticDebugAssets UP-TO-DATE
+> Task :app:extractDeepLinksDiagnosticDebug UP-TO-DATE
+> Task :app:compileDiagnosticDebugNavigationResources UP-TO-DATE
+> Task :app:compressDiagnosticDebugAssets UP-TO-DATE
+> Task :app:mergeLibDexDiagnosticDebug UP-TO-DATE
+> Task :app:processDiagnosticDebugMainManifest UP-TO-DATE
+> Task :app:packageDiagnosticDebugResources UP-TO-DATE
+> Task :app:processDiagnosticDebugManifest UP-TO-DATE
+> Task :app:mergeExtDexDiagnosticDebug UP-TO-DATE
+> Task :app:mergeDiagnosticDebugResources UP-TO-DATE
+> Task :app:mergeDiagnosticDebugNativeLibs NO-SOURCE
+> Task :app:processDiagnosticDebugManifestForPackage UP-TO-DATE
+> Task :app:stripDiagnosticDebugDebugSymbols NO-SOURCE
+> Task :app:parseDiagnosticDebugLocalResources UP-TO-DATE
+> Task :app:generateDiagnosticDebugRFile UP-TO-DATE
+> Task :app:processDiagnosticDebugResources UP-TO-DATE
+> Task :app:processDiagnosticDebugAndroidTestNavigationResources
+> Task :app:javaPreCompileDiagnosticDebugAndroidTest
+> Task :app:checkDiagnosticDebugAndroidTestAarMetadata
+> Task :app:mapDiagnosticDebugAndroidTestSourceSetPaths
+> Task :app:desugarDiagnosticDebugAndroidTestFileDependencies
+> Task :app:writeDiagnosticDebugAndroidTestSigningConfigVersions
+> Task :app:checkDiagnosticDebugAndroidTestDuplicateClasses
+> Task :app:mergeDiagnosticDebugAndroidTestJniLibFolders
+> Task :app:generateDiagnosticDebugAndroidTestResources
+> Task :app:mergeDiagnosticDebugAndroidTestAssets
+> Task :app:compileDiagnosticDebugAndroidTestNavigationResources
+> Task :app:validateSigningDiagnosticDebugAndroidTest
+> Task :app:compressDiagnosticDebugAndroidTestAssets
+> Task :app:mergeDiagnosticDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDiagnosticDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:packageDiagnosticDebugAndroidTestResources
+> Task :app:mergeLibDexDiagnosticDebugAndroidTest
+> Task :app:mergeDiagnosticDebugAndroidTestManifest
+> Task :app:parseDiagnosticDebugAndroidTestLocalResources
+> Task :app:processDiagnosticDebugAndroidTestManifest
+> Task :app:generateDiagnosticDebugAndroidTestRFile
+> Task :app:compileDiagnosticDebugKotlin UP-TO-DATE
+> Task :app:compressDiagnosticDebugJavaRes UP-TO-DATE
+> Task :app:mergeDiagnosticDebugJavaResource UP-TO-DATE
+> Task :app:compileDiagnosticDebugJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderDiagnosticDebug UP-TO-DATE
+> Task :app:mergeDiagnosticDebugAndroidTestResources
+> Task :app:mergeProjectDexDiagnosticDebug UP-TO-DATE
+> Task :app:bundleDiagnosticDebugClassesToCompileJar
+> Task :app:compileDiagnosticDebugAndroidTestKotlin NO-SOURCE
+> Task :app:packageDiagnosticDebug UP-TO-DATE
+> Task :app:compressDiagnosticDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:createDiagnosticDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:mergeDiagnosticDebugAndroidTestJavaResource
+> Task :app:processDiagnosticDebugAndroidTestResources
+> Task :app:mergeExtDexDiagnosticDebugAndroidTest
+> Task :app:generateDiagnosticDebugAndroidTestGlobalSynthetics
+> Task :app:compileDiagnosticDebugAndroidTestJavaWithJavac
+> Task :app:dexBuilderDiagnosticDebugAndroidTest
+> Task :app:mergeProjectDexDiagnosticDebugAndroidTest
+> Task :app:packageDiagnosticDebugAndroidTest
+> Task :app:createDiagnosticDebugAndroidTestApkListingFileRedirect
+
+> Task :app:connectedDiagnosticDebugAndroidTest
+Running tests on devices: desaysv iCockpit system - 14
+
+
+BUILD SUCCESSFUL in 25s
+66 actionable tasks: 31 executed, 35 up-to-date
+Configuration cache entry stored.

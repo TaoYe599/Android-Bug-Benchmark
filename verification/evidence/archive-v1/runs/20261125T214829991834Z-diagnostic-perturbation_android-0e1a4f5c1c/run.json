@@ -1,0 +1,34 @@
+{
+  "apk_sha256": "20095369bf581eb9d603e9d1563694f12ea96f8dc967d7caf447f159e96a63cc",
+  "command": [
+    "E:\\Projects\\Android Bug Benchmark\\gradlew.bat",
+    ":app:connectedDiagnosticDebugAndroidTest",
+    "-Pandroid.testInstrumentationRunnerArguments.class=com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify037_mainThreadInspectorDoesNotStallUiThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify052_mediaDetailActivityGuardsAsyncDeliveryAfterDestroy,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify061_mainThreadInspectorPostsStatusSafelyFromBackgroundThread,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify069_noteLedgerDaoClosesSqliteCursors,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify070_exportBroadcastReceiverUnsubscribesCleanly,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify072_exportArchiveWriterClosesInputStreamWithoutFdLeak,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify075_packetMarshallerRoundTripsPayload,com.desaysv.bugbenchmark.AndroidContractVerificationInstrumentedTest#verify076_sharedSegmentChannelClosesNativeSharedMemoryFds",
+    "--continue",
+    "--console=plain"
+  ],
+  "complete": true,
+  "config": {
+    "flavor": "diagnostic",
+    "kind": "perturbation_android",
+    "trial": 8
+  },
+  "config_sha256": "fa955ae302fd3e80abb7fcdd33afc23d47240293f396a47e74fc04d680acede2",
+  "device_serial": "68a077ab",
+  "exit_codes": [
+    1
+  ],
+  "expected_outcome": "RED",
+  "finished_utc": "2026-11-25T21:48:30.011533+00:00",
+  "flavor": "diagnostic",
+  "kind": "perturbation_android",
+  "path": "runs/20261125T214829991834Z-diagnostic-perturbation_android-0e1a4f5c1c",
+  "run_id": "20261125T214829991834Z-diagnostic-perturbation_android-0e1a4f5c1c",
+  "run_index": null,
+  "started_utc": "2026-11-25T21:47:50.112061+00:00",
+  "trial_index": 8,
+  "xml_parse_errors": [],
+  "xml_paths": [
+    "junit/android/TEST-desaysv iCockpit system - 14.xml"
+  ]
+}

@@ -1,0 +1,54 @@
+--- benchmark/com/desaysv/bugbenchmark/sync/SyncJournal.java
++++ control/com/desaysv/bugbenchmark/sync/SyncJournal.java
+@@ -43,9 +43,10 @@
+         if (from == to) {
+             return 0;
+         }
+-        synchronized (from) {
+-            Thread.yield();
+-            synchronized (to) {
++        SyncJournal first = from.journalId.compareTo(to.journalId) <= 0 ? from : to;
++        SyncJournal second = (first == from) ? to : from;
++        synchronized (first) {
++            synchronized (second) {
+                 int moved = from.entries.size();
+                 to.entries.addAll(from.entries);
+                 from.entries.clear();
+@@ -54,18 +55,11 @@
+         }
+     }
+ 
+-    public int compactLog() {
+-        List<String> copy;
+-        synchronized (this) {
+-            copy = new ArrayList<>(entries);
+-        }
+-        Set<String> deduplicated = new LinkedHashSet<>(copy);
+-        Thread.yield();
+-        int removed = copy.size() - deduplicated.size();
+-        synchronized (this) {
+-            entries.clear();
+-            entries.addAll(deduplicated);
+-        }
++    public synchronized int compactLog() {
++        Set<String> deduplicated = new LinkedHashSet<>(entries);
++        int removed = entries.size() - deduplicated.size();
++        entries.clear();
++        entries.addAll(deduplicated);
+         return removed;
+     }
+ 
+@@ -76,11 +70,11 @@
+         int recovered = 0;
+         for (String line : rawLines) {
+             if (line == null) {
+-                break;
++                continue;
+             }
+             int sep = line.indexOf(':');
+             if (sep <= 0 || sep == line.length() - 1) {
+-                break;
++                continue;
+             }
+             String key = line.substring(0, sep).trim();
+             String val = line.substring(sep + 1).trim();

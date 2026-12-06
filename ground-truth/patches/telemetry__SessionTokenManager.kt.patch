@@ -1,0 +1,11 @@
+--- benchmark/com/desaysv/bugbenchmark/telemetry/SessionTokenManager.kt
++++ control/com/desaysv/bugbenchmark/telemetry/SessionTokenManager.kt
+@@ -38,7 +38,7 @@
+         tokenOwners[nextToken] = owner
+         activeToken = nextToken
+         if (history.size > maxHistory) {
+-            val evicted = history.removeLast()
++            val evicted = history.removeFirst()
+             tokenOwners.remove(evicted)
+         }
+         return nextToken

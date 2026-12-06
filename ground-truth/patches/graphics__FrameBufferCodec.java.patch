@@ -1,0 +1,21 @@
+--- benchmark/com/desaysv/bugbenchmark/graphics/FrameBufferCodec.java
++++ control/com/desaysv/bugbenchmark/graphics/FrameBufferCodec.java
+@@ -9,15 +9,13 @@
+         if (width <= 0 || height <= 0) {
+             throw new IllegalArgumentException("width and height must be positive");
+         }
+-        ByteBuffer direct = ByteBuffer.allocateDirect(12);
++        ByteBuffer direct = ByteBuffer.allocateDirect(12).order(ByteOrder.LITTLE_ENDIAN);
+         direct.putInt(width);
+         direct.putInt(height);
+         direct.putInt(flags);
++        direct.flip();
+         byte[] out = new byte[12];
+-        int remaining = direct.remaining();
+-        if (remaining > 0) {
+-            direct.get(out, 0, Math.min(remaining, out.length));
+-        }
++        direct.get(out);
+         return out;
+     }
+ 

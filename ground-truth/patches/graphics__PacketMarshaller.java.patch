@@ -1,0 +1,19 @@
+--- benchmark/com/desaysv/bugbenchmark/graphics/PacketMarshaller.java
++++ control/com/desaysv/bugbenchmark/graphics/PacketMarshaller.java
+@@ -9,8 +9,13 @@
+             throw new IllegalArgumentException("payload must not be null");
+         }
+         Parcel parcel = Parcel.obtain();
+-        parcel.writeByteArray(payload);
+-        byte[] decoded = parcel.createByteArray();
+-        return decoded == null ? new byte[0] : decoded;
++        try {
++            parcel.writeByteArray(payload);
++            parcel.setDataPosition(0);
++            byte[] decoded = parcel.createByteArray();
++            return decoded == null ? new byte[0] : decoded;
++        } finally {
++            parcel.recycle();
++        }
+     }
+ }

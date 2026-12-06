@@ -1,0 +1,8 @@
+{
+  "exit_codes": [
+    0
+  ],
+  "expected_outcome": "RED",
+  "finished_utc": "2026-11-26T13:18:40.232241+00:00",
+  "script_error": false
+}

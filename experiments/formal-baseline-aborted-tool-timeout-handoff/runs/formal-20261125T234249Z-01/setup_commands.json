@@ -1,0 +1,69 @@
+{
+  "commands": [
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "uninstall",
+        "com.desaysv.bugbenchmark"
+      ],
+      "started_at_utc": "2026-11-25T23:42:51.987926+00:00",
+      "ended_at_utc": "2026-11-25T23:42:52.399138+00:00",
+      "elapsed_seconds": 0.411212,
+      "exit_code": 1,
+      "stdout": "Failure [DELETE_FAILED_INTERNAL_ERROR]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "install",
+        "-r",
+        "E:\\Projects\\Android Bug Benchmark\\dist\\public\\pockethub-regular-v1.0.apk"
+      ],
+      "started_at_utc": "2026-11-25T23:42:52.399161+00:00",
+      "ended_at_utc": "2026-11-25T23:42:53.150084+00:00",
+      "elapsed_seconds": 0.750923,
+      "exit_code": 0,
+      "stdout": "Performing Streamed Install\nSuccess\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "pm",
+        "clear",
+        "com.desaysv.bugbenchmark"
+      ],
+      "started_at_utc": "2026-11-25T23:42:53.150103+00:00",
+      "ended_at_utc": "2026-11-25T23:42:53.440192+00:00",
+      "elapsed_seconds": 0.290089,
+      "exit_code": 0,
+      "stdout": "Success\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "adb",
+        "-s",
+        "68a077ab",
+        "shell",
+        "am",
+        "force-stop",
+        "com.desaysv.bugbenchmark"
+      ],
+      "started_at_utc": "2026-11-25T23:42:53.440212+00:00",
+      "ended_at_utc": "2026-11-25T23:42:53.862029+00:00",
+      "elapsed_seconds": 0.421817,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

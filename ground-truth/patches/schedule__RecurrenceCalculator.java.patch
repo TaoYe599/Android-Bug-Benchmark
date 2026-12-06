@@ -1,0 +1,25 @@
+--- benchmark/com/desaysv/bugbenchmark/schedule/RecurrenceCalculator.java
++++ control/com/desaysv/bugbenchmark/schedule/RecurrenceCalculator.java
+@@ -6,7 +6,7 @@
+         if (year <= 0) {
+             throw new IllegalArgumentException("year must be positive");
+         }
+-        return year % 4 == 0;
++        return (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0);
+     }
+ 
+     public int nextLeapOccurrence(int startYear) {
+@@ -27,11 +27,9 @@
+         if (!skipWeekends) {
+             return epochDay;
+         }
++        // 1970-01-01 (epochDay 0) was Thursday (dayOfWeek = 3 when Mon=0..Sun=6).
+         int dayOfWeek = (int) ((epochDay + 3) % 7);
+-        if (dayOfWeek == 5) {
+-            return findNextBusinessDay(epochDay, true);
+-        }
+-        if (dayOfWeek == 6) {
++        if (dayOfWeek == 5 || dayOfWeek == 6) {
+             return findNextBusinessDay(epochDay + 1, true);
+         }
+         return epochDay;

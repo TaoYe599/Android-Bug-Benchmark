@@ -1,0 +1,164 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:generateBlindDebugAssets UP-TO-DATE
+> Task :app:generateBlindDebugAndroidTestAssets UP-TO-DATE
+> Task :app:preBlindDebugBuild UP-TO-DATE
+> Task :app:processBlindDebugNavigationResources UP-TO-DATE
+> Task :app:writeBlindDebugAppMetadata UP-TO-DATE
+> Task :app:writeBlindDebugSigningConfigVersions UP-TO-DATE
+> Task :app:checkBlindDebugAarMetadata UP-TO-DATE
+> Task :app:preBlindDebugUnitTestBuild UP-TO-DATE
+> Task :app:preBlindDebugAndroidTestBuild SKIPPED
+> Task :app:mergeBlindDebugAssets UP-TO-DATE
+> Task :app:generateBlindDebugResources UP-TO-DATE
+> Task :app:generateBlindDebugAndroidTestResources UP-TO-DATE
+> Task :app:javaPreCompileBlindDebug UP-TO-DATE
+> Task :app:extractDeepLinksBlindDebug UP-TO-DATE
+> Task :app:createBlindDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:mapBlindDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateBlindDebugGlobalSynthetics UP-TO-DATE
+> Task :app:desugarBlindDebugFileDependencies UP-TO-DATE
+> Task :app:validateSigningBlindDebug UP-TO-DATE
+> Task :app:checkBlindDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarBlindDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:packageBlindDebugResources UP-TO-DATE
+> Task :app:mergeBlindDebugJniLibFolders UP-TO-DATE
+> Task :app:javaPreCompileBlindDebugAndroidTest UP-TO-DATE
+> Task :app:compressBlindDebugAssets UP-TO-DATE
+> Task :app:processBlindDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:generateBlindDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:packageBlindDebugAndroidTestResources UP-TO-DATE
+> Task :app:compileBlindDebugNavigationResources UP-TO-DATE
+> Task :app:mergeBlindDebugResources UP-TO-DATE
+> Task :app:mapBlindDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:writeBlindDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :app:validateSigningBlindDebugAndroidTest UP-TO-DATE
+> Task :app:compileBlindDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:mergeExtDexBlindDebug UP-TO-DATE
+> Task :app:mergeBlindDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:mergeBlindDebugAndroidTestAssets UP-TO-DATE
+> Task :app:javaPreCompileBlindDebugUnitTest UP-TO-DATE
+> Task :app:mergeLibDexBlindDebug UP-TO-DATE
+> Task :app:processBlindDebugMainManifest UP-TO-DATE
+> Task :app:checkBlindDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:checkBlindDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:mergeBlindDebugAndroidTestResources UP-TO-DATE
+> Task :app:parseBlindDebugAndroidTestLocalResources UP-TO-DATE
+> Task :app:parseBlindDebugLocalResources UP-TO-DATE
+> Task :app:processBlindDebugManifest UP-TO-DATE
+> Task :app:mergeBlindDebugNativeLibs NO-SOURCE
+> Task :app:mergeBlindDebugAndroidTestManifest UP-TO-DATE
+> Task :app:compressBlindDebugAndroidTestAssets UP-TO-DATE
+> Task :app:generateBlindDebugRFile UP-TO-DATE
+> Task :app:processBlindDebugAndroidTestManifest UP-TO-DATE
+> Task :app:mergeLibDexBlindDebugAndroidTest UP-TO-DATE
+> Task :app:stripBlindDebugDebugSymbols NO-SOURCE
+> Task :app:mergeBlindDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:generateBlindDebugAndroidTestRFile UP-TO-DATE
+> Task :app:processBlindDebugManifestForPackage UP-TO-DATE
+> Task :app:stripBlindDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:mergeExtDexBlindDebugAndroidTest UP-TO-DATE
+> Task :app:processBlindDebugResources UP-TO-DATE
+> Task :app:processBlindDebugAndroidTestResources UP-TO-DATE
+> Task :app:compileBlindDebugKotlin UP-TO-DATE
+> Task :app:compressBlindDebugJavaRes UP-TO-DATE
+> Task :app:mergeBlindDebugJavaResource UP-TO-DATE
+> Task :app:compileBlindDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleBlindDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:bundleBlindDebugClassesToCompileJar UP-TO-DATE
+> Task :app:dexBuilderBlindDebug UP-TO-DATE
+> Task :app:mergeProjectDexBlindDebug UP-TO-DATE
+> Task :app:packageBlindDebug UP-TO-DATE
+> Task :app:createBlindDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:compileBlindDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileBlindDebugAndroidTestKotlin NO-SOURCE
+> Task :app:compressBlindDebugUnitTestJavaRes NO-SOURCE
+> Task :app:compressBlindDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:extractBlindDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:compileBlindDebugUnitTestJavaWithJavac UP-TO-DATE
+> Task :app:compileBlindDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:mergeBlindDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:dexBuilderBlindDebugAndroidTest UP-TO-DATE
+> Task :app:mergeProjectDexBlindDebugAndroidTest UP-TO-DATE
+> Task :app:packageBlindDebugAndroidTest UP-TO-DATE
+> Task :app:createBlindDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+
+> Task :app:testBlindDebugUnitTest FAILED
+
+BlindBusinessContractTest > blind05_restoreShiftKeyReadsNamePrefix FAILED
+    java.lang.IllegalArgumentException at BlindBusinessContractTest.java:88
+
+BlindBusinessContractTest > blind04_addMinutesWrapsAtMidnight FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:77
+
+BlindBusinessContractTest > blind06_decodeFormValueTreatsPlusAsSpace FAILED
+    org.junit.ComparisonFailure at BlindBusinessContractTest.java:99
+
+BlindBusinessContractTest > blind21_closedUploadsReleaseAllBytes FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:309
+
+BlindBusinessContractTest > blind08_quoteSearchTermEscapesBackslashes FAILED
+    org.junit.ComparisonFailure at BlindBusinessContractTest.java:119
+
+BlindBusinessContractTest > normal21_singleUploadReleasesBytes FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:316
+
+BlindBusinessContractTest > blind23_remoteTombstoneRemovesMirrorRecord FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:346
+
+BlindBusinessContractTest > blind14_failedWorkClaimStillReachesTerminalState FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:258
+
+BlindBusinessContractTest > blind22_permanentFailureIsNotRetried FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:327
+
+BlindBusinessContractTest > blind24_fallbackSkipsUnhealthyNode FAILED
+    org.junit.ComparisonFailure at BlindBusinessContractTest.java:359
+
+BlindBusinessContractTest > blind10_equalRevisionDoesNotOverwriteSnapshot FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:146
+
+BlindBusinessContractTest > blind09_cancelReservationReleasesQuota FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:132
+
+BlindBusinessContractTest > blind01_selectNextAvailableSkipsOffDuty FAILED
+    org.junit.ComparisonFailure at BlindBusinessContractTest.java:44
+
+BlindBusinessContractTest > blind25_requeueFailedPreservesOriginalOrder FAILED
+    org.junit.ComparisonFailure at BlindBusinessContractTest.java:376
+
+BlindBusinessContractTest > blind13_barrierRecoversAfterTimeout FAILED
+    java.util.concurrent.BrokenBarrierException at BlindBusinessContractTest.java:222
+
+BlindBusinessContractTest > blind07_decodeUtf8EscapesGroupsBytes FAILED
+    org.junit.ComparisonFailure at BlindBusinessContractTest.java:109
+
+BlindBusinessContractTest > blind02_allocateSlotsPreservesRemainder FAILED
+    org.junit.internal.ArrayComparisonFailure at BlindBusinessContractTest.java:57
+        Caused by: java.lang.AssertionError at BlindBusinessContractTest.java:57
+
+BlindBusinessContractTest > blind11_finishSessionDrainsPendingCompletions FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:164
+
+BlindBusinessContractTest > blind20_revisionJournalSeparatesRecords FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:292
+
+BlindBusinessContractTest > blind12_acquireBothReleasesFirstLockOnFailure FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:194
+
+BlindBusinessContractTest > normal05_restoreNightShiftKey FAILED
+    java.lang.IllegalArgumentException at BlindBusinessContractTest.java:94
+
+BlindBusinessContractTest > blind19_configPartitionReadsUtf8 FAILED
+    java.lang.AssertionError at BlindBusinessContractTest.java:274
+
+BlindBusinessContractTest > blind03_normalizeVehicleCodeUsesCompatibilityForm FAILED
+    org.junit.ComparisonFailure at BlindBusinessContractTest.java:67
+
+> Task :app:connectedBlindDebugAndroidTest
+Running tests on devices: desaysv iCockpit system - 14
+
+
+> Task :app:connectedBlindDebugAndroidTest FAILED
+71 actionable tasks: 2 executed, 69 up-to-date
+Configuration cache entry reused.

@@ -1,0 +1,101 @@
+Starting a Gradle Daemon, 1 incompatible and 7 stopped Daemons could not be reused, use --status for details
+Calculating task graph as configuration cache cannot be reused because file 'app\build.gradle.kts' has changed.
+> Task :app:generateControlDebugAndroidTestAssets UP-TO-DATE
+> Task :app:generateControlDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preControlDebugBuild UP-TO-DATE
+> Task :app:preControlDebugUnitTestBuild UP-TO-DATE
+> Task :app:preControlDebugAndroidTestBuild SKIPPED
+> Task :app:generateControlDebugGlobalSynthetics UP-TO-DATE
+> Task :app:desugarControlDebugFileDependencies UP-TO-DATE
+> Task :app:createControlDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:processControlDebugNavigationResources UP-TO-DATE
+> Task :app:writeControlDebugAppMetadata UP-TO-DATE
+> Task :app:mergeControlDebugJniLibFolders UP-TO-DATE
+> Task :app:writeControlDebugSigningConfigVersions UP-TO-DATE
+> Task :app:validateSigningControlDebug UP-TO-DATE
+> Task :app:checkControlDebugDuplicateClasses UP-TO-DATE
+> Task :app:javaPreCompileControlDebug UP-TO-DATE
+> Task :app:checkControlDebugAarMetadata UP-TO-DATE
+> Task :app:mergeControlDebugAssets UP-TO-DATE
+> Task :app:generateControlDebugResources UP-TO-DATE
+> Task :app:extractDeepLinksControlDebug UP-TO-DATE
+> Task :app:mapControlDebugSourceSetPaths UP-TO-DATE
+> Task :app:compileControlDebugNavigationResources UP-TO-DATE
+> Task :app:compressControlDebugAssets UP-TO-DATE
+> Task :app:processControlDebugMainManifest UP-TO-DATE
+> Task :app:mergeLibDexControlDebug UP-TO-DATE
+> Task :app:processControlDebugManifest UP-TO-DATE
+> Task :app:processControlDebugManifestForPackage UP-TO-DATE
+> Task :app:mergeControlDebugResources UP-TO-DATE
+> Task :app:packageControlDebugResources UP-TO-DATE
+> Task :app:parseControlDebugLocalResources UP-TO-DATE
+> Task :app:generateControlDebugRFile UP-TO-DATE
+> Task :app:mergeExtDexControlDebug UP-TO-DATE
+> Task :app:mergeControlDebugNativeLibs NO-SOURCE
+> Task :app:stripControlDebugDebugSymbols NO-SOURCE
+> Task :app:processControlDebugResources UP-TO-DATE
+> Task :app:processControlDebugAndroidTestNavigationResources
+> Task :app:mapControlDebugAndroidTestSourceSetPaths
+> Task :app:checkControlDebugAndroidTestAarMetadata
+> Task :app:javaPreCompileControlDebugAndroidTest
+> Task :app:javaPreCompileControlDebugUnitTest
+> Task :app:desugarControlDebugAndroidTestFileDependencies
+> Task :app:writeControlDebugAndroidTestSigningConfigVersions
+> Task :app:checkControlDebugAndroidTestDuplicateClasses
+> Task :app:mergeControlDebugAndroidTestJniLibFolders
+> Task :app:mergeControlDebugAndroidTestAssets
+> Task :app:validateSigningControlDebugAndroidTest
+> Task :app:compileControlDebugAndroidTestNavigationResources
+> Task :app:generateControlDebugAndroidTestResources
+> Task :app:compressControlDebugAndroidTestAssets
+> Task :app:mergeControlDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripControlDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:mergeLibDexControlDebugAndroidTest
+> Task :app:packageControlDebugAndroidTestResources
+> Task :app:mergeControlDebugAndroidTestManifest
+> Task :app:parseControlDebugAndroidTestLocalResources
+> Task :app:processControlDebugAndroidTestManifest
+> Task :app:generateControlDebugAndroidTestRFile
+> Task :app:compileControlDebugKotlin UP-TO-DATE
+> Task :app:compressControlDebugJavaRes UP-TO-DATE
+> Task :app:mergeControlDebugJavaResource UP-TO-DATE
+> Task :app:compileControlDebugJavaWithJavac UP-TO-DATE
+> Task :app:dexBuilderControlDebug UP-TO-DATE
+> Task :app:mergeProjectDexControlDebug UP-TO-DATE
+> Task :app:mergeControlDebugAndroidTestResources
+> Task :app:bundleControlDebugClassesToRuntimeJar
+> Task :app:bundleControlDebugClassesToCompileJar
+> Task :app:packageControlDebug UP-TO-DATE
+> Task :app:createControlDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:compileControlDebugAndroidTestKotlin NO-SOURCE
+> Task :app:compileControlDebugUnitTestKotlin NO-SOURCE
+> Task :app:compressControlDebugUnitTestJavaRes NO-SOURCE
+> Task :app:compressControlDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:extractControlDebugUnitTestJavaRes
+> Task :app:mergeControlDebugAndroidTestJavaResource
+> Task :app:processControlDebugAndroidTestResources
+> Task :app:mergeExtDexControlDebugAndroidTest
+> Task :app:generateControlDebugAndroidTestGlobalSynthetics
+
+> Task :app:compileControlDebugUnitTestJavaWithJavac
+
+> Task :app:compileControlDebugAndroidTestJavaWithJavac
+> Task :app:dexBuilderControlDebugAndroidTest
+> Task :app:mergeProjectDexControlDebugAndroidTest
+> Task :app:packageControlDebugAndroidTest
+> Task :app:createControlDebugAndroidTestApkListingFileRedirect
+> Task :app:testControlDebugUnitTest
+
+> Task :app:connectedControlDebugAndroidTest
+Running tests on devices: desaysv iCockpit system - 14
+
+Failed to uninstall package com.desaysv.bugbenchmark.test. Output: Failure [DELETE_FAILED_INTERNAL_ERROR]
+ 
+ Error Output: 
+
+[Incubating] Problems report is available at: file:///E:/Projects/Android%20Bug%20Benchmark/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 19s
+71 actionable tasks: 36 executed, 35 up-to-date
+Configuration cache entry stored.

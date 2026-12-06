@@ -1,0 +1,46 @@
+--- benchmark/com/desaysv/bugbenchmark/cache/MemoryLruCache.java
++++ control/com/desaysv/bugbenchmark/cache/MemoryLruCache.java
+@@ -1,5 +1,6 @@
+ package com.desaysv.bugbenchmark.cache;
+ 
++import java.util.Iterator;
+ import java.util.LinkedHashMap;
+ import java.util.Map;
+ import java.util.function.Supplier;
+@@ -41,29 +42,28 @@
+             throw new IllegalArgumentException("count must be non-negative");
+         }
+         int removed = 0;
+-        for (String key : store.keySet()) {
+-            if (removed >= count) {
+-                break;
+-            }
+-            store.remove(key);
++        Iterator<String> it = store.keySet().iterator();
++        while (it.hasNext() && removed < count) {
++            it.next();
++            it.remove();
+             removed++;
+         }
+         return removed;
+     }
+ 
+-    public String getOrCompute(String key, Supplier<String> loader) {
++    public synchronized String getOrCompute(String key, Supplier<String> loader) {
+         if (key == null || key.isEmpty()) {
+             throw new IllegalArgumentException("key must not be empty");
+         }
+         if (loader == null) {
+             throw new IllegalArgumentException("loader must not be null");
+         }
+-        String existing = get(key);
++        String existing = store.get(key);
+         if (existing != null) {
+             return existing;
+         }
+         String computed = loader.get();
+-        put(key, computed);
++        store.put(key, computed);
+         return computed;
+     }
+ }

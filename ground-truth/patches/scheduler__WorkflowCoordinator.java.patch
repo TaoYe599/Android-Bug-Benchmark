@@ -1,0 +1,52 @@
+--- benchmark/com/desaysv/bugbenchmark/scheduler/WorkflowCoordinator.java
++++ control/com/desaysv/bugbenchmark/scheduler/WorkflowCoordinator.java
+@@ -28,9 +28,7 @@
+     public boolean dispatchNext() {
+         String next;
+         DispatchListener currentListener;
+-        int countBefore;
+         synchronized (this) {
+-            countBefore = pendingSteps.size();
+             next = pendingSteps.pollFirst();
+             currentListener = this.listener;
+         }
+@@ -39,11 +37,6 @@
+         }
+         if (currentListener != null) {
+             currentListener.onDispatched(next);
+-        }
+-        if (countBefore == 1) {
+-            synchronized (this) {
+-                pendingSteps.clear();
+-            }
+         }
+         return true;
+     }
+@@ -65,7 +58,7 @@
+     }
+ 
+     public synchronized String getLastFailureReason() {
+-        return String.valueOf(lastError);
++        return lastError == null ? "" : lastError;
+     }
+ 
+     public void markReady() {
+@@ -79,9 +72,16 @@
+         if (timeoutMs < 0) {
+             throw new IllegalArgumentException("timeoutMs must be non-negative");
+         }
++        long deadline = System.currentTimeMillis() + timeoutMs;
+         synchronized (readyMonitor) {
+-            readyMonitor.wait(timeoutMs);
+-            return false;
++            while (!ready) {
++                long remaining = deadline - System.currentTimeMillis();
++                if (remaining <= 0) {
++                    return false;
++                }
++                readyMonitor.wait(remaining);
++            }
++            return true;
+         }
+     }
+ }

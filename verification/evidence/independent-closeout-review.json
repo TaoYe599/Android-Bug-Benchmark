@@ -1,0 +1,63 @@
+{
+  "schema_version": "independent-closeout-review-v1",
+  "review_date": "2026-11-26",
+  "reviewer": "independent-readonly-review-agent",
+  "mode": "READ_ONLY",
+  "initial_conclusion": "OPEN",
+  "initial_blockers": [
+    {
+      "id": "FORMAL_BUDGET_API",
+      "finding": "Strict scoring API accepted a COMPLETED formal run with zero elapsed time.",
+      "resolution": "Formal COMPLETED runs now require BUDGET_REACHED and elapsed time within the frozen budget window.",
+      "status": "PASS"
+    },
+    {
+      "id": "DIAGNOSTIC_D_COUNT",
+      "finding": "Diagnostic analysis reported D_diag=0 while scored runs reported D_diag=3.",
+      "resolution": "Analysis is finalized after scoring and receives the scored detected IDs. Three rounds now agree at D_diag=3.",
+      "status": "PASS"
+    },
+    {
+      "id": "BASELINE_STATUS_TRUTH",
+      "finding": "A stopped formal baseline was still reported as RUNNING.",
+      "resolution": "Monitor checks runner.pid process liveness and reports OPEN when the runner is not alive.",
+      "status": "PASS"
+    }
+  ],
+  "recheck_conclusion": "PASS_NO_NEW_BLOCKERS",
+  "recheck_scope": [
+    "Formal budget scoring guard and regression test",
+    "Three diagnostic-real-15 analysis and scored-run D_diag values",
+    "Formal baseline runner PID liveness and monitor fallback",
+    "README and acceptance report metrics and status language"
+  ],
+  "verified_results": {
+    "python_tests": 111,
+    "archive_runs": 151,
+    "archive_artifacts": 1716,
+    "regular_verified": 80,
+    "regular_negative_controls_verified": 36,
+    "blind_verified": 25,
+    "blind_negative_controls_verified": 25,
+    "smoke": {
+      "N": 80,
+      "D": 4,
+      "E": 4,
+      "U": 17,
+      "FP": 0
+    },
+    "diagnostic": {
+      "valid_rounds": 3,
+      "D_diag": 3,
+      "observability_status": "PARTIAL_UNKNOWN",
+      "R": "UNKNOWN",
+      "T": "UNKNOWN"
+    },
+    "formal_baseline_valid_rounds_at_review": 0,
+    "formal_baseline_required_rounds": 10
+  },
+  "construction_status": "OPEN",
+  "construction_blocker": "The 10-round, 28800-second-per-round formal baseline is still running.",
+  "tool_capability_status": "NOT_EVALUATED",
+  "notes": "The short formal protocol is an integration check only and is not counted as a formal baseline round. No tool IMPROVED conclusion is authorized."
+}

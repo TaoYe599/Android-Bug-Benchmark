@@ -1,0 +1,52 @@
+{
+  "generated_utc": "2026-11-26T13:33:11.116335+00:00",
+  "evidence_kind": "RAW_ARCHIVE_DERIVED",
+  "flavor": "blind",
+  "apk_path": "E:\\Projects\\Android Bug Benchmark\\app\\build\\outputs\\apk\\blind\\debug\\app-blind-debug.apk",
+  "apk_sha256": "3ff9d1e069a4ce7820061d629175ee70f879f3481ead7eb90d2d699214dbb736",
+  "jvm_negative_controls": {
+    "total": 0,
+    "passed_count": 0,
+    "failed_count": 0,
+    "passed": [],
+    "failed": [],
+    "cases": {}
+  },
+  "jvm_contract_tests": {
+    "total": 1,
+    "passed_count": 0,
+    "failed_count": 1,
+    "passed": [],
+    "failed": [
+      "blind12_acquireBothReleasesFirstLockOnFailure"
+    ],
+    "cases": {
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind12_acquireBothReleasesFirstLockOnFailure": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind12_acquireBothReleasesFirstLockOnFailure",
+        "status": "FAILED",
+        "time_sec": 0.03,
+        "detail_excerpt": "java.lang.AssertionError\njava.lang.AssertionError\n\tat org.junit.Assert.fail(Assert.java:87)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertFalse(Assert.java:65)\n\tat org.junit.Assert.assertFalse(Assert.java:75)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind12_acquireBothReleasesFirstLockOnFailure(BlindBusinessContractTest.java:194)\n\tat java.base/jdk.interna"
+      }
+    }
+  },
+  "android_negative_controls": {
+    "total": 0,
+    "passed_count": 0,
+    "failed_count": 0,
+    "passed": [],
+    "failed": [],
+    "cases": {}
+  },
+  "android_contract_tests": {
+    "total": 0,
+    "passed_count": 0,
+    "failed_count": 0,
+    "passed": [],
+    "failed": [],
+    "cases": {}
+  },
+  "run_id": "20261126T133311075982Z-blind-repeatability_jvm-fd02c0f653",
+  "archive_index": "verification/evidence/archive-v1/index.json",
+  "reused_complete": false
+}

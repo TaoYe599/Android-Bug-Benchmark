@@ -1,0 +1,59 @@
+{
+  "schema_version": "frozen-current-v1",
+  "frozen_date": "2026-11-26",
+  "reason": "Pre-fix snapshot after full plan audit; legacy phase-0 originals remain unrecoverable.",
+  "files": {
+    "dist/public/pockethub-regular-v1.0.apk": {
+      "sha256": "b1281663aa610dcebf3a6c61619e0627c7f7cb0baf9a21e1111454e5f76bd902",
+      "size_bytes": 13531601
+    },
+    "dist/blind/pockethub-blind-v1.0.apk": {
+      "sha256": "36a5ce117dbaf7ada5c236d0e1a0fdf4116c602f72bb7c6e171210dc026723a7",
+      "size_bytes": 13565604
+    },
+    "app/build/outputs/apk/control/debug/app-control-debug.apk": {
+      "sha256": "f5b9f79eb458869d9b2ad7ea81eefaa690fcda0c07e4ba4944921c2c8a463723",
+      "size_bytes": 13537241
+    },
+    "app/build/outputs/apk/diagnostic/debug/app-diagnostic-debug.apk": {
+      "sha256": "20095369bf581eb9d603e9d1563694f12ea96f8dc967d7caf447f159e96a63cc",
+      "size_bytes": 13558789
+    },
+    "ground-truth/regular-v1.0.json": {
+      "sha256": "dea659938d3088543e3ea5fc20e9120fd4c1b4a98d46fcd6050f3b3076f98888",
+      "size_bytes": 3689137
+    },
+    "ground-truth/prototype-v0.1.json": {
+      "sha256": "612ea07bea0b1042999dbe89174f628f2bab511c5c3e7615ccaf8f494a21ec9a",
+      "size_bytes": 1026345
+    },
+    "ground-truth/blind-v1.0.json": {
+      "sha256": "d537b03309be47cb46668b2040ce156309f90cc30ac4d4dc180446dcbe5e948b",
+      "size_bytes": 1451449
+    },
+    "ground-truth/diagnostic-v1.0.json": {
+      "sha256": "83302c9622ff5a678cd152ef3bc4f7f87f02df2d75617ede76a7e858a16706fa",
+      "size_bytes": 3689555
+    },
+    "ground-truth/negative-controls-v1.0.json": {
+      "sha256": "7bae1b1becde2f0a4a9e30d3b732fc420f4d1ab80e4379d8c94b9d5f07e7d70f",
+      "size_bytes": 489858
+    },
+    "experiments/protocol-v1.0.json": {
+      "sha256": "3288c246f8eceba4735af4ebebd8895971005274b61bdc45d4fb587aebd0c9e1",
+      "size_bytes": 4129
+    },
+    "tools/reference_explorer.py": {
+      "sha256": "dfc94d2012b4014525704e00f8e6f8c07e9f75588e56c83b51baf183edab4140",
+      "size_bytes": 32883
+    },
+    "tools/reference_explorer_formal_config.json": {
+      "sha256": "a6a10bdc45e9b4c399e8915e1281fed68881910b703496396d0816e379b8ae5f",
+      "size_bytes": 284
+    },
+    "verification/run_experiment.py": {
+      "sha256": "0a595e9338585c82e8d8684ccf992790a786896c5ad0082aaba116df69723359",
+      "size_bytes": 33836
+    }
+  }
+}

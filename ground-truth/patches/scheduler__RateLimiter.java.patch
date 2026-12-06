@@ -1,0 +1,30 @@
+--- benchmark/com/desaysv/bugbenchmark/scheduler/RateLimiter.java
++++ control/com/desaysv/bugbenchmark/scheduler/RateLimiter.java
+@@ -22,17 +22,23 @@
+         if (attempt < 0) {
+             throw new IllegalArgumentException("attempt must be non-negative");
+         }
+-        int multiplier = 1 << attempt;
+-        long delay = baseBackoffMs * multiplier;
+-        return Math.min(MAX_BACKOFF_MS, delay);
++        int cappedShift = Math.min(attempt, 30);
++        long multiplier = 1L << cappedShift;
++        if (baseBackoffMs > MAX_BACKOFF_MS / multiplier) {
++            return MAX_BACKOFF_MS;
++        }
++        return Math.min(MAX_BACKOFF_MS, baseBackoffMs * multiplier);
+     }
+ 
+     public synchronized boolean tryAcquire(int permits) {
+         if (permits <= 0) {
+             throw new IllegalArgumentException("permits must be positive");
+         }
++        if (availableTokens < permits) {
++            return false;
++        }
+         availableTokens -= permits;
+-        return availableTokens >= 0;
++        return true;
+     }
+ 
+     public synchronized void refill(int permits) {

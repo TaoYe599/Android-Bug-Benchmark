@@ -1,0 +1,653 @@
+{
+  "generated_utc": "2026-11-26T14:27:51.264551+00:00",
+  "evidence_kind": "RAW_ARCHIVE_DERIVED",
+  "flavor": "blind",
+  "apk_path": "E:\\Projects\\Android Bug Benchmark\\app\\build\\outputs\\apk\\blind\\debug\\app-blind-debug.apk",
+  "apk_sha256": "e4a479aab088caf694799a2254c0f444dda9251c8d96adacb3ea25ad4008b000",
+  "jvm_negative_controls": {
+    "total": 21,
+    "passed_count": 19,
+    "failed_count": 2,
+    "passed": [
+      "normal01_selectFirstAvailable",
+      "normal02_allocateEvenSlots",
+      "normal03_normalizeAsciiVehicleCode",
+      "normal04_addMinutesWithinSameDay",
+      "normal06_decodePercentEncodedSpace",
+      "normal07_decodeAsciiEscape",
+      "normal08_quotePlainSearchTerm",
+      "normal09_reservationConsumesQuota",
+      "normal10_newerRevisionReplacesSnapshot",
+      "normal11_finishEmptySession",
+      "normal12_acquireBothSucceeds",
+      "normal13_barrierReleasesBothParties",
+      "normal14_successfulWorkClaimFinishes",
+      "normal19_configPartitionReadsAscii",
+      "normal20_revisionJournalReadsSingleRecord",
+      "normal22_transientFailureCanRetry",
+      "normal23_remoteUpdateReplacesMirrorRecord",
+      "normal24_fallbackUsesFirstHealthyNode",
+      "normal25_requeueSingleFailedJob"
+    ],
+    "failed": [
+      "normal05_restoreNightShiftKey",
+      "normal21_singleUploadReleasesBytes"
+    ],
+    "cases": {
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal20_revisionJournalReadsSingleRecord": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal20_revisionJournalReadsSingleRecord",
+        "status": "PASSED",
+        "time_sec": 0.003,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal11_finishEmptySession": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal11_finishEmptySession",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal23_remoteUpdateReplacesMirrorRecord": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal23_remoteUpdateReplacesMirrorRecord",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal10_newerRevisionReplacesSnapshot": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal10_newerRevisionReplacesSnapshot",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal22_transientFailureCanRetry": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal22_transientFailureCanRetry",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal12_acquireBothSucceeds": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal12_acquireBothSucceeds",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal19_configPartitionReadsAscii": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal19_configPartitionReadsAscii",
+        "status": "PASSED",
+        "time_sec": 0.007,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal25_requeueSingleFailedJob": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal25_requeueSingleFailedJob",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal09_reservationConsumesQuota": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal09_reservationConsumesQuota",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal21_singleUploadReleasesBytes": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal21_singleUploadReleasesBytes",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError: expected:<0> but was:<1024>\njava.lang.AssertionError: expected:<0> but was:<1024>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.normal21_singleUploadReleasesBytes(BlindB"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal02_allocateEvenSlots": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal02_allocateEvenSlots",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal07_decodeAsciiEscape": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal07_decodeAsciiEscape",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal13_barrierReleasesBothParties": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal13_barrierReleasesBothParties",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal04_addMinutesWithinSameDay": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal04_addMinutesWithinSameDay",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal06_decodePercentEncodedSpace": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal06_decodePercentEncodedSpace",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal01_selectFirstAvailable": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal01_selectFirstAvailable",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal08_quotePlainSearchTerm": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal08_quotePlainSearchTerm",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal24_fallbackUsesFirstHealthyNode": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal24_fallbackUsesFirstHealthyNode",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal14_successfulWorkClaimFinishes": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal14_successfulWorkClaimFinishes",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal05_restoreNightShiftKey": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal05_restoreNightShiftKey",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.IllegalArgumentException: No enum constant com.desaysv.bugbenchmark.operations.FleetRoster.Shift.NIGHT:0\njava.lang.IllegalArgumentException: No enum constant com.desaysv.bugbenchmark.operations.FleetRoster.Shift.NIGHT:0\n\tat java.base/java.lang.Enum.valueOf(Enum.java:293)\n\tat com.desaysv.bugbenchmark.operations.FleetRoster$Shift.valueOf(FleetRoster.java:10)\n\tat com.desaysv.bugbenchmark.op"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal03_normalizeAsciiVehicleCode": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal03_normalizeAsciiVehicleCode",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      }
+    }
+  },
+  "jvm_contract_tests": {
+    "total": 42,
+    "passed_count": 19,
+    "failed_count": 23,
+    "passed": [
+      "normal01_selectFirstAvailable",
+      "normal02_allocateEvenSlots",
+      "normal03_normalizeAsciiVehicleCode",
+      "normal04_addMinutesWithinSameDay",
+      "normal06_decodePercentEncodedSpace",
+      "normal07_decodeAsciiEscape",
+      "normal08_quotePlainSearchTerm",
+      "normal09_reservationConsumesQuota",
+      "normal10_newerRevisionReplacesSnapshot",
+      "normal11_finishEmptySession",
+      "normal12_acquireBothSucceeds",
+      "normal13_barrierReleasesBothParties",
+      "normal14_successfulWorkClaimFinishes",
+      "normal19_configPartitionReadsAscii",
+      "normal20_revisionJournalReadsSingleRecord",
+      "normal22_transientFailureCanRetry",
+      "normal23_remoteUpdateReplacesMirrorRecord",
+      "normal24_fallbackUsesFirstHealthyNode",
+      "normal25_requeueSingleFailedJob"
+    ],
+    "failed": [
+      "blind01_selectNextAvailableSkipsOffDuty",
+      "blind02_allocateSlotsPreservesRemainder",
+      "blind03_normalizeVehicleCodeUsesCompatibilityForm",
+      "blind04_addMinutesWrapsAtMidnight",
+      "blind05_restoreShiftKeyReadsNamePrefix",
+      "blind06_decodeFormValueTreatsPlusAsSpace",
+      "blind07_decodeUtf8EscapesGroupsBytes",
+      "blind08_quoteSearchTermEscapesBackslashes",
+      "blind09_cancelReservationReleasesQuota",
+      "blind10_equalRevisionDoesNotOverwriteSnapshot",
+      "blind11_finishSessionDrainsPendingCompletions",
+      "blind12_acquireBothReleasesFirstLockOnFailure",
+      "blind13_barrierRecoversAfterTimeout",
+      "blind14_failedWorkClaimStillReachesTerminalState",
+      "blind19_configPartitionReadsUtf8",
+      "blind20_revisionJournalSeparatesRecords",
+      "blind21_closedUploadsReleaseAllBytes",
+      "blind22_permanentFailureIsNotRetried",
+      "blind23_remoteTombstoneRemovesMirrorRecord",
+      "blind24_fallbackSkipsUnhealthyNode",
+      "blind25_requeueFailedPreservesOriginalOrder",
+      "normal05_restoreNightShiftKey",
+      "normal21_singleUploadReleasesBytes"
+    ],
+    "cases": {
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind05_restoreShiftKeyReadsNamePrefix": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind05_restoreShiftKeyReadsNamePrefix",
+        "status": "FAILED",
+        "time_sec": 0.007,
+        "detail_excerpt": "java.lang.IllegalArgumentException: No enum constant com.desaysv.bugbenchmark.operations.FleetRoster.Shift.MORNING:2\njava.lang.IllegalArgumentException: No enum constant com.desaysv.bugbenchmark.operations.FleetRoster.Shift.MORNING:2\n\tat java.base/java.lang.Enum.valueOf(Enum.java:293)\n\tat com.desaysv.bugbenchmark.operations.FleetRoster$Shift.valueOf(FleetRoster.java:10)\n\tat com.desaysv.bugbenchmar"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal20_revisionJournalReadsSingleRecord": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal20_revisionJournalReadsSingleRecord",
+        "status": "PASSED",
+        "time_sec": 0.003,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal11_finishEmptySession": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal11_finishEmptySession",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal23_remoteUpdateReplacesMirrorRecord": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal23_remoteUpdateReplacesMirrorRecord",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal10_newerRevisionReplacesSnapshot": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal10_newerRevisionReplacesSnapshot",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal22_transientFailureCanRetry": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal22_transientFailureCanRetry",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal12_acquireBothSucceeds": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal12_acquireBothSucceeds",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind04_addMinutesWrapsAtMidnight": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind04_addMinutesWrapsAtMidnight",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError: expected:<10> but was:<1450>\njava.lang.AssertionError: expected:<10> but was:<1450>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind04_addMinutesWrapsAtMidnight(Blind"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal19_configPartitionReadsAscii": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal19_configPartitionReadsAscii",
+        "status": "PASSED",
+        "time_sec": 0.007,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal25_requeueSingleFailedJob": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal25_requeueSingleFailedJob",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind06_decodeFormValueTreatsPlusAsSpace": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind06_decodeFormValueTreatsPlusAsSpace",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<Gate[ ]A+Room> but was:<Gate[+]A+Room>\norg.junit.ComparisonFailure: expected:<Gate[ ]A+Room> but was:<Gate[+]A+Room>\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind06_decodeFormValueTreatsPlusAsSpace(BlindBusinessContractTest.java:99)\n\tat java.ba"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind21_closedUploadsReleaseAllBytes": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind21_closedUploadsReleaseAllBytes",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError: expected:<0> but was:<8192>\njava.lang.AssertionError: expected:<0> but was:<8192>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind21_closedUploadsReleaseAllBytes(Blin"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal09_reservationConsumesQuota": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal09_reservationConsumesQuota",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind08_quoteSearchTermEscapesBackslashes": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind08_quoteSearchTermEscapesBackslashes",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<\"a\\[\\]b\\\"c\"> but was:<\"a\\[]b\\\"c\">\norg.junit.ComparisonFailure: expected:<\"a\\[\\]b\\\"c\"> but was:<\"a\\[]b\\\"c\">\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind08_quoteSearchTermEscapesBackslashes(BlindBusinessContractTest.java:119)\n\tat java.base/jdk.i"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal21_singleUploadReleasesBytes": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal21_singleUploadReleasesBytes",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError: expected:<0> but was:<1024>\njava.lang.AssertionError: expected:<0> but was:<1024>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.normal21_singleUploadReleasesBytes(BlindB"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal02_allocateEvenSlots": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal02_allocateEvenSlots",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind23_remoteTombstoneRemovesMirrorRecord": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind23_remoteTombstoneRemovesMirrorRecord",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError\njava.lang.AssertionError\n\tat org.junit.Assert.fail(Assert.java:87)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertFalse(Assert.java:65)\n\tat org.junit.Assert.assertFalse(Assert.java:75)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind23_remoteTombstoneRemovesMirrorRecord(BlindBusinessContractTest.java:346)\n\tat java.base/jdk.internal.r"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal07_decodeAsciiEscape": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal07_decodeAsciiEscape",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal13_barrierReleasesBothParties": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal13_barrierReleasesBothParties",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind14_failedWorkClaimStillReachesTerminalState": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind14_failedWorkClaimStillReachesTerminalState",
+        "status": "FAILED",
+        "time_sec": 0.002,
+        "detail_excerpt": "java.lang.AssertionError\njava.lang.AssertionError\n\tat org.junit.Assert.fail(Assert.java:87)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertTrue(Assert.java:53)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind14_failedWorkClaimStillReachesTerminalState(BlindBusinessContractTest.java:258)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Dir"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal04_addMinutesWithinSameDay": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal04_addMinutesWithinSameDay",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal06_decodePercentEncodedSpace": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal06_decodePercentEncodedSpace",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind22_permanentFailureIsNotRetried": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind22_permanentFailureIsNotRetried",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError: expected:<1> but was:<3>\njava.lang.AssertionError: expected:<1> but was:<3>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind22_permanentFailureIsNotRetried(BlindBusin"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind24_fallbackSkipsUnhealthyNode": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind24_fallbackSkipsUnhealthyNode",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<backup-[b]> but was:<backup-[a]>\norg.junit.ComparisonFailure: expected:<backup-[b]> but was:<backup-[a]>\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind24_fallbackSkipsUnhealthyNode(BlindBusinessContractTest.java:359)\n\tat java.base/jdk.internal.r"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind10_equalRevisionDoesNotOverwriteSnapshot": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind10_equalRevisionDoesNotOverwriteSnapshot",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError\njava.lang.AssertionError\n\tat org.junit.Assert.fail(Assert.java:87)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertFalse(Assert.java:65)\n\tat org.junit.Assert.assertFalse(Assert.java:75)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind10_equalRevisionDoesNotOverwriteSnapshot(BlindBusinessContractTest.java:146)\n\tat java.base/jdk.interna"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal01_selectFirstAvailable": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal01_selectFirstAvailable",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind09_cancelReservationReleasesQuota": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind09_cancelReservationReleasesQuota",
+        "status": "FAILED",
+        "time_sec": 0.0,
+        "detail_excerpt": "java.lang.AssertionError: expected:<10> but was:<7>\njava.lang.AssertionError: expected:<10> but was:<7>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind09_cancelReservationReleasesQuota(BlindB"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal08_quotePlainSearchTerm": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal08_quotePlainSearchTerm",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind01_selectNextAvailableSkipsOffDuty": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind01_selectNextAvailableSkipsOffDuty",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<driver-[b]> but was:<driver-[a]>\norg.junit.ComparisonFailure: expected:<driver-[b]> but was:<driver-[a]>\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind01_selectNextAvailableSkipsOffDuty(BlindBusinessContractTest.java:44)\n\tat java.base/jdk.intern"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind25_requeueFailedPreservesOriginalOrder": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind25_requeueFailedPreservesOriginalOrder",
+        "status": "FAILED",
+        "time_sec": 0.0,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<[first]> but was:<[third]>\norg.junit.ComparisonFailure: expected:<[first]> but was:<[third]>\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind25_requeueFailedPreservesOriginalOrder(BlindBusinessContractTest.java:376)\n\tat java.base/jdk.internal.refl"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal24_fallbackUsesFirstHealthyNode": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal24_fallbackUsesFirstHealthyNode",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal14_successfulWorkClaimFinishes": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal14_successfulWorkClaimFinishes",
+        "status": "PASSED",
+        "time_sec": 0.0,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind13_barrierRecoversAfterTimeout": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind13_barrierRecoversAfterTimeout",
+        "status": "FAILED",
+        "time_sec": 0.009,
+        "detail_excerpt": "java.util.concurrent.BrokenBarrierException\njava.util.concurrent.BrokenBarrierException\n\tat java.base/java.util.concurrent.CyclicBarrier.dowait(CyclicBarrier.java:213)\n\tat java.base/java.util.concurrent.CyclicBarrier.await(CyclicBarrier.java:440)\n\tat com.desaysv.bugbenchmark.concurrency.SyncBarrier.awaitTurn(SyncBarrier.java:17)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind13_barrie"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind07_decodeUtf8EscapesGroupsBytes": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind07_decodeUtf8EscapesGroupsBytes",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<[你好]> but was:<[ä½ å¥½]>\norg.junit.ComparisonFailure: expected:<[你好]> but was:<[ä½ å¥½]>\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind07_decodeUtf8EscapesGroupsBytes(BlindBusinessContractTest.java:109)\n\tat java.base/jdk.internal.reflect.DirectM"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind02_allocateSlotsPreservesRemainder": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind02_allocateSlotsPreservesRemainder",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "org.junit.internal.ArrayComparisonFailure: arrays first differed at element [0]; expected:<2> but was:<1>\narrays first differed at element [0]; expected:<2> but was:<1>\n\tat org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:78)\n\tat org.junit.internal.ComparisonCriteria.arrayEquals(ComparisonCriteria.java:28)\n\tat org.junit.Assert.internalArrayEquals(Assert.java:534)\n\tat org.j"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind11_finishSessionDrainsPendingCompletions": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind11_finishSessionDrainsPendingCompletions",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.AssertionError: expected:<[first, second]> but was:<[]>\njava.lang.AssertionError: expected:<[first, second]> but was:<[]>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind11_finishSes"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind20_revisionJournalSeparatesRecords": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind20_revisionJournalSeparatesRecords",
+        "status": "FAILED",
+        "time_sec": 0.003,
+        "detail_excerpt": "java.lang.AssertionError: expected:<2> but was:<1>\njava.lang.AssertionError: expected:<2> but was:<1>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind20_revisionJournalSeparatesRecords(BlindBu"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind12_acquireBothReleasesFirstLockOnFailure": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind12_acquireBothReleasesFirstLockOnFailure",
+        "status": "FAILED",
+        "time_sec": 0.022,
+        "detail_excerpt": "java.lang.AssertionError\njava.lang.AssertionError\n\tat org.junit.Assert.fail(Assert.java:87)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertFalse(Assert.java:65)\n\tat org.junit.Assert.assertFalse(Assert.java:75)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind12_acquireBothReleasesFirstLockOnFailure(BlindBusinessContractTest.java:194)\n\tat java.base/jdk.interna"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal05_restoreNightShiftKey": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal05_restoreNightShiftKey",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "java.lang.IllegalArgumentException: No enum constant com.desaysv.bugbenchmark.operations.FleetRoster.Shift.NIGHT:0\njava.lang.IllegalArgumentException: No enum constant com.desaysv.bugbenchmark.operations.FleetRoster.Shift.NIGHT:0\n\tat java.base/java.lang.Enum.valueOf(Enum.java:293)\n\tat com.desaysv.bugbenchmark.operations.FleetRoster$Shift.valueOf(FleetRoster.java:10)\n\tat com.desaysv.bugbenchmark.op"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind19_configPartitionReadsUtf8": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind19_configPartitionReadsUtf8",
+        "status": "FAILED",
+        "time_sec": 0.003,
+        "detail_excerpt": "java.lang.AssertionError: expected:<上海> but was:<null>\njava.lang.AssertionError: expected:<上海> but was:<null>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:120)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind19_configPartitionReadsUtf8(BlindB"
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#normal03_normalizeAsciiVehicleCode": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "normal03_normalizeAsciiVehicleCode",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.BlindBusinessContractTest#blind03_normalizeVehicleCodeUsesCompatibilityForm": {
+        "classname": "com.desaysv.bugbenchmark.BlindBusinessContractTest",
+        "name": "blind03_normalizeVehicleCodeUsesCompatibilityForm",
+        "status": "FAILED",
+        "time_sec": 0.001,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<[ABC12]> but was:<[ＡＢＣ１２]>\norg.junit.ComparisonFailure: expected:<[ABC12]> but was:<[ＡＢＣ１２]>\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.BlindBusinessContractTest.blind03_normalizeVehicleCodeUsesCompatibilityForm(BlindBusinessContractTest.java:67)\n\tat java.base/jdk.internal"
+      }
+    }
+  },
+  "android_negative_controls": {
+    "total": 4,
+    "passed_count": 4,
+    "failed_count": 0,
+    "passed": [
+      "normal15_searchActivityRestoresEndSelection",
+      "normal16_firstSearchIntentSetsQuery",
+      "normal17_navigationEnvelopeRoundTripsSupportedVersion",
+      "normal18_internalNavigationRetainsClearTopFlag"
+    ],
+    "failed": [],
+    "cases": {
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal17_navigationEnvelopeRoundTripsSupportedVersion": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal17_navigationEnvelopeRoundTripsSupportedVersion",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal18_internalNavigationRetainsClearTopFlag": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal18_internalNavigationRetainsClearTopFlag",
+        "status": "PASSED",
+        "time_sec": 0.009,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal15_searchActivityRestoresEndSelection": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal15_searchActivityRestoresEndSelection",
+        "status": "PASSED",
+        "time_sec": 0.851,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal16_firstSearchIntentSetsQuery": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal16_firstSearchIntentSetsQuery",
+        "status": "PASSED",
+        "time_sec": 0.788,
+        "detail_excerpt": ""
+      }
+    }
+  },
+  "android_contract_tests": {
+    "total": 8,
+    "passed_count": 4,
+    "failed_count": 4,
+    "passed": [
+      "normal15_searchActivityRestoresEndSelection",
+      "normal16_firstSearchIntentSetsQuery",
+      "normal17_navigationEnvelopeRoundTripsSupportedVersion",
+      "normal18_internalNavigationRetainsClearTopFlag"
+    ],
+    "failed": [
+      "blind15_searchActivityRestoresSelectionRange",
+      "blind16_newSearchIntentReplacesPreviousQuery",
+      "blind17_navigationEnvelopeRejectsUnsupportedVersion",
+      "blind18_externalNavigationRetainsClearTopFlag"
+    ],
+    "cases": {
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal17_navigationEnvelopeRoundTripsSupportedVersion": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal17_navigationEnvelopeRoundTripsSupportedVersion",
+        "status": "PASSED",
+        "time_sec": 0.001,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#blind17_navigationEnvelopeRejectsUnsupportedVersion": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "blind17_navigationEnvelopeRejectsUnsupportedVersion",
+        "status": "FAILED",
+        "time_sec": 0.016,
+        "detail_excerpt": "java.lang.AssertionError: expected java.lang.IllegalArgumentException to be thrown, but nothing was thrown\n\tat org.junit.Assert.assertThrows(Assert.java:1028)\n\tat org.junit.Assert.assertThrows(Assert.java:981)\n\tat com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.blind17_navigationEnvelopeRejectsUnsupportedVersion(BlindAndroidContractTest.java:83)"
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#blind18_externalNavigationRetainsClearTopFlag": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "blind18_externalNavigationRetainsClearTopFlag",
+        "status": "FAILED",
+        "time_sec": 0.014,
+        "detail_excerpt": "java.lang.AssertionError: expected:<335544320> but was:<268435456>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.blind18_externalNavigationRetainsClearTopFlag(BlindAndroidContractTest.jav"
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#blind16_newSearchIntentReplacesPreviousQuery": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "blind16_newSearchIntentReplacesPreviousQuery",
+        "status": "FAILED",
+        "time_sec": 0.811,
+        "detail_excerpt": "org.junit.ComparisonFailure: expected:<[]new query> but was:<[old query\n]new query>\n\tat org.junit.Assert.assertEquals(Assert.java:117)\n\tat org.junit.Assert.assertEquals(Assert.java:146)\n\tat com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.lambda$blind16_newSearchIntentReplacesPreviousQuery$0(BlindAndroidContractTest.java:61)\n\tat com.desaysv.bugbenchmark.platform.BlindAndroidContractTest$"
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#blind15_searchActivityRestoresSelectionRange": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "blind15_searchActivityRestoresSelectionRange",
+        "status": "FAILED",
+        "time_sec": 0.862,
+        "detail_excerpt": "java.lang.AssertionError: expected:<2> but was:<10>\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.failNotEquals(Assert.java:835)\n\tat org.junit.Assert.assertEquals(Assert.java:647)\n\tat org.junit.Assert.assertEquals(Assert.java:633)\n\tat com.desaysv.bugbenchmark.platform.BlindAndroidContractTest.lambda$blind15_searchActivityRestoresSelectionRange$1(BlindAndroidContractTest.java:34)\n\t"
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal18_internalNavigationRetainsClearTopFlag": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal18_internalNavigationRetainsClearTopFlag",
+        "status": "PASSED",
+        "time_sec": 0.009,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal15_searchActivityRestoresEndSelection": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal15_searchActivityRestoresEndSelection",
+        "status": "PASSED",
+        "time_sec": 0.851,
+        "detail_excerpt": ""
+      },
+      "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest#normal16_firstSearchIntentSetsQuery": {
+        "classname": "com.desaysv.bugbenchmark.platform.BlindAndroidContractTest",
+        "name": "normal16_firstSearchIntentSetsQuery",
+        "status": "PASSED",
+        "time_sec": 0.788,
+        "detail_excerpt": ""
+      }
+    }
+  },
+  "run_id": "20261126T142751205446Z-blind-paired-6c6a1a5f74",
+  "archive_index": "verification/evidence/archive-v1/index.json",
+  "reused_complete": false
+}

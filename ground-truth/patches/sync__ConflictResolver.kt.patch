@@ -1,0 +1,10 @@
+--- benchmark/com/desaysv/bugbenchmark/sync/ConflictResolver.kt
++++ control/com/desaysv/bugbenchmark/sync/ConflictResolver.kt
+@@ -2,6 +2,6 @@
+ 
+ class ConflictResolver {
+     fun resolveByTimestamp(local: SyncRecord, remote: SyncRecord): SyncRecord {
+-        return if (local.updatedAt <= remote.updatedAt) local else remote
++        return if (local.updatedAt >= remote.updatedAt) local else remote
+     }
+ }

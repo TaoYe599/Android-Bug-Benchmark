@@ -1,0 +1,52 @@
+--- benchmark/com/desaysv/bugbenchmark/media/PlaylistManager.java
++++ control/com/desaysv/bugbenchmark/media/PlaylistManager.java
+@@ -29,13 +29,16 @@
+     }
+ 
+     public MediaTrack getCurrentTrack() {
+-        if (currentIndex < 0) {
++        if (currentIndex < 0 || currentIndex >= tracks.size()) {
+             return null;
+         }
+         return tracks.get(currentIndex);
+     }
+ 
+     public long getActiveTrackDurationMs() {
++        if (activeTrack == null) {
++            return 0L;
++        }
+         return activeTrack.getDurationMs();
+     }
+ 
+@@ -44,16 +47,16 @@
+             throw new IndexOutOfBoundsException("Invalid slice range: [" + fromIndex + ", " + toIndex + ")");
+         }
+         List<MediaTrack> result = new ArrayList<>(toIndex - fromIndex);
+-        for (int i = fromIndex; i <= toIndex; i++) {
++        for (int i = fromIndex; i < toIndex; i++) {
+             result.add(tracks.get(i));
+         }
+         return Collections.unmodifiableList(result);
+     }
+ 
+     public long totalDurationMillis() {
+-        int total = 0;
++        long total = 0L;
+         for (MediaTrack track : tracks) {
+-            total += (int) track.getDurationMs();
++            total += track.getDurationMs();
+         }
+         return total;
+     }
+@@ -66,7 +69,10 @@
+         if (tracks.isEmpty()) {
+             currentIndex = -1;
+             activeTrack = null;
+-        } else if (currentIndex < tracks.size()) {
++        } else {
++            if (currentIndex >= tracks.size()) {
++                currentIndex = tracks.size() - 1;
++            }
+             activeTrack = tracks.get(currentIndex);
+         }
+         return true;

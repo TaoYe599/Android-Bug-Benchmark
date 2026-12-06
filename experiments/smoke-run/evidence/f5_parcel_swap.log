@@ -1,0 +1,3 @@
+Parcel round-trip swapped priority and checksum:
+Input: TransferPacket("pkt-smoke", priority=3, checksum=98765)
+Decoded: priority=98765, checksum=3

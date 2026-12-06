@@ -1,0 +1,36 @@
+--- benchmark/com/desaysv/bugbenchmark/storage/NoteLedgerDao.java
++++ control/com/desaysv/bugbenchmark/storage/NoteLedgerDao.java
+@@ -27,6 +27,15 @@
+         cv.put(HubDatabaseHelper.COL_TAG, record.getTag());
+         cv.put(HubDatabaseHelper.COL_BODY, record.getBody());
+         cv.put(HubDatabaseHelper.COL_UPDATED_AT, record.getUpdatedAt());
++
++        int updated = db.update(
++                HubDatabaseHelper.TABLE_NOTES,
++                cv,
++                HubDatabaseHelper.COL_KEY + " = ?",
++                new String[]{record.getNoteKey()});
++        if (updated > 0) {
++            return updated;
++        }
+         return db.insert(HubDatabaseHelper.TABLE_NOTES, null, cv);
+     }
+ 
+@@ -38,10 +47,14 @@
+         Cursor cursor = db.rawQuery(
+                 "SELECT COUNT(*) FROM " + HubDatabaseHelper.TABLE_NOTES + " WHERE " + HubDatabaseHelper.COL_TAG + " = ?",
+                 new String[]{tag});
+-        if (cursor.moveToFirst()) {
+-            return cursor.getInt(0);
++        try {
++            if (cursor.moveToFirst()) {
++                return cursor.getInt(0);
++            }
++            return 0;
++        } finally {
++            cursor.close();
+         }
+-        return 0;
+     }
+ 
+     public List<NoteRecord> findByKey(String noteKey) {

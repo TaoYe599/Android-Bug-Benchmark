@@ -1,0 +1,93 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:generateControlDebugAndroidTestAssets UP-TO-DATE
+> Task :app:generateControlDebugAssets UP-TO-DATE
+> Task :app:preControlDebugBuild UP-TO-DATE
+> Task :app:preControlDebugUnitTestBuild UP-TO-DATE
+> Task :app:preControlDebugAndroidTestBuild SKIPPED
+> Task :app:javaPreCompileControlDebugUnitTest UP-TO-DATE
+> Task :app:createControlDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:generateControlDebugResources UP-TO-DATE
+> Task :app:writeControlDebugSigningConfigVersions UP-TO-DATE
+> Task :app:mergeControlDebugAssets UP-TO-DATE
+> Task :app:validateSigningControlDebug UP-TO-DATE
+> Task :app:javaPreCompileControlDebug UP-TO-DATE
+> Task :app:checkControlDebugAarMetadata UP-TO-DATE
+> Task :app:mapControlDebugSourceSetPaths UP-TO-DATE
+> Task :app:extractDeepLinksControlDebug UP-TO-DATE
+> Task :app:processControlDebugNavigationResources UP-TO-DATE
+> Task :app:javaPreCompileControlDebugAndroidTest UP-TO-DATE
+> Task :app:processControlDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:generateControlDebugGlobalSynthetics UP-TO-DATE
+> Task :app:desugarControlDebugFileDependencies UP-TO-DATE
+> Task :app:writeControlDebugAppMetadata UP-TO-DATE
+> Task :app:mergeControlDebugJniLibFolders UP-TO-DATE
+> Task :app:mapControlDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:checkControlDebugDuplicateClasses UP-TO-DATE
+> Task :app:writeControlDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :app:generateControlDebugAndroidTestResources UP-TO-DATE
+> Task :app:compressControlDebugAssets UP-TO-DATE
+> Task :app:generateControlDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:desugarControlDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:mergeControlDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:validateSigningControlDebugAndroidTest UP-TO-DATE
+> Task :app:packageControlDebugAndroidTestResources UP-TO-DATE
+> Task :app:packageControlDebugResources UP-TO-DATE
+> Task :app:compileControlDebugNavigationResources UP-TO-DATE
+> Task :app:mergeControlDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeControlDebugResources UP-TO-DATE
+> Task :app:mergeLibDexControlDebug UP-TO-DATE
+> Task :app:compileControlDebugAndroidTestNavigationResources UP-TO-DATE
+> Task :app:mergeExtDexControlDebug UP-TO-DATE
+> Task :app:checkControlDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:processControlDebugMainManifest UP-TO-DATE
+> Task :app:parseControlDebugAndroidTestLocalResources UP-TO-DATE
+> Task :app:mergeControlDebugAndroidTestManifest UP-TO-DATE
+> Task :app:mergeControlDebugNativeLibs NO-SOURCE
+> Task :app:parseControlDebugLocalResources UP-TO-DATE
+> Task :app:checkControlDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:processControlDebugManifest UP-TO-DATE
+> Task :app:compressControlDebugAndroidTestAssets UP-TO-DATE
+> Task :app:processControlDebugAndroidTestManifest UP-TO-DATE
+> Task :app:mergeControlDebugAndroidTestResources UP-TO-DATE
+> Task :app:generateControlDebugRFile UP-TO-DATE
+> Task :app:stripControlDebugDebugSymbols NO-SOURCE
+> Task :app:processControlDebugManifestForPackage UP-TO-DATE
+> Task :app:generateControlDebugAndroidTestRFile UP-TO-DATE
+> Task :app:mergeLibDexControlDebugAndroidTest UP-TO-DATE
+> Task :app:mergeControlDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:mergeExtDexControlDebugAndroidTest UP-TO-DATE
+> Task :app:stripControlDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:processControlDebugResources UP-TO-DATE
+> Task :app:processControlDebugAndroidTestResources UP-TO-DATE
+> Task :app:compileControlDebugKotlin UP-TO-DATE
+> Task :app:compressControlDebugJavaRes UP-TO-DATE
+> Task :app:mergeControlDebugJavaResource UP-TO-DATE
+> Task :app:compileControlDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleControlDebugClassesToCompileJar UP-TO-DATE
+> Task :app:bundleControlDebugClassesToRuntimeJar UP-TO-DATE
+> Task :app:dexBuilderControlDebug UP-TO-DATE
+> Task :app:mergeProjectDexControlDebug UP-TO-DATE
+> Task :app:packageControlDebug UP-TO-DATE
+> Task :app:createControlDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:compileControlDebugAndroidTestKotlin NO-SOURCE
+> Task :app:compressControlDebugAndroidTestJavaRes NO-SOURCE
+> Task :app:compileControlDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:mergeControlDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:compileControlDebugUnitTestKotlin NO-SOURCE
+> Task :app:dexBuilderControlDebugAndroidTest UP-TO-DATE
+> Task :app:compressControlDebugUnitTestJavaRes NO-SOURCE
+> Task :app:compileControlDebugUnitTestJavaWithJavac UP-TO-DATE
+> Task :app:mergeProjectDexControlDebugAndroidTest UP-TO-DATE
+> Task :app:extractControlDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:packageControlDebugAndroidTest UP-TO-DATE
+> Task :app:createControlDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+> Task :app:testControlDebugUnitTest
+
+> Task :app:connectedControlDebugAndroidTest
+Running tests on devices: desaysv iCockpit system - 14
+
+
+BUILD SUCCESSFUL in 1m 5s
+71 actionable tasks: 2 executed, 69 up-to-date
+Configuration cache entry reused.

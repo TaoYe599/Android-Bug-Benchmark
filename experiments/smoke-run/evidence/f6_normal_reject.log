@@ -1,0 +1,3 @@
+java.lang.IllegalArgumentException: trackId must not be blank
+    at com.desaysv.bugbenchmark.media.MediaTrack.<init>(MediaTrack.java:13)
+Input: MediaTrack("   ", "Title", "Album", 1000L)
